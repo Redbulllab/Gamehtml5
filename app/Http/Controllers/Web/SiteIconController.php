@@ -23,7 +23,8 @@ class SiteIconController
     {
         $path = SiteSettings::current()['favicon'] ?? null;
         $version = SiteSettings::iconVersion();
-        $data = Cache::remember("site-icon:v1:$version:$file", now()->addDay(), function () use ($path, $file) {
+        // Store binary PNG and ICO bytes outside the UTF-8 database cache.
+        $data = Cache::store('file')->remember("site-icon:v1:$version:$file", now()->addDay(), function () use ($path, $file) {
             $raw = $path ? Storage::disk('public')->get($path) : null;
             $info = $raw ? @getimagesizefromstring($raw) : false;
             if (!$info || $info[0] * $info[1] > 16000000) {
