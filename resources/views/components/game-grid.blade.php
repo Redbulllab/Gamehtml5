@@ -1,6 +1,6 @@
 @props(['games', 'title' => null, 'icon' => null, 'category' => null, 'moreUrl' => null, 'eager' => 0, 'featured' => false])
 
-{{-- Lưới ô game vuông. featured: ô đầu tiên chiếm 2×2 --}}
+{{-- Lưới ô game vuông. featured: ô đầu tiên chiếm 2×2 từ md --}}
 @if ($games->isNotEmpty())
     <section {{ $attributes->class('mt-8 first:mt-0') }}>
         @if ($title)
@@ -14,7 +14,7 @@
                 @endif
             </div>
         @endif
-        <div class="grid grid-flow-dense grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6">
+        <div class="grid grid-flow-dense grid-cols-3 gap-x-2 gap-y-3 md:grid-cols-4 md:gap-3 xl:grid-cols-6">
             @foreach ($games as $i => $game)
                 <x-game-card :game="$game" :eager="$i < $eager" :featured="$featured && $i === 0" />
             @endforeach

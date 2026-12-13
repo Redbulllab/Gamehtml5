@@ -78,13 +78,13 @@
 <body x-data="{ nav: false }" x-on:keydown.escape.window="nav = false"
       class="min-h-screen bg-ink-900 font-sans text-slate-100 antialiased lg:pl-56">
     <header class="sticky top-0 z-40 border-b border-white/10 bg-ink-800/95 backdrop-blur lg:-ml-56">
-        <div class="flex items-center gap-3 px-3 py-2 sm:px-4">
+        <div class="flex items-center gap-3 px-3 py-2 max-[24rem]:gap-1 max-[24rem]:px-2 sm:px-4">
             <button type="button" x-on:click="nav = !nav" class="grid size-9 shrink-0 place-items-center rounded-lg text-slate-300 hover:bg-white/5 lg:hidden"
                     :aria-expanded="nav" aria-controls="site-nav" aria-label="{{ __('Danh mục') }}">
                 <svg class="size-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
             </button>
             <a href="{{ lroute('home') }}" class="flex shrink-0 items-center lg:w-48" aria-label="{{ config('app.name') }}">
-                <x-brand-image class="h-8 w-auto max-w-[28vw] sm:h-10 sm:max-w-44" />
+                <x-brand-image class="h-8 w-auto max-w-[28vw] max-[24rem]:max-w-[22vw] sm:h-10 sm:max-w-44" />
             </a>
 
             {{-- Tìm kiếm có gợi ý --}}
@@ -94,8 +94,8 @@
                        x-model="q" x-on:input.debounce.250ms="fetch()" x-on:focus="open = items.length > 0"
                        x-on:keydown.down.prevent="move(1)" x-on:keydown.up.prevent="move(-1)" x-on:keydown.enter="go($event)"
                        placeholder="{{ __('Tìm game…') }}" autocomplete="off" aria-label="{{ __('Tìm game') }}"
-                       class="h-10 w-full rounded-full bg-white/10 pr-4 pl-11 text-sm placeholder:text-slate-400 transition hover:bg-white/15 focus:bg-white/15 focus:ring-2 focus:ring-brand-400/60 focus:outline-none sm:h-11 sm:text-[15px] [&::-webkit-search-cancel-button]:hidden">
-                <svg class="pointer-events-none absolute top-1/2 left-4 size-[18px] -translate-y-1/2 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                       class="h-10 w-full rounded-full bg-white/10 pr-4 pl-11 max-[24rem]:pr-1 max-[24rem]:pl-8 text-sm max-md:text-ellipsis placeholder:text-slate-400 transition hover:bg-white/15 focus:bg-white/15 focus:ring-2 focus:ring-brand-400/60 focus:outline-none sm:h-11 sm:text-[15px] [&::-webkit-search-cancel-button]:hidden">
+                <svg class="pointer-events-none absolute top-1/2 left-4 size-[18px] max-[24rem]:left-2 -translate-y-1/2 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
                 <ul x-show="open" x-cloak class="absolute inset-x-0 top-full mt-2 overflow-hidden rounded-xl border border-white/10 bg-ink-800 shadow-2xl">
                     <template x-for="(item, i) in items" :key="item.url">
                         <li><a :href="item.url" class="flex items-center gap-3 px-3 py-2 text-sm hover:bg-white/5" :class="i === active && 'bg-white/10'">
@@ -156,7 +156,7 @@
                 @else
                     {{-- Có JS: mở popup; không có JS: sang trang đăng nhập --}}
                     <a href="{{ route('login', ['redirect' => url()->current()]) }}" x-data x-on:click.prevent="$dispatch('wg:login')"
-                       class="flex h-10 items-center rounded-full bg-brand-400 px-4 font-bold whitespace-nowrap text-ink-900 transition hover:brightness-110 sm:h-11 sm:px-5">{{ __('Đăng nhập') }}</a>
+                       class="flex h-10 items-center rounded-full bg-brand-400 px-4 max-[24rem]:px-2 max-[24rem]:text-xs font-bold whitespace-nowrap text-ink-900 transition hover:brightness-110 sm:h-11 sm:px-5">{{ __('Đăng nhập') }}</a>
                 @endauth
             </div>
         </div>

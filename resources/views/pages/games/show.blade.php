@@ -162,7 +162,7 @@
             @if ($related->isNotEmpty())
                 <section class="rounded-xl bg-ink-800 p-4">
                     <h2 class="font-bold">🎮 {{ __('Game liên quan') }}</h2>
-                    <div class="mt-3 grid grid-cols-2 gap-2">
+                    <div class="mt-3 grid grid-cols-3 gap-x-2 gap-y-3 md:grid-cols-2 md:gap-2">
                         @foreach ($related as $item)
                             <x-game-card :game="$item" />
                         @endforeach
