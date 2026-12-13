@@ -112,6 +112,9 @@ class GameImportTest extends TestCase
         $this->assertSame(['vi' => 'Đêm Zombie', 'en' => 'Zombie Night'], $m['meta_title']);   // bỏ hậu tố thương hiệu
         $this->assertSame([16, 9], [$m['aspect_width'], $m['aspect_height']]);
         $this->assertSame('landscape', $m['orientation']);
+        $this->assertFalse($m['leaderboard']['enabled']);
+        $optIn = app(GameManifestReader::class)->normalize(['leaderboard' => ['enabled' => true]]);
+        $this->assertTrue($optIn['leaderboard']['enabled']);
         $this->assertSame(150, $m['leaderboard']['max_per_second']);
         $this->assertSame('Góc nhìn trên', $m['tags'][2]['vi']);
         // Game cũ còn khai báo "achievements" => bỏ qua, không cảnh báo
@@ -181,12 +184,13 @@ class GameImportTest extends TestCase
         $this->post(route('admin.games.store'), [
             'import_token' => $token, 'name_vi' => 'Đêm Zombie', 'slug' => 'dem-zombie',
             'categories' => [$action], 'primary_category' => $action, 'status' => 'draft', 'orientation' => 'landscape',
-            'aspect_width' => 16, 'aspect_height' => 9, 'score_sort' => 'desc', 'score_format' => 'number', 'score_min_seconds' => 20,
+            'aspect_width' => 16, 'aspect_height' => 9,
             'import_thumbnail' => 0, 'import_screenshots' => 0, // không tick, không xuất bản
         ])->assertRedirect();
 
         $game = Game::where('slug', 'dem-zombie')->firstOrFail();
         $this->assertSame(GameStatus::Draft, $game->status);
+        $this->assertFalse($game->leaderboard_enabled);
         $this->assertNotNull($game->current_version_id); // vẫn tự kích hoạt
         $this->assertNull($game->thumbnail_path);
         $this->assertSame(0, $game->screenshots()->count());

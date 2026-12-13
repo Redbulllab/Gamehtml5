@@ -2,6 +2,8 @@
 
 @php
     $editing = $game->exists;
+    $ranked = (bool) old('leaderboard_enabled', $game->leaderboard_enabled);
+    $embedded = filled(old('embed_url', $game->embed_url));
     $import ??= null; // có giá trị khi tạo từ ZIP có wg-game.json
     $t = fn ($field, $locale) => old("{$field}_{$locale}", $editing || $import ? $game->getTranslation($field, $locale, false) : '');
     $input = 'mt-1 w-full rounded-lg border border-white/10 bg-ink-900 px-3 py-2 text-sm focus:border-brand-500 focus:outline-none';
@@ -21,12 +23,13 @@
         @endif
     </div>
 
-    <form method="POST" enctype="multipart/form-data" x-data="{ tab: 'vi' }"
+    <form method="POST" enctype="multipart/form-data" x-data="{ tab: 'vi', ranked: @js($ranked), embedded: @js($embedded) }"
           action="{{ $editing ? route('admin.games.update', $game->id) : route('admin.games.store') }}" class="mt-5 space-y-5">
         @csrf
         @unless ($import)
             <section class="space-y-2 rounded-xl bg-ink-800 p-5">
                 <x-field name="embed_url" label="Nhúng game từ nguồn ngoài" type="textarea" :value="$game->embed_url"
+                         x-on:input="embedded = !!$event.target.value.trim()"
                          hint="Dán URL HTTPS hoặc mã iframe do nhà cung cấp cho phép nhúng. Để trống để dùng bản ZIP." />
                 @if ($editing && $game->embed_url)
                     <a href="{{ lroute('games.show', $game) }}" class="text-sm text-brand-400">Xem thử game ↗</a>
@@ -96,7 +99,7 @@
         @endif
 
         <nav class="flex flex-wrap gap-1 rounded-lg bg-ink-800 p-1 text-sm">
-            @foreach (['vi' => 'Nội dung (VI)', 'en' => 'Nội dung (EN)', 'meta' => 'Phân loại & hiển thị', 'score' => 'Điểm & chống gian lận', 'media' => 'Ảnh & video'] as $key => $text)
+            @foreach (['vi' => 'Nội dung (VI)', 'en' => 'Nội dung (EN)', 'meta' => 'Phân loại & hiển thị', 'media' => 'Ảnh & video'] as $key => $text)
                 <button type="button" x-on:click="tab = '{{ $key }}'" class="rounded-md px-3 py-1.5" :class="tab === '{{ $key }}' ? 'bg-brand-500 font-semibold' : 'text-slate-300 hover:text-white'">{{ $text }}</button>
             @endforeach
         </nav>
@@ -192,12 +195,18 @@
                     <label class="flex items-center gap-2"><input type="checkbox" name="is_featured" value="1" @checked(old('is_featured', $game->is_featured))> ⭐ Nổi bật trên trang chủ</label>
                 </div>
             </div>
-        </section>
 
-        {{-- Điểm & chống gian lận --}}
-        <section x-show="tab === 'score'" x-cloak class="space-y-4 rounded-xl bg-ink-800 p-5">
-            <label class="flex items-center gap-2 text-sm"><input type="checkbox" name="leaderboard_enabled" value="1" @checked(old('leaderboard_enabled', $game->leaderboard_enabled))> Có bảng xếp hạng</label>
-            <div class="grid gap-4 md:grid-cols-2">
+            <div class="border-t border-white/10 pt-4 text-sm">
+                <label x-show="!embedded" class="flex items-center gap-2">
+                    <input type="checkbox" name="leaderboard_enabled" value="1" x-model="ranked" :disabled="embedded"
+                           aria-controls="score-settings" :aria-expanded="ranked" @checked($ranked)>
+                    Bật bảng xếp hạng
+                </label>
+                <p x-show="embedded" class="text-slate-400">Game nhúng qua URL không hỗ trợ bảng xếp hạng GameHot.</p>
+            </div>
+            <fieldset id="score-settings" x-show="ranked && !embedded" :disabled="!ranked || embedded"
+                      class="grid gap-4 md:grid-cols-2">
+                <legend class="sr-only">Cài đặt điểm và chống gian lận</legend>
                 <div>
                     <label class="{{ $label }}">Thứ tự điểm</label>
                     <select name="score_sort" class="{{ $input }}">
@@ -226,7 +235,7 @@
                     <input type="number" name="score_max_per_second" min="1" value="{{ old('score_max_per_second', $game->score_max_per_second) }}" placeholder="không giới hạn" class="{{ $input }}">
                     <p class="mt-1 text-xs text-slate-500">Điểm vượt <em>tốc độ × thời gian chơi thực × 1,2</em> sẽ bị đánh dấu nghi vấn. Đặt sát thực tế của game.</p>
                 </div>
-            </div>
+            </fieldset>
         </section>
 
         {{-- Ảnh & video --}}

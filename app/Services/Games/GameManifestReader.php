@@ -155,7 +155,7 @@ class GameManifestReader
             'mobile' => (bool) ($j['mobile'] ?? true),
             'video_url' => filter_var($j['video_url'] ?? null, FILTER_VALIDATE_URL) ?: null,
             'leaderboard' => [
-                'enabled' => (bool) ($lb['enabled'] ?? true),
+                'enabled' => (bool) ($lb['enabled'] ?? false),
                 'sort' => in_array($lb['sort'] ?? null, ['asc', 'desc'], true) ? $lb['sort'] : 'desc',
                 'format' => in_array($lb['format'] ?? null, ['number', 'time_ms'], true) ? $lb['format'] : 'number',
                 'max' => $int($lb['max'] ?? null, 1, PHP_INT_MAX),

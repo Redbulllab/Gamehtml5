@@ -32,7 +32,7 @@ Chuỗi đa ngôn ngữ viết `"text"` (chỉ tiếng Việt) hoặc `{ "vi": "
 | `aspect` | `"16:9"` \| `[16, 9]` | Tỉ lệ khung chơi (1–32) |
 | `mobile` | bool | Chơi được trên điện thoại (mặc định `true`) |
 | `video_url` | URL | Video giới thiệu MP4/WebM |
-| `leaderboard.enabled` | bool | Mặc định `true` |
+| `leaderboard.enabled` | bool | Mặc định `false` khi thêm game. Đặt `true` nếu game đã tích hợp gửi điểm. Khi cập nhật phiên bản, bỏ qua trường này để giữ cài đặt cũ. |
 | `leaderboard.sort` | `desc` \| `asc` | `desc` = điểm cao tốt; `asc` = thời gian thấp tốt |
 | `leaderboard.format` | `number` \| `time_ms` | `time_ms`: game gửi mili giây |
 | `leaderboard.max` | số | Điểm tối đa tuyệt đối (chống gian lận) |
@@ -60,7 +60,7 @@ Giá trị sai/thiếu được bỏ qua và hiện **cảnh báo màu vàng** t
   "orientation": "landscape",
   "aspect": "16:9",
   "mobile": true,
-  "leaderboard": { "enabled": true, "sort": "desc", "format": "number", "max_per_second": 150, "min_seconds": 20 },
+  "leaderboard": { "enabled": false },
   "thumbnail": "cover.jpg",
   "screenshots": ["screenshot-1.jpg", "screenshot-2.jpg"],
   "preview_video": "preview.mp4"

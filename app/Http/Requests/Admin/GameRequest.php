@@ -68,11 +68,13 @@ class GameRequest extends FormRequest
             'video_url' => ['nullable', 'url', 'max:255'],
 
             'leaderboard_enabled' => ['boolean'],
-            'score_sort' => ['required', Rule::enum(ScoreSort::class)],
-            'score_format' => ['required', Rule::enum(ScoreFormat::class)],
-            'score_max' => ['nullable', 'integer', 'min:1'],
-            'score_max_per_second' => ['nullable', 'integer', 'min:1'],
-            'score_min_seconds' => ['required', 'integer', 'between:0,3600'],
+            ...($this->boolean('leaderboard_enabled') ? [
+                'score_sort' => ['required', Rule::enum(ScoreSort::class)],
+                'score_format' => ['required', Rule::enum(ScoreFormat::class)],
+                'score_max' => ['nullable', 'integer', 'min:1'],
+                'score_max_per_second' => ['nullable', 'integer', 'min:1'],
+                'score_min_seconds' => ['required', 'integer', 'between:0,3600'],
+            ] : []),
 
             'thumbnail' => ['nullable', 'image', 'mimes:jpg,jpeg,png,webp', 'max:4096'],
             'screenshots' => ['nullable', 'array', 'max:10'],
@@ -119,11 +121,8 @@ class GameRequest extends FormRequest
             ...$this->only('embed_url'),
             'video_url' => $this->input('video_url'),
             'leaderboard_enabled' => $this->boolean('leaderboard_enabled'),
-            'score_sort' => $this->input('score_sort'),
-            'score_format' => $this->input('score_format'),
-            'score_max' => $this->input('score_max'),
-            'score_max_per_second' => $this->input('score_max_per_second'),
-            'score_min_seconds' => (int) $this->input('score_min_seconds'),
+            // Khi tắt bảng xếp hạng, giữ cấu hình cũ để có thể bật lại.
+            ...$this->safe()->only(['score_sort', 'score_format', 'score_max', 'score_max_per_second', 'score_min_seconds']),
         ];
     }
 }

@@ -25,6 +25,8 @@ class GameController extends Controller
 {
     use LogsAdminActions;
 
+    private const SCORE_MIN_SECONDS = 5;
+
     public function __construct(
         private readonly ImageProcessor $images,
         private readonly GameVersionManager $versions,
@@ -48,8 +50,8 @@ class GameController extends Controller
     {
         $game = new Game([
             'status' => GameStatus::Draft, 'orientation' => 'landscape', 'aspect_width' => 16, 'aspect_height' => 9,
-            'is_mobile_friendly' => true, 'leaderboard_enabled' => true, 'score_sort' => 'desc', 'score_format' => 'number',
-            'score_min_seconds' => 5,
+            'is_mobile_friendly' => true, 'leaderboard_enabled' => false, 'score_sort' => 'desc', 'score_format' => 'number',
+            'score_min_seconds' => self::SCORE_MIN_SECONDS,
         ]);
 
         // Tạo từ ZIP có wg-game.json: điền sẵn form (admin xem lại rồi bấm Tạo game)
@@ -68,7 +70,7 @@ class GameController extends Controller
         $import = $token !== '' ? $request->session()->get("game_import.{$token}") : null;
 
         $game = DB::transaction(function () use ($request, $import) {
-            $game = new Game($request->gameAttributes());
+            $game = new Game($request->gameAttributes() + ['score_min_seconds' => self::SCORE_MIN_SECONDS]);
             $game->status = GameStatus::Draft; // chưa có phiên bản => luôn là nháp
             $game->published_at = now();
             $game->save();

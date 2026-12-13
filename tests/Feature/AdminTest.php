@@ -70,6 +70,32 @@ class AdminTest extends TestCase
         $this->actingAs(User::factory()->create())->get(route('admin.dashboard'))->assertForbidden();
     }
 
+    public function test_leaderboard_is_opt_in_and_disabling_it_keeps_the_score_settings(): void
+    {
+        $category = Category::create(['slug' => 'puzzle', 'name' => ['vi' => 'Giải đố']]);
+        $data = [
+            'name_vi' => 'Ghép ô', 'slug' => 'ghep-o', 'status' => 'draft',
+            'categories' => [$category->id], 'primary_category' => $category->id,
+            'orientation' => 'portrait', 'aspect_width' => 9, 'aspect_height' => 16,
+        ];
+        $this->actingAs($this->admin)->get(route('admin.games.create'))->assertOk()
+            ->assertSee('Bật bảng xếp hạng')->assertDontSee('Điểm & chống gian lận')
+            ->assertViewHas('game', fn (Game $game) => ! $game->leaderboard_enabled);
+
+        $this->post(route('admin.games.store'), $data)->assertSessionHasNoErrors();
+        $game = Game::whereSlug('ghep-o')->firstOrFail();
+        $this->assertFalse($game->leaderboard_enabled);
+        $url = route('admin.games.update', $game->id);
+        $this->put($url, $data + ['leaderboard_enabled' => 1])
+            ->assertSessionHasErrors(['score_sort', 'score_format', 'score_min_seconds']);
+
+        $scores = ['score_sort' => 'asc', 'score_format' => 'time_ms', 'score_min_seconds' => 7, 'score_max' => 90000];
+        $this->put($url, $data + ['leaderboard_enabled' => 1] + $scores)->assertSessionHasNoErrors();
+        $this->assertTrue($game->refresh()->leaderboard_enabled);
+        $this->put($url, $data + ['score_max' => -1])->assertSessionHasNoErrors();
+        $this->assertDatabaseHas('games', ['id' => $game->id, 'leaderboard_enabled' => false] + $scores);
+    }
+
     public function test_create_and_update_game_with_media(): void
     {
         Storage::fake('public');
