@@ -1,121 +1,249 @@
 ---
 slug: game-giai-toa-cang-thang-thu-gian-dau-oc
-title: Game giải tỏa căng thẳng: 10 game thư giãn đầu óc sau giờ làm
-description: Gợi ý 10 game giải tỏa căng thẳng, thư giãn đầu óc sau giờ làm: giải đố nhẹ nhàng, không giới hạn mạng, không hối thúc. Miễn phí, chơi ngay không cần tải.
-date: 2026-11-28
-cover: duong-ong-lang-que
-games: duong-ong-lang-que, thung-lung-keo, lan-bi-me-cung, bong-xoan-oc, co-vua, co-caro, co-ca-ngua, bida-8-bi, drift-ngoan-ngoeo, kiem-theo-nhip
-categories: puzzle, casual, board
+title: Game nhẹ nhàng thư giãn: 8 game chill xả stress miễn phí
+description: 8 game nhẹ nhàng thư giãn chơi miễn phí trên trình duyệt: gõ mõ, câu cá, xếp màu nước, trồng hoa. Cách chơi, độ áp lực của từng game và mẹo chơi cho thật chill.
+date: 2026-12-19
+updated: 2026-12-19
+cover: yarnglen
+games: yarnglen, water-sort-puzzle, blossom-garden-sim, kitty-fishing-bay, chill-puzzle-300, coin-sort-chill, cyber-wooden-fish, zen-tile-triple, gold-miner
+categories: casual, puzzle
 ---
-Tan làm về đầu óc vẫn còn ong ong, chỉ muốn tìm thứ gì đó giúp mình "tắt máy" một lúc? Game giải tỏa căng thẳng tốt thường có chung vài điểm: mục tiêu nhẹ nhàng, không đồng hồ đếm ngược ép buộc, những chiến thắng nhỏ dễ chịu và cách điều khiển không bắt bạn phải gồng. Dưới đây là 10 game thư giãn đầu óc miễn phí đúng như vậy, từ game xoay ống dẫn nước về làng quê yên bình tới những ván cờ chậm rãi với máy ở mức Dễ. Không cần tải, không cần đăng ký mới chơi được, chạy cả trên máy tính lẫn điện thoại.
+Game nhẹ nhàng thư giãn là những game không bắt bạn chạy đua với đồng hồ, không có kẻ địch lao vào, thua cũng không mất gì nhiều: bạn chơi theo nhịp của mình, vài phút là xong một màn, rồi đóng lại với cái đầu nhẹ hơn lúc mở. Trên gamehotcc mình chọn ra 8 game đúng kiểu đó, từ gõ mõ công đức, câu cá với chú mèo, đến xếp màu nước và trồng hoa.
 
-Trước khi vào danh sách, cùng xem vì sao game nhẹ nhàng giúp bạn thả lỏng, và chọn thế nào để game thật sự làm bạn dễ chịu chứ không làm bạn cáu thêm.
+Mình mở thử từng game, ghi lại cách chơi, nút bấm trên máy tính và điện thoại, tên các màn, và quan trọng nhất là game đó "áp lực" tới mức nào. Có game hoàn toàn không thể thua, có game vẫn có giới hạn lượt nhưng cho hoàn tác thoải mái. Bảng chọn nhanh ở dưới giúp bạn chọn đúng game cho tâm trạng lúc đó.
 
-## Vì sao game nhẹ nhàng giúp thư giãn đầu óc?
+Cả 8 game đều miễn phí, chạy ngay trên trình duyệt, không cần tải và chơi được với tư cách khách. Tài khoản miễn phí chỉ để lưu XP, cấp độ và huy hiệu.
 
-Chẳng cần nghiên cứu nào bạn cũng biết có game chơi xong thấy nhẹ người, có game chơi xong lại căng hơn. Dù vậy, vài ý tưởng quen thuộc giải thích vì sao một game phù hợp có thể giống như một khoảng thở:
+{{games:yarnglen,cyber-wooden-fish,kitty-fishing-bay,water-sort-puzzle,blossom-garden-sim,chill-puzzle-300,coin-sort-chill,zen-tile-triple}}
 
-- **Tập trung nhẹ nhàng kéo đầu óc khỏi lo âu.** Các nhà tâm lý học gọi trạng thái "dòng chảy" (flow) là khi một việc vừa đủ thử thách để bạn chú tâm trọn vẹn. Một màn giải đố nhẹ có thể cho bạn chút cảm giác đó, và đầu óc sẽ ít chỗ hơn cho những suy nghĩ cứ lởn vởn.
-- **Chiến thắng nhỏ mang lại niềm vui.** Nhìn dòng nước chảy tới ruộng hay chuỗi kẹo nổ tung là một kết quả rõ ràng, trọn vẹn. Vào những ngày công việc như không bao giờ hết, cảm giác "xong một việc" này dễ chịu lạ thường.
-- **Không áp lực thì không thêm căng thẳng.** Đồng hồ đếm ngược, mạng chơi cạn dần hay đối thủ trừng phạt mọi sai lầm dễ khiến bạn hồi hộp hơn chứ không thư thái hơn. Game nhẹ nhàng bỏ gần hết những thứ đó.
-- **Có điểm dừng tự nhiên.** Một màn hay một ván cờ đều có kết thúc, nên chơi một chút rồi dừng cũng dễ hơn.
+## Thế nào là một game nhẹ nhàng thư giãn?
 
-Nghiên cứu về game giải trí và tâm trạng vẫn đang tiếp diễn, mỗi người lại phản ứng khác nhau, nên hãy xem game là một cách nghỉ ngơi dễ chịu chứ không phải liều thuốc. Điều quan trọng nhất là bạn thấy thế nào sau khi chơi.
+Chữ "thư giãn" mỗi người hiểu một kiểu. Có người xả stress bằng game bắn súng ồn ào, có người chỉ muốn ngồi xếp đồ cho ngăn nắp. Trong bài này, mình chọn game theo bốn tiêu chí:
 
-## Chọn game thư giãn thế nào cho đúng?
+- Không có đồng hồ đếm ngược ép bạn phải nhanh tay. Nếu có giới hạn, đó là giới hạn số lượt hoặc số lần thả câu, bạn được nghĩ bao lâu cũng được.
+- Không có kẻ địch đuổi theo, không có cảnh bạo lực.
+- Một màn ngắn, chơi xong trong vài phút, dừng giữa chừng không tiếc.
+- Sai thì sửa được: có nút hoàn tác, có chế độ không phạt, hoặc chơi lại màn chỉ mất một cú bấm.
 
-Trước khi vào danh sách, thử kiểm tra nhanh vài điều. Áp dụng được cho mọi game, không riêng game của chúng tôi.
+Tám game dưới đây chia làm ba nhóm. Nhóm đầu gần như không có thắng thua, chỉ có nhịp điệu: Cyber Wooden Fish. Nhóm thứ hai là game giải đố xếp đặt, nơi cái thư giãn đến từ việc nhìn một mớ lộn xộn dần trở nên gọn gàng: Chroma Pour Lab, Coin Sort Chill, 300 Relax Puzzles và Zen Tile Triple. Nhóm thứ ba là game có một thế giới nhỏ để khám phá: Yarnglen, Kitty Fishing Bay và Blossom Garden Sim.
 
-- **Không giới hạn thời gian, hoặc có nhưng tuỳ chọn.** Chế độ nào có đồng hồ thì tìm chế độ khác thoải mái hơn.
-- **Sai cũng chẳng sao.** Chơi lại tức thì, có nút đi lại, không giới hạn mạng thì ít bực mình hơn nhiều.
-- **Điều khiển đơn giản.** Chạm, kéo, xoay là đủ. Tay phải làm việc vất vả thì đầu cũng khó mà thả lỏng.
-- **Âm thanh, hình ảnh dịu nhẹ.** Nhạc nền êm thì tốt. Không hợp tai thì bấm M để tắt tiếng, gần như game nào của chúng tôi cũng có.
-- **Chọn đúng độ khó.** Chọn mức máy Dễ. Tối nay mục tiêu là thắng thoải mái, không phải thử thách bản thân.
+## Bảng chọn nhanh 8 game chill xả stress
 
-## 10 game giải tỏa căng thẳng nên thử
+| Game | Kiểu chơi | Có thua không | Điều khiển | Hợp khi |
+|---|---|---|---|---|
+| Yarnglen | Đi trên đảo, nối đường bằng len | Có thể kẹt vì hết len, chơi lại màn | Phím mũi tên / vuốt | Muốn nghĩ nhẹ, thích khung cảnh dễ thương |
+| Cyber Wooden Fish | Gõ mõ tích công đức | Chế độ tự do không thua | Bấm, chạm hoặc Space | Đầu óc mệt, chỉ muốn làm một việc lặp lại |
+| Kitty Fishing Bay | Câu cá, lái lưỡi câu | Không đủ điểm sau 3 lần thả thì chơi lại | Chạm rồi kéo / Space và mũi tên | Muốn chút hồi hộp nhẹ |
+| Chroma Pour Lab | Đổ nước màu vào lọ | Có hoàn tác và lọ dự phòng | Chạm lọ này rồi lọ kia | Thích sắp xếp, ngăn nắp |
+| Blossom Garden Sim | Trồng, tưới và ghép hoa | Hết lượt thì chơi lại vườn | Chạm | Thích lên kế hoạch từng bước |
+| 300 Relax Puzzles | Gỡ mũi tên khỏi bàn | Chế độ Relax không phạt | Chạm / phím mũi tên và Enter | Muốn giải đố mà không sợ sai |
+| Coin Sort Chill | Xếp đồng xu theo màu | Có hoàn tác | Chạm chồng xu rồi chạm ô | Thích tiếng xu, thích gom bộ |
+| Zen Tile Triple | Ghép 3 ô giống nhau | Thanh 7 ô đầy là thua màn | Chạm | Muốn tập trung nhẹ vài phút |
 
-### 1. Đường Ống Làng Quê
+Nếu chỉ có hai phút và đầu óc đang rối, mở Cyber Wooden Fish. Nếu có mười lăm phút và muốn quên chuyện công việc, chọn Yarnglen hoặc Kitty Fishing Bay. Nếu bạn là kiểu người thấy dễ chịu khi mọi thứ được xếp đúng chỗ, bốn game xếp đặt ở giữa bảng là dành cho bạn.
 
-[Đường Ống Làng Quê](game:duong-ong-lang-que) có lẽ là game "chill" nhất trong kho game của chúng tôi. Bạn chạm để xoay máng tre, dẫn nước từ giếng làng về ruộng lúa, vườn rau, ao cá, nhớ đừng để nước sạch lẫn với nước tưới. Nước chảy tới đâu, ruộng xanh tới đó. Có 150 màn với nhạc nền làng quê êm dịu, gợi ý khi bí, và sao kiếm được giúp ngôi làng nhỏ của bạn mọc lên dần dần. Tối nay cứ bỏ qua chế độ Đua giờ: các màn thường cho bạn nghĩ theo nhịp của mình.
+## Game thư giãn không có thắng thua
 
-### 2. Thung Lũng Kẹo
+### Cyber Wooden Fish: gõ mõ tích công đức
 
-[Thung Lũng Kẹo](game:thung-lung-keo) là game xếp kẹo match 3 rực rỡ với 40 màn qua bốn thế giới ngọt ngào. Mỗi màn có số lượt đi giới hạn, nhưng không giới hạn mạng, không phải chờ hồi lượt, thua thì chơi lại thôi. Tạo một viên Kẹo Tên Lửa, Pháo Hoa hay Cầu Vồng rồi nhìn nó nổ tung là kiểu sướng tay vô hại nhất. Muốn qua màn khó mà không ức chế? Xem ngay [mẹo chơi game xếp kẹo](post:match-3-tips).
+![Cyber Wooden Fish ở chế độ chơi tự do: 16 công đức, chữ Merit +1 bay lên sau mỗi cú gõ](/storage/blog/relaxing-games/cyber-wooden-fish-go-mo-cong-duc.jpg)
 
-### 3. Lăn Bi Mê Cung
+[Cyber Wooden Fish](game:cyber-wooden-fish) là phiên bản số của cái mõ gỗ trong chùa. Mỗi lần gõ được một điểm công đức, và một dòng chữ nhỏ bay lên theo từng cú gõ. Ở chế độ chơi tự do (bản tiếng Việt ghi nút này là "Chơi miễn phí", dịch từ Free play) không có kẻ địch, không có gì để mất. Bạn gõ theo nhịp của mình, bao lâu tùy thích.
 
-[Marble Maze Quest – Lăn Bi Mê Cung](game:lan-bi-me-cung) là game giải đố 3D low-poly: nghiêng cả bàn mê cung để lăn bi vào cổng đích. 30 màn đi qua ba thế giới Rừng Xanh, Sa Mạc, Băng Tuyết. Mỗi màn có 3 ngôi sao và đồng hồ tính giờ, nhưng chẳng ai bắt bạn phải vội: lần đầu cứ lăn chậm, thuộc đường rồi hẵng săn sao khi nào thích.
+Nếu muốn có chút mục tiêu, chế độ Hành trình có 10 màn, từ First Light, Still Water tới Moon Temple và The Quiet Beyond. Mỗi màn yêu cầu từ 8 đến 75 điểm công đức. Cái khó nằm ở combo: khoảng thời gian để giữ combo co lại từ khoảng một giây rưỡi ở màn đầu xuống còn hơn nửa giây ở màn cuối. Gõ đều tay được thưởng nhiều hơn gõ nhanh.
 
-{{games:duong-ong-lang-que,thung-lung-keo,lan-bi-me-cung}}
+Phần Tùy chỉnh là chỗ mình thích nhất. Bạn chọn một trong ba kiểu mõ (Jade, Ember, Amethyst), một trong ba âm dùi gõ (gỗ hồng mộc Rosewood, tre Bamboo, hoặc chuông xoay Singing bowl), và tự gõ dòng chữ sẽ bay lên khi gõ. Ai muốn chữ "bình tĩnh" hay "hết deadline" bay lên thì cứ việc. Nút Tự động tụng kinh (Auto-chant) tự gõ đều đặn thay bạn, biến game thành tiếng nền khi làm việc.
 
-### 4. Bóng Xoắn Ốc
+Điều khiển: bấm chuột hoặc chạm vào con mõ, hoặc nhấn Space. Esc để tạm dừng. Có nút tắt tiếng và nút về màn hình chính.
 
-[Bóng Xoắn Ốc](game:bong-xoan-oc) có gì đó rất "thôi miên": một ngón tay xoay tháp, để quả bóng rơi qua khe hết tầng này tới tầng khác, né vùng đỏ. Màu tháp đổi theo từng màn và tiến trình được lưu lại, nên chơi vài màn, cất máy, lúc khác chơi tiếp.
+Mẹo:
 
-### 5. Cờ Vua với máy mức Dễ
+- Ở chế độ Hành trình, gõ theo một nhịp đều. Combo thưởng cho nhịp, không thưởng cho tốc độ.
+- Đổi âm dùi gõ là đổi cả không khí. Tiếng chuông xoay nghe trầm và dài hơn tiếng gỗ.
+- Nếu chỉ cần tiếng nền, bật Tự động tụng kinh rồi để đó.
 
-[Cờ Vua](game:co-vua) không nhất thiết phải căng như dây đàn. Chọn máy mức Dễ, nghĩ mỗi nước lâu bao nhiêu tuỳ thích, cần thì dùng nút đi lại và gợi ý. Ván cờ được lưu tự động, mai đánh tiếp cũng được. Còn đang học? Bài [hướng dẫn cách chơi cờ vua](post:how-to-play-chess) giải thích từng luật một.
+## Game giải đố xếp đặt cho đầu óc dịu lại
 
-### 6. Cờ Caro Online
+### Chroma Pour Lab: xếp màu nước vào lọ
 
-[Cờ Caro Online](game:co-caro) là trò 5 quân liền hàng quen thuộc từ trang vở ô ly. Chọn mức Dễ trong 4 cấp máy để đánh thong thả, hoặc bỏ qua đối thủ và giải từ từ 40 thế cờ "thắng trong N nước". Khi muốn nâng trình, bài [chiến thuật cờ caro](post:gomoku-strategy) sẽ chỉ bạn các thế cờ cơ bản.
+![Chroma Pour Lab màn Glass Garden: tám lọ nhiều lớp màu, hai lọ còn trống](/storage/blog/relaxing-games/chroma-pour-lab-xep-mau-nuoc-glass-garden.jpg)
 
-{{games:bong-xoan-oc,co-vua,co-caro}}
+[Chroma Pour Lab](game:water-sort-puzzle) là game xếp màu nước quen thuộc. Mỗi lọ thủy tinh chứa tối đa bốn lớp nước màu, và mục tiêu là đổ qua đổ lại cho tới khi mỗi lọ chỉ còn một màu. Mỗi lần đổ chuyển lớp màu trên cùng của lọ này sang lọ khác, với điều kiện lọ đích còn trống hoặc lớp trên cùng cùng màu.
 
-### 7. Cờ Cá Ngựa
+Mười màn chia theo độ khó: Warm-up, Easy, Medium, Hard và Expert. Màn đầu First Blend chỉ có ba màu và hai lọ rỗng. Màn cuối Full Spectrum có mười màu và mười hai lọ. Bạn có nút Hoàn tác để lấy lại lần đổ vừa rồi và một Lọ dự phòng thêm được một lần mỗi màn khi bí.
 
-[Cờ Cá Ngựa](game:co-ca-ngua) đưa trò đua ngựa về chuồng tuổi thơ lên bàn cờ 3D rực rỡ, xúc xắc nảy lăn tăn trong khay như thật. May rủi chiếm phần lớn nên chẳng có gì phải căng: gieo, đi, rồi cười khi bị "đá" ngựa về chuồng. Đấu máy mức Dễ, hoặc chuyền máy cho cả nhà chơi 2 đến 4 người. Ván nhanh 2 ngựa giúp mọi thứ gọn nhẹ. Quên luật thì xem lại [luật chơi cờ cá ngựa](post:ludo-rules).
+Điều khiển: chạm một lọ để nhấc lên, rồi chạm lọ đích để đổ. Trên máy tính, ngoài chuột còn dùng được phím mũi tên và Enter, Esc để tạm dừng.
 
-### 8. Bida 8 Bi Đỉnh Cao ở chế độ Luyện tập
+Mẹo:
 
-[Bida 8 Bi Đỉnh Cao](game:bida-8-bi) có vật lý bi như thật và đường ngắm hướng dẫn. Muốn thư giãn thì bỏ qua đối thủ, chọn Luyện tập: chỉ có bạn, bàn bida và tiếng bi chạm nhau lách cách, thử dọn bàn với ít cơ nhất có thể. Khi muốn thử thách nhẹ, giải một trong 34 câu đố "một cơ ăn hết". Bài [luật bida 8 bi](post:8-ball-pool-rules) có đủ những điều cơ bản.
+- Lọ rỗng là thứ quý nhất. Đừng đổ đầy nó quá sớm.
+- Giữ Lọ dự phòng cho lúc không còn nước đổ hợp lệ nào.
 
-{{games:co-ca-ngua,bida-8-bi}}
+Game không có đồng hồ, nên trước mỗi lần đổ bạn ngồi nhìn bao lâu cũng được. Mười màn có tên First Blend, Crossfade, Prism Shift, Soft Spectrum, Glass Garden, Neon Bloom, Afterglow, Chromatic Loop, Deep Violet và Full Spectrum.
 
-### 9. Drift Ngoằn Ngoèo
+### Coin Sort Chill: xếp đồng xu theo màu
 
-[Drift Ngoằn Ngoèo](game:drift-ngoan-ngoeo) là game đua xe nhưng lại rất êm. Bạn chỉ dùng một thao tác: giữ để drift, thả để chạy thẳng, để chiếc xe lượn theo con đường gấp khúc giữa trời. Nhịp giữ, thả đều đều rất dễ cuốn bạn vào. Đi càng xa xe càng nhanh, nên khi bắt đầu thấy hồi hộp thì đó là lúc nên dừng. Muốn tìm hiểu kỹ hơn về drift, đọc bài [hướng dẫn drift](post:drift-guide).
+![Coin Sort Chill màn Double Gold: năm chồng xu nhiều màu trong khay và một ô trống](/storage/blog/relaxing-games/coin-sort-chill-xep-dong-xu-double-gold.jpg)
 
-### 10. Kiếm Theo Nhịp ở tốc độ luyện tập
+[Coin Sort Chill](game:coin-sort-chill) đặt bạn trong một xưởng đúc tiền. Các chồng xu màu nằm trong một khay nhiều ô, và bạn chuyển xu qua lại cho tới khi mỗi ô có đủ bốn xu cùng màu. Đủ bộ thì bốn xu được đúc thành một đồng xu cấp cao hơn, sáng bóng.
 
-[Kiếm Theo Nhịp](game:kiem-theo-nhip) là game âm nhạc 3D chém khối neon theo nhịp trên 10 bản nhạc gốc. Tốc độ đầy đủ khá "đổ mồ hôi", nhưng chế độ luyện tập 70% biến nó thành trải nghiệm thong thả hơn: bạn chuyển động theo nhạc mà không bị hối thúc. Nếu âm nhạc giúp bạn thư giãn hơn giải đố, hãy thử game này.
+Chỉ xu cùng màu mới chồng lên nhau được, và ô đích phải còn chỗ. Mười màn có tên như First Mint, Rose Change, Pearl Counter, Blue Cabinet, Double Gold và House Collection, càng về sau càng nhiều màu và ít ô trống. Nếu không còn nước đi, màn kết thúc, nhưng nút Hoàn tác đưa khay và số lượt về như trước để bạn mở lại đường. Mô tả của game cũng nói rõ màn nào cũng giải được.
 
-{{games:drift-ngoan-ngoeo,kiem-theo-nhip}}
+Điều khiển: bấm hoặc chạm một chồng xu, rồi bấm ô cùng màu hoặc ô trống. Có bộ đếm số lượt, nút Tạm dừng và nút chọn màn.
 
-## Chơi sao cho thật sự thư giãn?
+Mẹo:
 
-Game chỉ là một nửa câu chuyện, cách chơi mới là nửa còn lại.
+- Làm trống một ô càng sớm càng tốt. Ô trống là công cụ hữu ích nhất.
+- Đừng chôn một màu dưới màu khác nếu chưa có kế hoạch đào nó ra.
+- Bí thì cứ Hoàn tác. Game không phạt bạn vì điều đó.
 
-- **Đặt giới hạn nhẹ nhàng.** "Ba màn rồi đi ngủ" giúp buổi chơi thư giãn không biến thành thức khuya.
-- **Giảm âm lượng hoặc tắt tiếng.** Bấm M trong hầu hết game của chúng tôi, bấm P hoặc Esc để tạm dừng bất cứ lúc nào.
-- **Đừng đua kỷ lục khi đang mệt.** Bảng xếp hạng rất vui, nhưng tối nay mục tiêu là thấy dễ chịu hơn, không phải giành hạng nhất.
-- **Chăm sóc đôi mắt.** Buổi tối nên giảm độ sáng màn hình và thỉnh thoảng nhìn ra xa.
-- **Hết dễ chịu thì dừng.** Màn nào làm bạn căng thẳng thì đổi game hoặc tắt máy nghỉ ngơi.
+### 300 Relax Puzzles: gỡ mũi tên không sợ sai
 
-Nếu thứ bạn đang cảm thấy là chán hơn là mệt, danh sách [chán quá chơi gì](post:bored-games) đã chia game theo tâm trạng, còn giờ nghỉ ngắn ở công ty thì có bài [game giải trí 5 phút](post:quick-games-for-breaks).
+![300 Relax Puzzles màn First Steps: một ô mũi tên vừa trượt đi, được 100 điểm](/storage/blog/relaxing-games/300-relax-puzzles-go-mui-ten.jpg)
 
-## Lưu ý khi căng thẳng kéo dài
+[300 Relax Puzzles](game:chill-puzzle-300) là game gỡ ô mũi tên. Mỗi ô trên bàn chỉ về một hướng: lên, xuống, trái hoặc phải. Một ô chỉ trượt ra được khi cả đường phía trước nó trống. Bạn tìm đúng thứ tự, và bàn cờ tan dần từng ô.
 
-Game nhẹ nhàng có thể là cách thư giãn dễ chịu sau một ngày mệt mỏi, nhưng không phải là phương pháp điều trị căng thẳng kéo dài, lo âu hay buồn chán triền miên. Nếu căng thẳng ảnh hưởng tới giấc ngủ, công việc, các mối quan hệ hay sức khoẻ của bạn nhiều tuần liền, hãy nói chuyện với bác sĩ, chuyên gia tâm lý hoặc một người bạn tin tưởng. Tìm sự giúp đỡ là một bước đi sáng suốt, không phải dấu hiệu yếu đuối.
+Bản hiện tại có 10 bàn làm tay, từ First Steps nhỏ xíu qua Windmill, Lantern, Double Loop tới Woven Paths, Still Water và Quiet Labyrinth. Bàn lớn dần từ vài ô lên 8 x 8.
+
+Game có hai chế độ, và chế độ đầu là lý do mình xếp nó vào danh sách. Chế độ Relax (nút Thư giãn ở bản tiếng Việt) không phạt khi bấm sai, bạn thử thoải mái. Chế độ Focus (Tập trung) cho ba mạng, hết mạng là hết lượt chơi. Ngoài ra có nút gợi ý làm sáng một ô gỡ được an toàn.
+
+Điều khiển: bấm hoặc chạm vào ô có đường ra mép bàn trống. Bằng bàn phím, di chuyển giữa các ô bằng phím mũi tên và nhấn Enter để gỡ ô đang chọn. Esc để tạm dừng.
+
+Mẹo:
+
+- Bắt đầu với các ô đang chỉ thẳng ra mép bàn. Chúng thường gỡ được ngay.
+- Tìm ô đang chặn nhiều ô khác và tính ngược từ đó.
+- Chơi Relax trước cho quen, rồi mới thử Focus.
+
+### Zen Tile Triple: ghép ba ô trong vườn ngọc
+
+![Zen Tile Triple màn Lotus Court: các ô Lá, Mặt trời, Sóng xếp lớp, thanh 7 ô bên dưới còn trống](/storage/blog/relaxing-games/zen-tile-triple-ghep-ba-lotus-court.jpg)
+
+[Zen Tile Triple](game:zen-tile-triple) là game ghép ô màu xanh ngọc. Các ô có ký hiệu đơn giản xếp thành nhiều lớp, bạn chạm ô lộ ra để đưa vào thanh bảy ô bên dưới. Ba ô giống nhau trong thanh thì biến mất. Mục tiêu là dọn hết các lớp trước khi thanh đầy.
+
+Mười màn đi qua First Light, Still Water, Bamboo Path, Lotus Court, Hidden Spring, Moon Bridge, Jade Labyrinth, Cloud Pavilion, Silent Peaks và Eternal Garden. Màn đầu chỉ có ba ký hiệu trên một chồng nhỏ. Các màn sau dùng tới tám ký hiệu: Lá, Mặt trời, Sóng, Sen, Trăng, Đá, Gió và Tia sáng, với nhiều lớp cao hơn che ô bên dưới. Mỗi lớp lệch nhẹ so với lớp dưới, nên bạn nhìn được ô nào đang che ô nào.
+
+Đây là game duy nhất trong nhóm xếp đặt có thể thua thật: thanh bảy ô đầy là hết màn. Nhưng không có đồng hồ, nên bạn vẫn ngồi tính từng ô được. Có một khoảng combo khoảng bốn giây rưỡi thưởng cho những lần ghép nhanh, bỏ qua nó cũng chẳng sao.
+
+Điều khiển: bấm hoặc chạm ô lộ ra. Chuột và cảm ứng đều được. Chọn màn từ danh sách.
+
+Mẹo:
+
+- Nhìn ô ở lớp dưới trước khi chọn.
+- Ưu tiên ký hiệu đã có một ô trong thanh.
+- Luôn giữ hai ô trống trong thanh làm khoảng an toàn.
+
+## Game có một thế giới nhỏ để khám phá
+
+### Yarnglen: đan đường đi bằng len qua bảy hòn đảo
+
+![Game nhẹ nhàng thư giãn Yarnglen: nhân vật vừa khâu đường bằng len trên đảo First Stitches, giỏ len còn 0/2](/storage/blog/relaxing-games/game-nhe-nhang-thu-gian-yarnglen-dan-duong-len.jpg)
+
+[Yarnglen](game:yarnglen) là game giải đố phiêu lưu trên bảy hòn đảo như được khâu bằng vải. Bạn điều khiển một nhân vật nhỏ, và mỗi lần bước qua một khoảng trống là khâu thêm một đoạn đường bằng len. Giỏ len có giới hạn, hiện ở khung bên trái với dòng Sợi trong giỏ (bản tiếng Anh ghi YARN IN BASKET), góc phải là số hoa đã nhặt và điểm. Cuộn len trên đường giúp nạp đầy giỏ, còn bụi gai thì chặn lối.
+
+Mục tiêu mỗi đảo: nhặt hết hoa, khi đó lá cờ đuôi nheo mở ra, rồi đi tới lá cờ để hoàn thành. Cái thú của game nằm ở chỗ tính len: đi ra những bông hoa xa ngoài rìa rồi có còn len để quay về không. Một đường khâu vào ngõ cụt có thể làm bạn kẹt lại không còn len.
+
+Các màn có tên First Stitches, Clover Crossing, Buttercup Cay, Aster Reach, Moonlight Detour và Golden Knots. Nếu lỡ bước sai, nút Mend last step lùi lại một bước, nhưng chỉ dùng được một lần. Nút Tạm dừng và Khởi động lại luôn có ở góc dưới màn hình, và bạn chọn đảo ở phần chọn màn.
+
+Điều khiển: trên máy tính dùng phím mũi tên. Trên điện thoại, chạm hoặc vuốt theo hướng muốn đi.
+
+Mẹo:
+
+- Đếm len trước khi bước qua một khoảng trống.
+- Đi theo các cuộn len để giỏ luôn đủ cho những đoạn dài.
+- Để lại một đường mà bạn có thể đi ngược về.
+
+### Kitty Fishing Bay: câu cá với thuyền trưởng mèo
+
+![Kitty Fishing Bay ở điểm câu Sunny Shoals: lưỡi câu đang chìm giữa đàn cá, mục tiêu 55 điểm](/storage/blog/relaxing-games/kitty-fishing-bay-luoi-cau-dang-chim.jpg)
+
+[Kitty Fishing Bay](game:kitty-fishing-bay) cho bạn một chú mèo thuyền trưởng trên chiếc thuyền gỗ dưới nắng. Chạm để thả lưỡi câu, lái nó sang trái phải khi chìm xuống, móc cá trên đường đi rồi kéo lên. Mỗi lần thả chỉ mang được một số cá nhất định, nên cái khéo là chọn cá nào để móc.
+
+Mười điểm câu sâu dần và khó dần, từ Sunny Shoals, Coral Garden tới Jelly Lagoon, Moonlit Trench và Captain's Deep. Mỗi điểm cho ba lần thả, và bạn phải đạt mục tiêu điểm, tăng từ 55 ở điểm đầu lên 575 ở điểm cuối.
+
+| Cá | Điểm |
+|---|---|
+| Sun Tang | 10 |
+| Clownfish | 15 |
+| Mint Wrasse | 20 |
+| Orchid Angel (hiếm) | 30 |
+| Golden Koi (hiếm) | 45 |
+| Moonfin (hiếm) | 60 |
+
+Từ Jelly Lagoon trở đi có sứa trôi trong nước và dòng chảy đẩy lưỡi câu lệch đi. Chạm sứa là mất mẻ cá. Game còn ghi lại lần lặn sâu nhất của bạn.
+
+Điều khiển: chạm hoặc bấm để thả câu, rồi kéo sang trái phải để lái. Trên bàn phím, Space để thả và phím mũi tên trái phải để lái. Cá móc được cả lúc lưỡi câu đi xuống lẫn lúc kéo lên.
+
+Mẹo:
+
+- Khi lưỡi câu còn chỗ, nhắm cá hiếm nhiều điểm.
+- Tránh xa sứa.
+- Tính trước cả ba lần thả, đừng để lần cuối phải gánh hết mục tiêu.
+
+Game này có giới hạn, nhưng nhịp rất chậm: không có đồng hồ, lưỡi câu chìm từ từ, bạn có thời gian ngắm cá bơi.
+
+### Blossom Garden Sim: trồng hoa, tưới nước, ghép hoa quý
+
+![Blossom Garden Sim khu vườn First Light: các ô đất đã gieo hạt và hai bông hoa vừa nở](/storage/blog/relaxing-games/blossom-garden-sim-gieo-hat-tuoi-hoa.jpg)
+
+[Blossom Garden Sim](game:blossom-garden-sim) là game ghép hoa có giới hạn lượt trong một khu vườn nhỏ chia thành các ô đất. Bạn gieo hạt, tưới nước, rồi ghép hai bông giống nhau để ra loại hoa hiếm hơn. Mỗi khu vườn yêu cầu hái đủ một số bó hoa, trong đó ít nhất một bông thuộc cấp hiếm được chỉ định, trước khi hết lượt.
+
+Cách trồng rất đơn giản: chạm ô đất để gieo, tưới nụ hai lần là nở. Chạm hai bông giống nhau nằm cạnh nhau để ghép thành cấp tiếp theo, đi từ Dawn Daisy, Blush Poppy, Lilac Aster, Moon Orchid lên Sun Crown. Chỉ ghép được hai ô cạnh nhau theo hàng ngang hoặc dọc. Ghép chéo thì bị từ chối, và may là không mất lượt.
+
+Mười khu vườn là First Light, Honey Lane, Rose Arbor, Rain Hollow, Lilac Walk, Fern Gate, Moon Terrace, Glass House, Star Orchard và Sun Court, chọn trong danh sách màn ở màn hình đầu. Game đếm số khu vườn bạn đã hoàn thành.
+
+Điều khiển: chạm hoặc bấm chuột. Chạm đất để gieo, chạm nụ để tưới, chạm một bông rồi chạm bông giống nó bên cạnh để ghép, chạm bông đã sẵn sàng thêm lần nữa để hái.
+
+Mẹo:
+
+- Tính chỗ ghép trước khi tưới, để mỗi nụ nở ra ngay cạnh bông cùng loại.
+- Xem bông mục tiêu của khu vườn và làm nó trước.
+- Bàn đã đủ cặp thì đừng phí lượt gieo thêm.
+
+## Chọn game theo tâm trạng
+
+Cùng là muốn thư giãn, nhưng mệt kiểu nào thì hợp game kiểu đó. Mình gợi ý theo vài tình huống quen thuộc:
+
+- Vừa họp xong, đầu còn nóng: Cyber Wooden Fish. Gõ đều tay vài chục cái, không cần nghĩ gì. Nếu vẫn chưa nguôi, bật Tự động tụng kinh rồi ngồi nghe.
+- Buồn chán, muốn có cái gì dễ thương nhìn: Kitty Fishing Bay hoặc Yarnglen. Hai game có màu sắc ấm và nhân vật nhỏ xinh.
+- Phòng bừa bộn mà chưa muốn dọn: Chroma Pour Lab hoặc Coin Sort Chill. Xếp gọn trong game trước, biết đâu sau đó có hứng dọn thật.
+- Muốn giữ đầu óc hoạt động nhưng không căng: 300 Relax Puzzles ở chế độ Relax, hoặc Blossom Garden Sim.
+- Có mười phút trước khi ngủ: Zen Tile Triple, một hai màn đầu. Giao diện xanh ngọc khá dịu mắt.
+
+## Chơi thế nào để game thật sự giúp thư giãn
+
+Game thư giãn vẫn có thể làm bạn căng thẳng nếu chơi sai cách. Vài thói quen mình thấy có ích:
+
+- Chọn chế độ ít áp lực nhất có sẵn. 300 Relax Puzzles có Relax, Cyber Wooden Fish có chơi tự do. Đừng mở Focus hay Journey khi đang mệt.
+- Dùng Hoàn tác không ngại. Chroma Pour Lab và Coin Sort Chill đều có, và không trừ điểm gì đáng kể.
+- Đặt giới hạn trước khi mở game, ví dụ "ba màn rồi nghỉ". Game có màn ngắn rất dễ kéo thành một tiếng.
+- Thử bật âm thanh. Tiếng mõ, tiếng nước đổ, tiếng xu là một phần lý do những game này dễ chịu. Nếu đang ở văn phòng thì đeo tai nghe.
+- Kẹt một màn thì đổi game. Cả tám game đều cho chọn màn, quay lại sau là được.
+
+Nếu bạn thích kiểu game arcade đơn giản hơn, [Gold Miner Classic](game:gold-miner) cũng là game nhẹ đầu: thả móc, kéo vàng lên, đạt đủ tiền là qua màn. Game có đồng hồ đếm ngược nên không "chill" bằng tám game trên, nhưng luật dễ hiểu và chơi rất cuốn. Bài [mẹo chơi game đào vàng](post:gold-miner-tips) có cách dùng bom và chọn món để kéo. Muốn xem thêm game ở mọi thể loại, có bài [20 game online chơi trên trình duyệt không cần tải](post:free-browser-games). Hoặc vào thẳng mục [game giải trí](category:casual) và [game giải đố](category:puzzle).
 
 ## Câu hỏi thường gặp
 
-### Chơi game gì để giải tỏa căng thẳng?
+### Game chill xả stress nào dễ chơi nhất?
 
-Thường là game giải đố và game giải trí nhẹ không ép thời gian, không giới hạn mạng, điều khiển đơn giản, như game xoay ống nước, game xếp kẹo hay một ván cờ chậm rãi với máy mức Dễ.
+Cyber Wooden Fish. Chỉ cần bấm, chạm hoặc nhấn Space để gõ mõ, chế độ chơi tự do không có thắng thua.
 
-### Chơi game có thật sự giúp giảm stress không?
+### Có game giải trí xả stress miễn phí nào không cần tải không?
 
-Với nhiều người, chơi một lúc game nhẹ nhàng giúp đầu óc thả lỏng và thấy dễ chịu hơn. Hiệu quả khác nhau ở mỗi người, và game không thay thế được sự hỗ trợ chuyên môn khi căng thẳng nghiêm trọng.
+Cả 8 game trong bài đều miễn phí và chạy trên trình duyệt, không cần tải, không cần cài đặt. Bạn chơi được ngay với tư cách khách.
 
-### Các game thư giãn này có miễn phí không?
+### Game nhẹ nhàng thư giãn nào chơi được trên điện thoại?
 
-Có. Cả 10 game đều miễn phí, chơi ngay trên trình duyệt máy tính và điện thoại, không cần tải.
+Cả 8 game đều có điều khiển cảm ứng. Yarnglen dùng vuốt hoặc chạm theo hướng đi, Kitty Fishing Bay dùng chạm để thả câu rồi kéo để lái, các game còn lại chỉ cần chạm. Trừ Yarnglen là game màn hình ngang, bảy game còn lại là màn hình dọc, cầm điện thoại đứng là vừa.
 
-### Nên thử game thư giãn nào trước?
+### Game thư giãn nào không bao giờ thua?
 
-Hãy bắt đầu với Đường Ống Làng Quê: các màn thường không có áp lực thời gian, nhạc nền êm dịu và có gợi ý khi bí.
+Cyber Wooden Fish ở chế độ chơi tự do, và 300 Relax Puzzles ở chế độ Relax (bấm sai không bị phạt). Chroma Pour Lab và Coin Sort Chill có thể bị kẹt, nhưng nút Hoàn tác giúp bạn gỡ ra.
 
-## Thả lỏng thôi nào
+### Có game thư giãn nào hợp với trẻ em không?
 
-Chọn một game hợp với năng lượng còn lại của bạn và dành cho mình mười phút yên tĩnh. Dẫn nước về ruộng trong [Đường Ống Làng Quê](game:duong-ong-lang-que), nổ vài chuỗi kẹo trong [Thung Lũng Kẹo](game:thung-lung-keo) hay đánh một ván [Cờ Vua](game:co-vua) mức Dễ. Sau đó khám phá thêm những game nhẹ nhàng trong mục [game giải đố](category:puzzle), [game giải trí nhẹ](category:casual) và [game cờ & bài](category:board). Tạo tài khoản miễn phí để lưu tiến trình, nhận XP và huy hiệu khi chơi.
+Kitty Fishing Bay và Blossom Garden Sim có hình ảnh dễ thương và luật đơn giản, không có bạo lực. Chroma Pour Lab ở mấy màn đầu cũng dễ cho trẻ làm quen với việc sắp xếp.
+
+### Có phải tạo tài khoản để chơi không?
+
+Không. Tài khoản miễn phí chỉ để lưu XP, cấp độ và huy hiệu.

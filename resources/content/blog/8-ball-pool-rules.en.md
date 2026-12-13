@@ -1,126 +1,221 @@
 ---
 slug: 8-ball-pool-rules-and-tips
-title: 8 Ball Pool Rules and Tips: The Complete 2026 Guide
-description: 8 ball pool rules explained simply: the rack, break, solids and stripes, fouls, ball in hand and sinking the 8, plus aiming tips to win more racks.
-date: 2026-11-22
-cover: bida-8-bi
-games: bida-8-bi, bong-ban-toc-do, bong-da-dau-to, co-vua, co-ca-ngua
-categories: sports, board
+title: 8 ball pool rules: a plain guide, plus 3 free pool games to practise
+description: 8 ball pool rules in plain English: the rack, the break, solids vs stripes, when you can shoot the 8, fouls and instant losses. Plus three free browser pool games to try them.
+date: 2027-01-13T19:00:00+07:00
+updated: 2027-01-13T19:00:00+07:00
+cover: billiards-3d-pro
+games: billiards-3d-pro, pool-2pg, billiards-trick-shot
+categories: sports
 ---
-8-ball is the most widely played pool game in the world. Two players share 15 numbered balls: one player must pocket the solids (1 to 7), the other the stripes (9 to 15), and whoever clears their group and then legally pockets the black 8 ball wins. Pocket the 8 too early, or in the wrong pocket, and you lose on the spot.
+8 ball pool rules come down to this: break the rack of 15 balls, claim either the solids (1 to 7) or the stripes (9 to 15), pocket all seven of your group, then legally pocket the black 8 ball to win. Sink the 8 before your group is cleared, or scratch while potting it, and you lose the game on the spot.
 
-That is the heart of the **8 ball pool rules**. Below you will find the full rules in the order a game actually unfolds, the fouls that cost players most often, and practical **8 ball pool tips** on aiming and cue ball control. The rules here follow the standard international rules; for the official wording, see the [World Pool-Billiard Association rules](https://wpapool.com/rules-of-play/).
+Everything else is detail: how the rack is set, what counts as a legal break, which shots are fouls and what happens after one. This guide goes through each rule in the order you meet it at the table. Then it shows where to play 8-ball for free in your browser, in the Classic 8-Ball mode of [3D Billiards Pro](game:billiards-3d-pro) on gamehotcc, and two more pool games that are good for practising specific shots.
 
-## Equipment you need
+All three games are free, run in the browser with nothing to install, and work with a mouse or a touch screen.
 
-- **Table:** a rectangular table with six pockets (four corners, two side pockets) and cushions (rails) on every side.
-- **Cue ball:** the plain white ball, the only ball you strike with the cue.
-- **Object balls:** 15 balls. Balls 1 to 7 are solid colours, balls 9 to 15 are striped, and the 8 is black.
-- **Cue and triangle:** a cue stick for each player and a triangle rack to set up the balls.
+{{games:billiards-3d-pro,pool-2pg,billiards-trick-shot}}
 
-The **head string** is an imaginary line across the table a quarter of its length from the end you break from. The area behind it is often called the kitchen. The **foot spot** is the marked point at the opposite end where the rack is placed.
+## 8 ball pool rules, step by step
 
-## How to rack for 8-ball
+### The balls and the table
 
-Rack the 15 object balls tightly in the triangle with the front (apex) ball on the foot spot. The 8 ball goes in the centre of the third row, which is the first ball directly below the apex ball. Place one solid and one stripe in the two back corners. Fill the rest randomly.
+An 8-ball game uses 16 balls on a six-pocket table:
 
-## The break shot
+- One white cue ball, the only ball you strike with the cue.
+- Seven solids, numbered 1 to 7.
+- Seven stripes, numbered 9 to 15.
+- The black 8 ball.
 
-The breaker places the cue ball anywhere behind the head string and strikes the rack. A break is **legal** if the breaker pockets at least one ball, or drives at least four object balls to a cushion.
+The six pockets are the four corners and one in the middle of each long rail.
 
-- **Illegal break:** the opponent can either accept the table as it lies or have the balls re-racked and break (or let the original breaker break again).
-- **Scratch on the break:** pocketing the cue ball is a foul. Pocketed object balls stay down and the opponent gets ball in hand.
-- **8 ball on the break:** under international rules this is not a loss. The breaker can re-spot the 8 and continue or re-rack and break again. Many casual tables play it as an instant win (or loss), so agree before you start.
+### Racking
 
-## Open table: choosing solids or stripes
+The 15 object balls go into a triangle with the apex ball on the foot spot. The 8 ball sits in the centre of the third row. Most players put one solid and one stripe in the two back corners and mix the rest. In a browser game the rack is set for you.
 
-After the break the table is **open**, meaning nobody owns a group yet. You may hit any solid or stripe first while trying to pocket a called ball. Balls pocketed on the break do not decide groups.
+### The break
 
-Your group is set the first time you legally pocket a called ball after the break. Pocket a stripe and you have stripes for the rest of the rack; your opponent has solids.
+The breaker places the cue ball behind the head string (the line across the top quarter of the table) and hits the rack. Under standard rules a legal break must pot a ball or drive at least four balls to a cushion. Casual games often skip that test and just ask for a hard break.
 
-## What counts as a legal shot
+If the 8 drops on the break, rule sets differ. Some re-rack, some give the breaker the win, some let the breaker choose. Agree on it before you start if you are playing with friends.
 
-On every shot after the break you must do two things:
+### Open table and claiming a group
 
-1. Make the cue ball strike a ball of **your own group first** (any solid or stripe if the table is still open).
-2. After that contact, **pocket a ball** or make **any ball** (including the cue ball) touch a cushion.
+After the break the table is "open": nobody owns solids or stripes yet. The first player to legally pot a ball after the break claims that ball's group. Pot the 3 and you are on solids; your opponent gets stripes.
 
-If you legally pocket one of your balls, you keep shooting. If you miss without fouling, your turn ends and your opponent plays the table as it lies.
+3D Billiards Pro handles this for you. When I tried it, a solid dropped into a side pocket on the break and the line under the mode title changed to "Solids are yours. Save the 8 for last."
 
-### Calling your shots
+### Taking turns
 
-In standard rules you call the ball and the pocket for any shot that is not obvious. Bank shots, kicks and combinations should always be called. You never have to say how the ball will get there, only which ball and which pocket. On the 8 ball, the pocket must always be called.
+You keep shooting as long as you pot a ball from your own group on each shot. A miss or a foul passes the turn. If one of your opponent's balls also drops on a legal shot, it stays down and helps them.
 
-## Fouls and ball in hand
+### Shooting the 8
 
-The common fouls are:
+Only once your whole group is off the table does the 8 become your target. In most league and bar rules you must call the pocket for the 8 ball before you shoot. If it goes into a different pocket, you lose.
 
-- **Scratch:** the cue ball goes into a pocket.
-- **Wrong ball first:** the cue ball hits an opponent's ball (or the 8 before your group is cleared) first, or hits nothing at all.
-- **No cushion:** after contact, nothing is pocketed and no ball reaches a cushion.
-- **Ball off the table:** the cue ball or an object ball jumps off the table.
-- **Touching or double hits:** touching a ball with your hand, clothing or cue, or striking the cue ball twice (push shots).
-- **No foot on the floor:** at least one foot must touch the floor while you shoot.
+### Fouls
 
-The penalty for any foul is **ball in hand**: your opponent may place the cue ball anywhere on the table before shooting. That is a big advantage, which is why avoiding fouls matters as much as potting.
+A foul ends your turn, and under standard rules your opponent gets ball in hand: they can place the cue ball anywhere on the table. Common fouls:
 
-## Pocketing the 8 ball and how you can lose
+- Scratching, which means the cue ball goes into a pocket.
+- The cue ball hits nothing, or hits an opponent's ball (or the 8) first.
+- After the cue ball makes contact, no ball is pocketed and no ball hits a cushion.
+- Knocking a ball off the table.
 
-Once your group is cleared, the 8 becomes your target. Call the pocket and sink it legally to win. You **lose the rack** immediately if you:
+### Ways to lose instantly
 
-- Pocket the 8 before your group is cleared.
-- Pocket the 8 in a pocket other than the one you called.
-- Scratch or foul on the same shot that pockets the 8.
-- Knock the 8 off the table.
+- Potting the 8 before your group is cleared.
+- Scratching on the shot that pots the 8.
+- Potting the 8 into a pocket you did not call.
+- Knocking the 8 off the table.
 
-Fouling while shooting at the 8 without pocketing it is just a normal foul: your opponent gets ball in hand.
+House rules vary. Plenty of pubs place the cue ball behind the head string after a scratch instead of giving full ball in hand, and many casual players only call the pocket on the 8. When two people are arguing about a rule, the answer is usually "whatever you agreed before the first break".
 
-## 8 ball pool tips for beginners
+## Which of the three pool games to play
 
-### Aim with the ghost ball
+| Game | What it is | Balls | Shot limit | Two players | Controls |
+|---|---|---|---|---|---|
+| 3D Billiards Pro | Classic 8-Ball solo, or a 10-stage Tour | Full 15-ball rack in Classic 8-Ball | 18 in Classic 8-Ball, a handful per Tour stage | No | Drag on the table to aim, drag the power bar and release |
+| Pool 2pg | Pool puzzle with 10 stages | Three balls at first, more later | 8 to 14 | Yes, same device, turns | Mouse or touch: drag back and release |
+| Billiards Trick Shot | 10 shot drills | One ball in the first drill, a full rack in the last | 3 in the first drill, 10 in the last | No | Drag to aim and set power, or arrow keys plus Space |
 
-Imagine a "ghost" cue ball touching the object ball on the exact opposite side from the pocket. Aim your cue ball to arrive where that ghost sits. This simple picture fixes most missed cuts, especially thin ones.
+If you want actual 8-ball, open 3D Billiards Pro. If you have a friend next to you, Pool 2pg. If you keep missing cut shots or bank shots, Billiards Trick Shot lets you drill them one at a time.
 
-### Hit the centre first
+## Playing 8-ball in 3D Billiards Pro
 
-Before you add spin, learn to hit the cue ball dead centre. A firm centre hit that stops the cue ball the moment it hits a straight-in object ball is called a **stun** shot. It is the most reliable way to control where the cue ball ends up.
+![3D Billiards Pro Classic 8-Ball mode: the 15-ball rack, dotted aiming guide and 18 shots left](/storage/blog/8-ball-pool-rules/3d-billiards-pro-classic-8-ball-rack.jpg)
 
-### Follow and draw
+[3D Billiards Pro](game:billiards-3d-pro) is a 3D pool game with a dotted guideline that shows where the cue ball will travel and how it rebounds off a cushion. The table in my session had dark red felt, wooden rails and six black pockets. The title screen offers two modes, Stage Tour and Classic 8-Ball.
 
-- **Follow:** hit above centre and the cue ball keeps rolling forward after contact.
-- **Draw:** hit below centre and the cue ball spins back toward you. Draw needs a smooth, level stroke.
-- **Side spin (English):** hitting left or right of centre changes the angle off the cushion. Use it sparingly until your centre ball is consistent.
+### Classic 8-Ball mode
 
-### Think one ball ahead
+This is a solo game with the full 15-ball rack. The line under the mode name sums up the rules: "Break the rack, claim a group, then clear it before the 8."
 
-Good players do not just pot the ball in front of them, they leave the cue ball in a good spot for the next one. Plan two or three balls ahead, clear trouble balls early (for example, two balls touching on a cushion) and keep one easy ball near a pocket as an insurance shot.
+The screen shows:
 
-### Play safe when needed
+- Score in the top right. Each pot pops a small bonus next to the pocket, such as +100 or +150.
+- Shots left, starting at 18.
+- An On the table panel in the bottom left listing the balls still to pot. Once you have a group, it lists only your group.
+- A Shot power bar in the bottom right.
 
-If you have no good shot, a **safety** that leaves the cue ball hidden behind other balls can win the rack. You still need a legal hit and a ball to a cushion.
+![8 ball pool rules in action: after the break 3D Billiards Pro says solids are yours, save the 8 for last](/storage/blog/8-ball-pool-rules/8-ball-pool-rules-after-break-solids-claimed.jpg)
 
-## Practise with Pool Master 8
+With no opponent, the 18-shot limit is the pressure. You need eight pots (seven of your group plus the 8), so you can afford roughly ten misses. Leave the cue ball tight on a rail or hidden behind the other group a few times and that margin disappears.
 
-[Pool Master 8](game:bida-8-bi) is our free pool game with real physics: elastic collisions, slide-to-roll friction and true cushion rebounds. It plays classic 8-ball rules, where fouls give your opponent ball in hand and sinking the 8 too early loses the rack. Pot your whole group, solids or stripes, then sink the 8 to win.
+### Stage Tour
 
-{{games:bida-8-bi}}
+Tour is ten stages with fixed layouts and only a few shots each. The names hint at the shot you need: Opening Shot, Soft Touch, Off the Rail, Cross Table, The Combination and Championship Rack. Several stages are built around bank shots. Clear the table to move on.
 
-It is a great place to practise everything above:
+### Controls
 
-- **Aim and power:** on desktop, move the mouse to aim (click to lock, mouse wheel or arrow keys for fine aim), then pull the POWER bar down and release, or hold Space to charge. On mobile, drag to rotate, tap a ball to aim at it and pull the POWER bar.
-- **Spin:** tap the small white SPIN ball to pick the contact point. Low gives draw, high gives follow, and the sides change the cushion rebound.
-- **Opponents:** 5 CPU opponents, from Rookie Teo to The Cue Phantom, plus a 4-round knockout tournament.
-- **Trick shots:** 34 one-shot puzzles, from warm-up to brain-melting.
-- **Cues:** 5 cues with different power, aim and spin stats, bought with coins you earn.
+- Desktop: drag across the table to aim and watch the guideline, then drag the Shot power slider to the right and release.
+- Mobile: the same with your finger.
+- The three round buttons in the top right are sound, restart and pause. From pause you can go back to the main menu.
 
-The fewer shots you need to win, the higher you climb the [leaderboards](page:leaderboard).
+After each shot the hint under the power bar reads "Wait for the balls to settle". You cannot shoot again until everything stops.
 
-## More sports games to try
+### Tips for 3D Billiards Pro
 
-Want a different kind of ball game? [Spin Rally Arena](game:bong-ban-toc-do) puts you behind the paddle in first-person table tennis with real spin physics, while [Big Head Kickoff](game:bong-da-dau-to) is a wacky 60-second 1v1 soccer match. For a calmer challenge, learn the [Ludo rules](post:ludo-rules) and play [Pony Race Ludo](game:co-ca-ngua), or test your thinking in [Chess](game:co-vua).
+- Before a bank shot, look at the part of the guideline after the cushion. It shows the rebound, so you do not have to guess the angle.
+- Use soft power on short, simple pots. Hard shots send the cue ball wandering and invite a scratch.
+- In Tour, plan the order of balls before the first shot, since there are very few.
+- My full-power break spread the rack across the whole table and dropped a ball straight away, which left plenty of open balls for the next shots.
 
-{{games:bong-ban-toc-do,bong-da-dau-to,co-ca-ngua}}
+## Pool 2pg: two players, one table, one device
 
-## Conclusion
+![Pool 2pg, Opening Rack: Player 1 pulls back the cue while the dotted guide shows contact on the 2 ball](/storage/blog/8-ball-pool-rules/pool-2pg-aiming-guide-opening-rack.jpg)
 
-8-ball rules come down to a few ideas: rack with the 8 in the middle, make a legal break, claim solids or stripes, hit your own group first, avoid fouls that give away ball in hand, and call the pocket for the 8. Combine that with ghost-ball aiming and basic cue ball control and you will win far more racks. Grab a cue in [Pool Master 8](game:bida-8-bi), or find more [sports games](category:sports) to play for free.
+[Pool 2pg](game:pool-2pg) is a pool puzzle on a green six-pocket table in a cosy break room. It is not a 15-ball 8-ball game. Each stage has a small group of coloured balls and a shot limit, and you clear them before the shots run out.
+
+Its draw is the 2 players mode. The title screen has 2 players and Solo. In a two-player game you take turns on the same device. The bar at the top shows Player 1, the stage (for example Stage 1/10, Opening Rack) and Player 2, and the active player's box lights up. The line under the table spells it out: "Player 1 · Tap to shoot · Pull back for power".
+
+![Pool 2pg two player mode: Player 2's turn, with the right-hand score box lit](/storage/blog/8-ball-pool-rules/pool-2pg-player-2-turn.jpg)
+
+The ten stages run from the three-ball Opening Rack and Side Pocket through Cross Table, Rail Runner, The Split, Corner Office, Traffic Jam, Long Game and After Hours to House Final. Shot limits grow from 8 to 14 and the felt changes colour from stage to stage. A scratch is a penalty, just like in 8-ball.
+
+Controls:
+
+- Desktop: move the mouse to aim, drag back to set power and release. Arrow keys also adjust the aim. A Power meter in the bottom right shows how hard you are about to hit.
+- Mobile: touch, drag back, lift your finger.
+- P or Esc pauses.
+
+Pool 2pg does not enforce 8-ball rules, but it trains the two habits 8-ball punishes you for lacking: not scratching, and thinking about where the cue ball stops. With two players, where the cue ball stops is the position you leave your opponent.
+
+- Use the cushions. A bank shot can reach a ball hiding behind another.
+- Soft shots are easier to control. Save full power for long, straight pots.
+
+For more games built for two people on one keyboard or screen, see [2 player games on one computer](post:two-player-games).
+
+## Billiards Trick Shot: drill one shot at a time
+
+![Billiards Trick Shot title screen with the Play button and drill 01 First Drop, 1 ball and 3 shots](/storage/blog/8-ball-pool-rules/billiards-trick-shot-drill-select-screen.jpg)
+
+[Billiards Trick Shot](game:billiards-trick-shot) is ten short drills on a six-pocket table, each with a fixed number of shots to clear every ball. The first, First Drop, is one ball and three shots, and the title screen says so: "1 ball · 3 shots". After that come The Cut, Across the Felt, One Rail, Traffic Control, Corner Office, Side Hustle, Rail Riders and Combo Club, and the last drill, The House Table, is a full rack to clear in ten shots.
+
+Each drill has a one-line hint, such as hitting the edge of a ball to change its angle or playing a ball off a cushion first, and the early drills show a guide for where to aim. In Combo Club, potting several balls with one shot builds a combo.
+
+For 8-ball players the drill names tell you what you are practising. The Cut is the thin cut you need when the object ball is not lined up with the pocket. One Rail and Rail Riders point at kicks and banks, the shots you need when an opponent's ball is in the way. Traffic Control and Corner Office suggest crowded tables, like the middle of an 8-ball rack. The House Table is the closest thing to a real game.
+
+Controls:
+
+- Mouse or touch: drag on the table to aim, pull the power slider back and release.
+- Keyboard: Left and Right arrows rotate the aim, Up and Down set power, Space or Enter shoots.
+- Restart retries a drill, Choose drill picks another, Esc pauses.
+
+## Strategy tips for 8-ball
+
+These apply to a real table and to Classic 8-Ball in 3D Billiards Pro.
+
+### Pick the easier group, not the easier first ball
+
+If the table is open after the break, look at both groups before you choose. The group with fewer balls clustered together or frozen to a rail is usually easier to run, even if its first pot is slightly harder.
+
+### Think two balls ahead
+
+Before every shot, choose the ball you are potting now and the ball you want next. Play the current shot so the cue ball stops with an easy angle on the next one. Good players are always at least one ball ahead of the shot they are playing.
+
+### Keep a path for the 8
+
+An 8 ball on the rail or buried among other balls is a hard last shot. While you clear your group, watch the line from the 8 to the nearest pocket, and if you can nudge it into open space legally, do it early.
+
+### Use only the power you need
+
+Beginners hit hard "to be safe". Hard shots make the cue ball travel far, stop unpredictably and drop into pockets. All three games give the same advice in their descriptions: short pots, soft touch.
+
+### Know when to play safe
+
+On a real table, when there is no shot you trust, you can roll the cue ball behind a blocker so your opponent has nothing good. A safety still has to be legal: hit your own group first, then get a ball to a cushion. In solo Classic 8-Ball there is nobody to play safe against, but every miss costs one of your 18 shots.
+
+### Aiming a cut shot
+
+Picture a "ghost ball" touching the object ball on the side opposite the pocket. Send the cue ball to where that ghost ball sits. The thinner the cut, the less speed the object ball gets, so thin cuts need a bit more power. The guideline in 3D Billiards Pro and Pool 2pg shows the contact point, which makes them a decent place to get used to this.
+
+## More to play
+
+If you want a change from pool, the [big head soccer game guide](post:big-head-soccer) covers Head Soccer 2022 and four more browser football games. All sports titles on the site are in [sports games](category:sports), and the wider list of [20 free browser games](post:free-browser-games) covers puzzles, racing and 3D.
+
+## FAQ
+
+### Where can I play 8 ball pool online for free?
+
+3D Billiards Pro on gamehotcc has a Classic 8-Ball mode with a full 15-ball rack. Open the game page and play as a guest, with nothing to download. A free account only saves XP, levels and badges.
+
+### When are you allowed to shoot the 8 ball?
+
+Only after every ball in your group (solids 1 to 7 or stripes 9 to 15) is pocketed. Potting the 8 before that loses the game.
+
+### What happens if you scratch in 8 ball pool?
+
+It is a foul. Your turn ends and your opponent usually gets ball in hand. If you scratch on the shot that pots the 8, you lose.
+
+### Do you have to call your shots in 8-ball?
+
+Under league rules you call every shot that is not obvious, and you always call the pocket for the 8. Many casual games only require calling the 8. Agree before you start.
+
+### Can two players play 8-ball on one computer?
+
+Of these three games, only Pool 2pg has a same-device two player mode, and it is a pool puzzle with a few balls per stage, not a full 8-ball rack. Classic 8-Ball in 3D Billiards Pro is solo with an 18-shot limit.
+
+### Do these pool games work on a phone?
+
+Yes. All three support touch: drag to aim, drag the power slider or pull back for power, then lift your finger. Turn the phone sideways for a bigger table.
