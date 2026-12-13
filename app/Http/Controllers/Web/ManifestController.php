@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Web;
 
 use App\Http\Controllers\Controller;
 use App\Support\Localization;
+use App\Support\SiteSettings;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 
@@ -23,7 +24,7 @@ class ManifestController extends Controller
 
         $start = lroute('home', [], $locale, false);
         $icon = fn (string $file, int $size, string $purpose = 'any') => [
-            'src' => "/icons/{$file}", 'sizes' => "{$size}x{$size}", 'type' => 'image/png', 'purpose' => $purpose,
+            'src' => SiteSettings::iconPath("icons/{$file}"), 'sizes' => "{$size}x{$size}", 'type' => 'image/png', 'purpose' => $purpose,
         ];
 
         return response()->json([
@@ -52,7 +53,7 @@ class ManifestController extends Controller
             ],
         ], 200, [
             'Content-Type' => 'application/manifest+json',
-            'Cache-Control' => 'public, max-age=3600',
+            'Cache-Control' => 'no-cache, must-revalidate',
         ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
     }
 }

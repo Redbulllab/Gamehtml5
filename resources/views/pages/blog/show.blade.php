@@ -24,7 +24,7 @@
                 'wordCount' => $post->words,
                 'mainEntityOfPage' => $post->url(),
                 'author' => ['@type' => 'Organization', 'name' => config('app.name'), 'url' => lroute('about')],
-                'publisher' => ['@type' => 'Organization', 'name' => config('app.name'), 'logo' => ['@type' => 'ImageObject', 'url' => asset('icons/icon-512.png')]],
+                'publisher' => ['@type' => 'Organization', 'name' => config('app.name'), 'logo' => ['@type' => 'ImageObject', 'url' => asset(\App\Support\SiteSettings::iconPath('icons/icon-512.png'))]],
             ]),
             [
                 '@type' => 'BreadcrumbList',

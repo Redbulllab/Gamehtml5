@@ -50,8 +50,7 @@
     @if ($adsMeta)<meta name="wg-ads" content="{{ json_encode($adsMeta) }}">@endif
     <x-favicon />
     {{-- Ứng dụng (PWA): "Thêm vào Màn hình chính" – mở không có thanh trình duyệt --}}
-    <link rel="manifest" href="{{ route('manifest', ['lang' => $locale]) }}">
-    <link rel="apple-touch-icon" href="{{ asset('icons/apple-touch-icon.png') }}">
+    <link rel="manifest" href="{{ route('manifest', ['lang' => $locale, 'v' => \App\Support\SiteSettings::iconVersion()]) }}">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="{{ config('app.name') }}">

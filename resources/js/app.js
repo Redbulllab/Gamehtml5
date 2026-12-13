@@ -9,7 +9,10 @@ loadAdsense(adsConfig());
 registerComponents(Alpine);
 if ('serviceWorker' in navigator && window.isSecureContext) {
     window.addEventListener('load', () => {
-        navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(() => {});
+        const icon = document.querySelector('link[rel="icon"]');
+        const version = icon ? new URL(icon.href).searchParams.get('v') : null;
+        const worker = version ? '/sw.js?v=' + encodeURIComponent(version) : '/sw.js';
+        navigator.serviceWorker.register(worker, { scope: '/' }).catch(() => {});
     });
 }
 window.Alpine = Alpine;

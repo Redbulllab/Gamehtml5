@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Web\SiteIconController;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -20,6 +21,11 @@ return Application::configure(basePath: dirname(__DIR__))
             // 2) Server realtime (chế độ online) gửi kết quả trận: máy với máy, ký HMAC => không session/CSRF
             Route::post('api/mp/results', \App\Http\Controllers\Api\MultiplayerResultController::class)
                 ->middleware('throttle:300,1')->name('mp.results');
+
+            // Icons are public and independent of the visitor's session.
+            Route::get('favicon.ico', SiteIconController::class);
+            Route::get('icons/{file}', SiteIconController::class)
+                ->whereIn('file', array_map(fn ($file) => preg_quote($file, '/'), array_keys(SiteIconController::SIZES)));
 
             // 3) Website chính
             Route::middleware('web')->group(base_path('routes/web.php'));
