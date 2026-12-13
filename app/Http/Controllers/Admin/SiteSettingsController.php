@@ -3,11 +3,14 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
+use App\Services\Media\SiteIcons;
 use App\Support\Localization;
 use App\Support\SiteSettings;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Storage;
+use Illuminate\Validation\ValidationException;
 
 class SiteSettingsController extends Controller
 {
@@ -19,7 +22,7 @@ class SiteSettingsController extends Controller
         return view('admin.settings', ['tab' => $tab, 'settings' => SiteSettings::current()]);
     }
 
-    public function update(Request $request)
+    public function update(Request $request, SiteIcons $icons)
     {
         $rules = [
             'hide_from_search' => 'sometimes|boolean',
@@ -51,11 +54,25 @@ class SiteSettingsController extends Controller
                     $values[$field] = null;
                 }
             }
-            $obsolete = DB::transaction(function () use ($values, $images) {
+            // LiteSpeed serves /favicon.ico directly from a link to this shared file.
+            $favicon = null;
+            if (array_key_exists('favicon', $values)) {
+                $favicon = $values['favicon']
+                    ? $icons->render($values['favicon'], 'favicon.ico')
+                    : File::get(resource_path('images/default-icons/favicon.ico'));
+                if ($favicon === null) {
+                    throw ValidationException::withMessages(['favicon' => __('validation.image', ['attribute' => 'favicon'])]);
+                }
+            }
+            $obsolete = DB::transaction(function () use ($values, $images, $favicon) {
                 $row = DB::table('site_settings')->where('id', 1);
                 $old = json_decode($row->lockForUpdate()->value('settings'), true, 512, JSON_THROW_ON_ERROR);
                 $new = array_replace($old, $values);
                 $row->update(['settings' => json_encode($new, JSON_THROW_ON_ERROR)]);
+                if ($favicon !== null) {
+                    $destination = Storage::disk('public')->path('site-favicon.ico');
+                    File::replace($destination, $favicon, 0644);
+                }
                 return array_diff(array_filter(array_intersect_key($old, array_flip($images))), $new);
             });
         } catch (\Throwable $error) {

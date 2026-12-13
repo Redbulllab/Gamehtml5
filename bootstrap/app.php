@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Web\SiteIconController;
+use App\Services\Media\SiteIcons;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -25,7 +26,7 @@ return Application::configure(basePath: dirname(__DIR__))
             // Icons are public and independent of the visitor's session.
             Route::get('favicon.ico', SiteIconController::class);
             Route::get('icons/{file}', SiteIconController::class)
-                ->whereIn('file', array_map(fn ($file) => preg_quote($file, '/'), array_keys(SiteIconController::SIZES)));
+                ->whereIn('file', array_map(fn ($file) => preg_quote($file, '/'), array_keys(SiteIcons::SIZES)));
 
             // 3) Website chính
             Route::middleware('web')->group(base_path('routes/web.php'));

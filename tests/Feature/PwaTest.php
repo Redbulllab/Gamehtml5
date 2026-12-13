@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 use App\Models\Game;
 use App\Models\GameVersion;
+use App\Models\User;
 use App\Support\SiteSettings;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
@@ -73,6 +74,21 @@ class PwaTest extends TestCase
         $png = $this->get($url)->assertOk()->getContent();
         $this->assertSame([192, 192], array_slice(getimagesizefromstring($png), 0, 2));
         $this->assertSame(0, imagecolorat(imagecreatefromstring($png), 96, 96) & 0xffffff);
+    }
+
+    public function test_admin_changes_refresh_the_static_litespeed_icon(): void
+    {
+        $disk = Storage::fake('public');
+        $this->actingAs(User::factory()->admin()->create());
+        $this->post(route('admin.settings.update'), [
+            'favicon' => UploadedFile::fake()->image('icon.png', 128, 128),
+        ])->assertSessionHasNoErrors();
+
+        $uploaded = $disk->get('site-favicon.ico');
+        $this->assertSame(pack('vvv', 0, 1, 4), substr($uploaded, 0, 6));
+        $this->post(route('admin.settings.update'), ['remove_favicon' => 1])->assertSessionHasNoErrors();
+        $this->assertNotSame($uploaded, $disk->get('site-favicon.ico'));
+        $this->assertSame(file_get_contents(resource_path('images/default-icons/favicon.ico')), $disk->get('site-favicon.ico'));
     }
 
     public function test_public_pages_omit_the_install_dialog_and_footer_trigger(): void
