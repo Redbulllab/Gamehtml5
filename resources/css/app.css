@@ -123,17 +123,19 @@ html { color-scheme: dark; }
     }
 }
 
-/* Mobile: hé thẻ kế tiếp để gợi ý vuốt ngang. */
+/* Một hàng cuộn ngang, trừ phần khoảng cách giữa các thẻ. */
 .wg-cat-grid {
-    @apply mb-6 grid gap-2 md:grid-cols-4 md:gap-3 xl:grid-cols-6;
-    @variant max-md {
-        @apply grid-flow-col auto-cols-[35%] snap-x overflow-x-auto;
-        scrollbar-width: none;
+    @apply mb-6 grid grid-flow-col auto-cols-[35%] snap-x gap-2 overflow-x-auto md:gap-3;
+    scrollbar-width: none;
+    @variant md {
+        grid-auto-columns: calc((100% - 3 * --spacing(3)) / 4);
+        scrollbar-width: thin;
     }
+    @variant lg { grid-auto-columns: calc((100% - 7 * --spacing(3)) / 8); }
 }
 .wg-cat-card {
     --cat: #60c5f1;
-    @apply relative flex h-20 min-w-0 items-end overflow-hidden rounded-2xl p-2.5 transition duration-200 max-md:snap-start md:h-28 md:p-4;
+    @apply relative flex h-20 min-w-0 items-end overflow-hidden rounded-2xl p-2.5 transition duration-200 snap-start md:h-28 md:p-4 lg:px-1.5 xl:px-3 2xl:px-4;
     color: var(--cat);
     background:
         linear-gradient(120deg, color-mix(in oklab, var(--cat) 32%, var(--color-ink-800)) 0%, var(--color-ink-800) 95%);
@@ -146,16 +148,14 @@ html { color-scheme: dark; }
     &:nth-child(6n + 6) { --cat: #a98bf5; }
 
     @variant md:hover {
-        transform: translateY(-2px);
-        box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--cat) 40%, transparent),
-                    0 8px 24px -8px color-mix(in oklab, var(--cat) 45%, transparent);
+        box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--cat) 40%, transparent);
     }
-    &:focus-visible { @apply outline-2 -outline-offset-2 md:outline-offset-2; outline-color: var(--cat); }
+    &:focus-visible { @apply outline-2 -outline-offset-2; outline-color: var(--cat); }
 }
 .wg-cat-icon {
     @apply absolute top-2 right-2.5 text-2xl leading-none transition-transform duration-200 md:top-3 md:right-4 md:text-[2.5rem];
     .wg-cat-card:hover & { transform: scale(1.08) rotate(-4deg); }
 }
 .wg-cat-name {
-    @apply truncate text-[13px] font-semibold md:pr-1 md:text-base;
+    @apply truncate text-[13px] font-semibold md:text-base lg:text-xs xl:text-sm 2xl:text-base;
 }
