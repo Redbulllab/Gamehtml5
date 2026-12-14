@@ -46,23 +46,7 @@
     <div class="grid gap-6 lg:grid-cols-[minmax(0,1fr)_300px]">
         {{-- Cột chính --}}
         <div class="min-w-0">
-            @if ($game->embed_url)
-                @php
-                    $isGameHotLibrary = str_starts_with($game->embed_url, 'https://games.gamehot.cc/play/');
-                    $frameUrl = $game->embed_url;
-                    if ($isGameHotLibrary && app()->getLocale() === 'vi') {
-                        $frameUrl = url()->query($frameUrl, ['lang' => 'vi']);
-                    }
-                @endphp
-                <iframe src="{{ $frameUrl }}" title="{{ $game->name }}"
-                        x-data x-on:wg:fullscreen.window="document.fullscreenElement ? document.exitFullscreen() : $el.requestFullscreen?.()"
-                        class="wg-play-surface block border-0"
-                        style="--game-ratio: {{ (int) $game->aspect_width }} / {{ (int) $game->aspect_height }}"
-                        sandbox="allow-scripts allow-pointer-lock allow-presentation{{ $isGameHotLibrary ? ' allow-same-origin allow-forms' : '' }}"
-                        allow="fullscreen; autoplay; gamepad" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-            @else
-                <x-game-frame :version="$game->currentVersion" :game="$game" autoplay />
-            @endif
+            <x-game-frame :game="$game" autoplay />
 
             <div x-data="gameActions(@js($actions))">
                 {{-- Thanh công cụ dưới khung game: tên game + yêu thích, báo lỗi, toàn màn hình --}}

@@ -69,22 +69,24 @@ export default function registerComponents(Alpine) {
         host: null,
         playing: false,
         fullscreen: false,
-        pseudo: false, // iOS Safari không hỗ trợ Fullscreen API cho div => phủ kín bằng CSS
+        rotateDismissed: false,
         portrait: false,
         touch: window.matchMedia('(pointer: coarse)').matches,
         init() {
             const mq = window.matchMedia('(orientation: portrait)');
             this.portrait = mq.matches;
             mq.addEventListener('change', (e) => (this.portrait = e.matches));
-            document.addEventListener('fullscreenchange', () => {
-                this.fullscreen = document.fullscreenElement === this.$refs.wrap;
-            });
+            const syncFullscreen = () => {
+                this.fullscreen = (document.fullscreenElement || document.webkitFullscreenElement) === this.$refs.wrap;
+            };
+            document.addEventListener('fullscreenchange', syncFullscreen);
+            document.addEventListener('webkitfullscreenchange', syncFullscreen);
             // Máy tính: tải game ngay khi vào trang (game tự có menu riêng).
             // Điện thoại: giữ nút "Chơi ngay" vì toàn màn hình chỉ bật được sau một cú chạm.
             if (autoplay && !this.touch) this.play({ userGesture: false });
         },
         get needsRotate() {
-            return this.playing && this.touch && orientation === 'landscape' && this.portrait;
+            return this.fullscreen && this.touch && orientation === 'landscape' && this.portrait && !this.rotateDismissed;
         },
         play({ userGesture = true } = {}) {
             if (this.playing) return;
@@ -108,34 +110,28 @@ export default function registerComponents(Alpine) {
             if (this.touch && userGesture) this.enterFullscreen();
         },
         async enterFullscreen() {
+            // Phủ kín bằng CSS ngay cả khi trình duyệt thiếu hoặc từ chối Fullscreen API.
+            this.fullscreen = true;
+            this.rotateDismissed = false;
             const el = this.$refs.wrap;
             try {
-                if (el.requestFullscreen) {
-                    await el.requestFullscreen({ navigationUI: 'hide' });
-                } else if (el.webkitRequestFullscreen) {
-                    el.webkitRequestFullscreen();
-                } else {
-                    throw new Error('unsupported');
-                }
-            } catch (_) {
-                this.pseudo = true;
-                document.documentElement.style.overflow = 'hidden';
-                return;
-            }
-            // Khóa hướng màn hình: chỉ Android Chrome hỗ trợ, lỗi thì bỏ qua
-            if (orientation !== 'any') {
-                try {
+                if (el.requestFullscreen) await el.requestFullscreen({ navigationUI: 'hide' });
+                else if (el.webkitRequestFullscreen) await el.webkitRequestFullscreen();
+                else return;
+                if (this.touch && this.fullscreen && orientation !== 'any') {
                     await screen.orientation?.lock?.(orientation);
-                } catch (_) { /* không hỗ trợ */ }
-            }
+                }
+            } catch { /* Khung CSS vẫn hoạt động nếu không thể mở toàn màn hình hoặc khóa hướng. */ }
         },
         exitFullscreen() {
+            this.fullscreen = false;
             if (document.fullscreenElement) document.exitFullscreen();
-            this.pseudo = false;
-            document.documentElement.style.overflow = '';
+            else if (document.webkitFullscreenElement) document.webkitExitFullscreen();
         },
         toggleFullscreen() {
-            this.fullscreen || this.pseudo ? this.exitFullscreen() : this.enterFullscreen();
+            if (this.fullscreen) return this.exitFullscreen();
+            if (!this.playing) this.play({ userGesture: false });
+            this.enterFullscreen();
         },
         toast(text, type = 'info') {
             const id = Date.now() + Math.random();

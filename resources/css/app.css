@@ -61,6 +61,16 @@ html { color-scheme: dark; }
     margin-inline: auto;
 }
 
+@container (height < 20rem) {
+    .wg-play-cover { display: none; }
+}
+
+html:has(.wg-fs) { overflow: hidden; }
+.wg-play-exit {
+    top: calc(env(safe-area-inset-top, 0px) + .5rem);
+    left: calc(env(safe-area-inset-left, 0px) + .5rem);
+}
+
 /* Toàn màn hình / phủ kín (cả khi mở như ứng dụng từ Màn hình chính): chừa tai thỏ và thanh Home trên iPhone.
    iframe là phần tử "thay thế": width/height auto KHÔNG tự giãn theo top/bottom mà co về 300×150
    => phải tính kích thước rõ ràng. Máy tính: các env() = 0 => phủ kín 100%. */

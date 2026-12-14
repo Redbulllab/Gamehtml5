@@ -69,10 +69,28 @@ class PublicPagesTest extends TestCase
 
         $this->get('/vi/game/ran-san-moi')->assertOk()
             ->assertSee('Rắn săn mồi')
-            ->assertSee('sandbox="allow-scripts', false)
+            ->assertSee('x-data="gameFrame(', false)
+            ->assertSee('sandbox="'.config('worldgame.games.iframe_sandbox').'"', false)
             ->assertSee(url('/game/ran-san-moi'), false); // hreflang + bộ chuyển ngôn ngữ
 
         $this->get('/game/ran-san-moi')->assertOk()->assertSee('Snake Hunt')->assertSee('How to play');
+    }
+
+    public function test_embeds_share_the_player_without_zip_permissions_or_sdk(): void
+    {
+        $game = Game::factory()->published()->create(['embed_url' => 'https://games.gamehot.cc/play/demo/index.html']);
+
+        $this->get($game->url('vi'))->assertOk()
+            ->assertSee('x-data="gameFrame(', false)->assertSee('Chơi ngay')->assertSee('Thoát toàn màn hình')
+            ->assertSee('index.html?lang=vi', false)
+            ->assertSee('sandbox="allow-scripts allow-pointer-lock allow-presentation allow-same-origin allow-forms"', false)
+            ->assertDontSee('gamesOrigin');
+
+        $game->update(['embed_url' => 'https://example.org/demo.html']);
+        $this->get($game->url('en'))->assertOk()
+            ->assertSee('Play now')->assertSee('Exit fullscreen')
+            ->assertSee('sandbox="allow-scripts allow-pointer-lock allow-presentation"', false)
+            ->assertDontSee('gamesOrigin');
     }
 
     public function test_draft_game_is_404_for_public_but_visible_to_admin(): void

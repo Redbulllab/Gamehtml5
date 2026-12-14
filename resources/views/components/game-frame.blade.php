@@ -1,17 +1,27 @@
-@props(['version', 'game' => null, 'autoplay' => false])
+@props(['version' => null, 'game' => null, 'autoplay' => false])
 
 @php
     $game ??= $version->game;
-    $gamesUrl = parse_url(config('worldgame.games.url'));
-    // 'adsense' (AdSense for Games) | 'dev' (khung giả lập khi APP_DEBUG) | 'none'
-    $adMode = \App\Support\Ads::interstitialMode();
+    // Bản xem thử trong quản trị luôn dùng đúng phiên bản ZIP được chọn.
+    $embed = $version ? null : $game->embed_url;
+    if ($embed) {
+        $library = str_starts_with($embed, 'https://games.gamehot.cc/play/');
+        $src = $library && app()->getLocale() === 'vi' ? url()->query($embed, ['lang' => 'vi']) : $embed;
+        $sandbox = 'allow-scripts allow-pointer-lock allow-presentation'.($library ? ' allow-same-origin allow-forms' : '');
+        $allow = 'fullscreen; autoplay; gamepad';
+    } else {
+        $src = ($version ?? $game->currentVersion)->entryUrl().'?lang='.app()->getLocale();
+        $sandbox = config('worldgame.games.iframe_sandbox');
+        $allow = config('worldgame.games.iframe_allow');
+        $gamesUrl = parse_url(config('worldgame.games.url'));
+        $adMode = \App\Support\Ads::interstitialMode();
+    }
 
     $config = [
-        // ?lang=: game biết ngôn ngữ trang ngay khi khởi động (trước cả khi WG SDK sẵn sàng)
-        'src' => $version->entryUrl().'?lang='.app()->getLocale(),
+        'src' => $src,
         'orientation' => $game->orientation->value,
         'autoplay' => (bool) $autoplay,
-        'host' => [
+        'host' => $embed ? null : [
             'gameId' => $game->id,
             'locale' => app()->getLocale(),
             'gamesOrigin' => $gamesUrl['scheme'].'://'.$gamesUrl['host'].(isset($gamesUrl['port']) ? ':'.$gamesUrl['port'] : ''),
@@ -39,33 +49,33 @@
 @endphp
 
 {{--
-    Khung chơi game: iframe sandbox trên origin riêng (GAMES_URL).
+    Khung chơi chung cho game nhúng và game ZIP.
     autoplay: máy tính tải game ngay; điện thoại vẫn hiện nút "Chơi ngay" (cần cú chạm để bật toàn màn hình).
-    Host bridge (resources/js/game-host.js) nhận lệnh WG SDK qua postMessage.
+    Chỉ game ZIP dùng cầu nối WG SDK.
 --}}
 {{-- Nút toàn màn hình nằm ngoài khung (thanh công cụ trang game): gửi sự kiện wg:fullscreen --}}
 <div x-data="gameFrame(@js($config))" x-on:wg:fullscreen.window="toggleFullscreen()" {{ $attributes->class('w-full') }}>
     <div x-ref="wrap"
          class="wg-play-surface relative overflow-hidden"
-         :class="(fullscreen || pseudo) && 'wg-fs fixed! inset-0! z-[60]! m-0! h-[100dvh]! w-full! aspect-auto! max-h-none! rounded-none!'"
+         :class="fullscreen && 'wg-fs fixed! inset-0! z-[60]! m-0! h-[100dvh]! w-full! aspect-auto! max-h-none! rounded-none!'"
          style="--game-ratio: {{ (int) $game->aspect_width }} / {{ (int) $game->aspect_height }}">
 
         <iframe x-ref="frame"
                 title="{{ $game->name }}"
                 class="absolute inset-0 h-full w-full border-0"
-                sandbox="{{ config('worldgame.games.iframe_sandbox') }}"
-                allow="{{ config('worldgame.games.iframe_allow') }}"
+                sandbox="{{ $sandbox }}"
+                allow="{{ $allow }}" allowfullscreen
                 referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
         {{-- Màn hình chờ: bấm để chơi --}}
-        <div x-show="!playing" class="absolute inset-0">
+        <div x-show="!playing" x-cloak class="absolute inset-0 [container-type:size]">
             {{-- Bọc riêng: không truyền "absolute" vào component vì nó đã có "relative" (relative thắng trong CSS) --}}
             <div class="absolute inset-0 scale-110 opacity-40 blur-md" aria-hidden="true">
                 <x-game-thumb :game="$game" eager class="aspect-auto! size-full" />
             </div>
-            <div class="relative flex h-full flex-col items-center justify-center gap-4 p-4 text-center">
-                <x-game-thumb :game="$game" eager class="w-28 rounded-2xl shadow-2xl ring-2 ring-white/20 sm:w-40" />
-                <div class="text-xl font-extrabold drop-shadow sm:text-2xl">{{ $game->name }}</div>
+            <div class="relative flex h-full flex-col items-center justify-center gap-3 p-3 text-center">
+                <x-game-thumb :game="$game" eager class="wg-play-cover w-28 rounded-2xl shadow-2xl ring-2 ring-white/20 sm:w-40" />
+                <div class="w-full truncate text-xl font-extrabold drop-shadow sm:text-2xl">{{ $game->name }}</div>
                 <button type="button" x-on:click="play()"
                         class="rounded-full bg-brand-500 px-8 py-3 text-lg font-bold shadow-lg shadow-brand-500/30 transition hover:scale-105 hover:bg-brand-600">
                     ▶ {{ __('Chơi ngay') }}
@@ -82,8 +92,10 @@
         <div x-show="needsRotate" x-cloak class="absolute inset-0 z-10 flex flex-col items-center justify-center gap-3 bg-ink-900/95 p-6 text-center">
             <div class="animate-pulse text-5xl">📱↻</div>
             <p class="font-semibold">{{ __('Xoay ngang điện thoại để chơi tốt hơn') }}</p>
+            <button type="button" class="wg-chip" x-on:click="rotateDismissed = true">{{ __('Tiếp tục chơi') }}</button>
         </div>
 
+        @unless ($embed)
         {{-- Quảng cáo (chế độ dev: khung giả lập). Quảng cáo có thưởng có nút bỏ qua => không nhận thưởng --}}
         <div x-show="ad.visible" x-cloak class="absolute inset-0 z-30 flex flex-col items-center justify-center gap-3 bg-ink-900 p-4 text-center">
             <div class="text-xs tracking-widest text-slate-500 uppercase">{{ __('Quảng cáo') }}</div>
@@ -124,9 +136,11 @@
             </template>
         </div>
 
+        @endunless
+
         {{-- Nút thoát toàn màn hình (cần cho chế độ phủ kín trên iOS) --}}
-        <button type="button" x-show="fullscreen || pseudo" x-cloak x-on:click="exitFullscreen()"
-                class="absolute top-2 left-2 z-20 grid size-9 place-items-center rounded-full bg-black/60 text-lg backdrop-blur"
+        <button type="button" x-show="fullscreen" x-cloak x-on:click="exitFullscreen()"
+                class="wg-play-exit absolute z-20 grid size-10 place-items-center rounded-full bg-black/60 text-lg backdrop-blur"
                 aria-label="{{ __('Thoát toàn màn hình') }}">✕</button>
     </div>
 
