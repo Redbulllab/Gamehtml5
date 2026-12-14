@@ -125,7 +125,9 @@ html { color-scheme: dark; }
 
 /* Một hàng cuộn ngang, trừ phần khoảng cách giữa các thẻ. */
 .wg-cat-grid {
-    @apply mb-6 grid grid-flow-col auto-cols-[35%] snap-x gap-2 overflow-x-auto md:gap-3;
+    @apply mb-6 grid grid-flow-col auto-cols-[35%] cursor-grab snap-x gap-2 overflow-x-auto select-none md:gap-3;
+    &.is-dragging { @apply cursor-grabbing snap-none; }
+    & > a { cursor: inherit; }
     scrollbar-width: none;
     &::-webkit-scrollbar { display: none; }
     @variant md { grid-auto-columns: calc((100% - 3 * --spacing(3)) / 4); }
