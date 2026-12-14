@@ -127,10 +127,8 @@ html { color-scheme: dark; }
 .wg-cat-grid {
     @apply mb-6 grid grid-flow-col auto-cols-[35%] snap-x gap-2 overflow-x-auto md:gap-3;
     scrollbar-width: none;
-    @variant md {
-        grid-auto-columns: calc((100% - 3 * --spacing(3)) / 4);
-        scrollbar-width: thin;
-    }
+    &::-webkit-scrollbar { display: none; }
+    @variant md { grid-auto-columns: calc((100% - 3 * --spacing(3)) / 4); }
     @variant lg { grid-auto-columns: calc((100% - 7 * --spacing(3)) / 8); }
 }
 .wg-cat-card {
