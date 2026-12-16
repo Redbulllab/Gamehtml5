@@ -56,10 +56,8 @@ class SiteSettingsController extends Controller
             }
             // LiteSpeed serves /favicon.ico directly from a link to this shared file.
             $favicon = null;
-            if (array_key_exists('favicon', $values)) {
-                $favicon = $values['favicon']
-                    ? $icons->render($values['favicon'], 'favicon.ico')
-                    : File::get(resource_path('images/default-icons/favicon.ico'));
+            if (isset($values['favicon'])) {
+                $favicon = $icons->render($values['favicon'], 'favicon.ico');
                 if ($favicon === null) {
                     throw ValidationException::withMessages(['favicon' => __('validation.image', ['attribute' => 'favicon'])]);
                 }
@@ -72,6 +70,8 @@ class SiteSettingsController extends Controller
                 if ($favicon !== null) {
                     $destination = Storage::disk('public')->path('site-favicon.ico');
                     File::replace($destination, $favicon, 0644);
+                } elseif (array_key_exists('favicon', $values)) {
+                    throw_unless(Storage::disk('public')->delete('site-favicon.ico'), new \RuntimeException('Không xóa được favicon.'));
                 }
                 return array_diff(array_filter(array_intersect_key($old, array_flip($images))), $new);
             });

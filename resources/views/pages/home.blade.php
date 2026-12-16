@@ -18,7 +18,7 @@
             '@id' => url('/').'#organization',
             'name' => config('app.name'),
             'url' => url('/'),
-            'logo' => ['@type' => 'ImageObject', 'url' => asset(\App\Support\SiteSettings::iconPath('icons/icon-512.png')), 'width' => 512, 'height' => 512],
+            ...\App\Support\SiteSettings::publisherLogo(),
             'contactPoint' => ['@type' => 'ContactPoint', 'contactType' => 'customer support', 'url' => lroute('contact'), 'availableLanguage' => ['en', 'vi']],
         ],
     ]) !!}

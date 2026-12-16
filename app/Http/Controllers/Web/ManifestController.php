@@ -27,6 +27,9 @@ class ManifestController extends Controller
             'src' => SiteSettings::iconPath("icons/{$file}"), 'sizes' => "{$size}x{$size}", 'type' => 'image/png', 'purpose' => $purpose,
         ];
 
+        $hasIcon = (bool) SiteSettings::favicon();
+        $shortcutIcons = $hasIcon ? [$icon('icon-192.png', 192)] : [];
+
         return response()->json([
             'id' => '/',
             'name' => config('app.name'),
@@ -41,15 +44,15 @@ class ManifestController extends Controller
             'background_color' => '#0a0a0a',
             'theme_color' => '#0a0a0a',
             'categories' => ['games', 'entertainment'],
-            'icons' => [
+            'icons' => $hasIcon ? [
                 $icon('icon-192.png', 192),
                 $icon('icon-512.png', 512),
                 $icon('icon-maskable-192.png', 192, 'maskable'),
                 $icon('icon-maskable-512.png', 512, 'maskable'),
-            ],
+            ] : [],
             'shortcuts' => [
-                ['name' => __('Game mới'), 'url' => lroute('games.new', [], $locale, false).'?source=pwa', 'icons' => [$icon('icon-192.png', 192)]],
-                ['name' => __('Chơi nhiều'), 'url' => lroute('games.popular', [], $locale, false).'?source=pwa', 'icons' => [$icon('icon-192.png', 192)]],
+                ['name' => __('Game mới'), 'url' => lroute('games.new', [], $locale, false).'?source=pwa', 'icons' => $shortcutIcons],
+                ['name' => __('Chơi nhiều'), 'url' => lroute('games.popular', [], $locale, false).'?source=pwa', 'icons' => $shortcutIcons],
             ],
         ], 200, [
             'Content-Type' => 'application/manifest+json',

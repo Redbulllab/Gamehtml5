@@ -12,17 +12,19 @@ class SiteIconController
 {
     public function __invoke(Request $request, SiteIcons $icons, string $file = 'favicon.ico'): Response
     {
-        $path = SiteSettings::current()['favicon'] ?? null;
+        $path = SiteSettings::favicon();
         $version = SiteSettings::iconVersion();
         // Store binary PNG and ICO bytes outside the UTF-8 database cache.
         $data = Cache::store('file')->remember("site-icon:v1:$version:$file", now()->addDay(),
             fn () => $icons->render($path, $file));
 
-        $versioned = $data !== null && $request->query('v') === $version;
+        if ($data === null) {
+            return response('', 204, ['Cache-Control' => 'no-store']);
+        }
 
-        return response($data ?? file_get_contents(resource_path("images/default-icons/$file")), 200, [
+        return response($data, 200, [
             'Content-Type' => $file === 'favicon.ico' ? 'image/x-icon' : 'image/png',
-            'Cache-Control' => $versioned ? 'public, max-age=86400' : 'no-cache, must-revalidate',
+            'Cache-Control' => $request->query('v') === $version ? 'public, max-age=86400' : 'no-cache, must-revalidate',
             'X-Content-Type-Options' => 'nosniff',
         ]);
     }

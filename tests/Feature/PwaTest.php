@@ -10,6 +10,7 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Once;
 use Tests\TestCase;
 
 /** Tài nguyên PWA và giao diện công khai. */
@@ -17,8 +18,16 @@ class PwaTest extends TestCase
 {
     use RefreshDatabase;
 
+    private function configureFavicon(): void
+    {
+        Storage::fake('public');
+        $path = UploadedFile::fake()->image('custom.png', 48, 54)->store('branding', 'public');
+        DB::table('site_settings')->where('id', 1)->update(['settings' => json_encode(['favicon' => $path])]);
+    }
+
     public function test_manifest_is_valid_and_localized(): void
     {
+        $this->configureFavicon();
         $en = $this->get('/manifest.webmanifest?lang=en')->assertOk();
         $this->assertStringStartsWith('application/manifest+json', $en->headers->get('Content-Type'));
         $m = $en->json();
@@ -45,6 +54,7 @@ class PwaTest extends TestCase
 
     public function test_pages_link_manifest_and_icons(): void
     {
+        $this->configureFavicon();
         $html = $this->get('/')->assertOk()->getContent();
         $this->assertStringContainsString('rel="manifest" href="'.e(route('manifest', ['lang' => 'en', 'v' => SiteSettings::iconVersion()])).'"', $html);
         $this->assertStringContainsString('rel="apple-touch-icon"', $html);
@@ -57,9 +67,7 @@ class PwaTest extends TestCase
 
     public function test_configured_favicon_drives_both_languages_and_install_icons(): void
     {
-        Storage::fake('public');
-        $path = UploadedFile::fake()->image('custom.png', 48, 54)->store('branding', 'public');
-        DB::table('site_settings')->where('id', 1)->update(['settings' => json_encode(['favicon' => $path])]);
+        $this->configureFavicon();
         $icon = SiteSettings::iconPath('favicon.ico');
         foreach (['/', '/vi'] as $page) {
             $this->get($page)->assertOk()->assertSee(asset($icon), false)
@@ -84,11 +92,23 @@ class PwaTest extends TestCase
             'favicon' => UploadedFile::fake()->image('icon.png', 128, 128),
         ])->assertSessionHasNoErrors();
 
+        Once::flush();
+        $firstUrl = SiteSettings::iconPath('icons/favicon-32.png');
+        $this->get($firstUrl)->assertOk()->assertHeader('Content-Type', 'image/png');
+        $this->post(route('admin.settings.update'), [
+            'favicon' => UploadedFile::fake()->image('replacement.png', 96, 96),
+        ])->assertSessionHasNoErrors();
+        Once::flush();
+        $this->assertNotSame($firstUrl, SiteSettings::iconPath('icons/favicon-32.png'));
         $uploaded = $disk->get('site-favicon.ico');
         $this->assertSame(pack('vvv', 0, 1, 4), substr($uploaded, 0, 6));
         $this->post(route('admin.settings.update'), ['remove_favicon' => 1])->assertSessionHasNoErrors();
-        $this->assertNotSame($uploaded, $disk->get('site-favicon.ico'));
-        $this->assertSame(file_get_contents(resource_path('images/default-icons/favicon.ico')), $disk->get('site-favicon.ico'));
+        Once::flush();
+        $disk->assertMissing('site-favicon.ico');
+        $this->get('/favicon.ico')->assertNoContent();
+        $this->get($firstUrl)->assertNoContent();
+        $this->get('/manifest.webmanifest')->assertJsonCount(0, 'icons');
+        $this->get('/')->assertDontSee('rel="icon"', false)->assertDontSee('icons/icon-512.png');
     }
 
     public function test_public_pages_omit_the_install_dialog_and_footer_trigger(): void

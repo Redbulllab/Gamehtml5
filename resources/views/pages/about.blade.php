@@ -13,7 +13,7 @@
             '@type' => 'Organization',
             'name' => config('app.name'),
             'url' => lroute('home'),
-            'logo' => asset(\App\Support\SiteSettings::iconPath('icons/icon-512.png')),
+            ...\App\Support\SiteSettings::publisherLogo(),
             'description' => $page->description,
             'email' => str_contains((string) config('worldgame.legal.email'), 'example.com') ? null : config('worldgame.legal.email'),
         ]),

@@ -12,9 +12,24 @@ class SiteSettings
         return once(fn () => json_decode(DB::table('site_settings')->where('id', 1)->value('settings'), true, 512, JSON_THROW_ON_ERROR));
     }
 
+    public static function favicon(): ?string
+    {
+        return self::current()['favicon'] ?? null;
+    }
+
+    public static function publisherLogo(): array
+    {
+        return self::favicon() ? ['logo' => [
+            '@type' => 'ImageObject',
+            'url' => asset(self::iconPath('icons/icon-512.png')),
+            'width' => 512,
+            'height' => 512,
+        ]] : [];
+    }
+
     public static function iconVersion(): string
     {
-        return substr(hash('sha256', self::current()['favicon'] ?? 'default'), 0, 16);
+        return substr(hash('sha256', self::favicon() ?? 'default'), 0, 16);
     }
 
     public static function iconPath(string $file): string
