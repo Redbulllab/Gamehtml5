@@ -43,7 +43,7 @@
             </div>
         @else
             <x-game-grid :games="$games" :eager="6" />
-            <div class="mt-6">{{ $games->onEachSide(1)->links() }}</div>
+            <div class="mt-6">{{ $games->onEachSide(1)->links(data: ['firstPageUrl' => request()->fullUrlWithoutQuery('page')]) }}</div>
         @endif
     </div>
 

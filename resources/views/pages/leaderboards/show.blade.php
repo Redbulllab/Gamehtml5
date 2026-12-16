@@ -21,7 +21,7 @@
 
     <nav class="mt-6 flex gap-1 rounded-full bg-ink-800 p-1 text-sm sm:inline-flex" aria-label="{{ __('Khoảng thời gian') }}">
         @foreach ($labels as $key => $label)
-            <a href="{{ lroute('leaderboards.show', $game) }}?period={{ $key }}"
+            <a href="{{ lroute('leaderboards.show', $game) }}{{ $key === 'week' ? '' : '?period='.$key }}"
                class="flex-1 rounded-full px-4 py-1.5 text-center {{ $period === $key ? 'bg-brand-500 font-semibold' : 'text-slate-300 hover:text-white' }}">{{ $label }}</a>
         @endforeach
     </nav>

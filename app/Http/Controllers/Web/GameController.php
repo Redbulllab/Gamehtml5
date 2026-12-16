@@ -8,6 +8,7 @@ use App\Models\Game;
 use App\Models\Rating;
 use App\Services\Content\ContentRepository;
 use App\Services\Leaderboard\LeaderboardService;
+use App\Support\CatalogCache;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
@@ -46,15 +47,25 @@ class GameController extends Controller
         ]);
     }
 
-    /** Cùng danh mục trước, thiếu thì bù bằng game phổ biến */
+    /** Ưu tiên hai game liền kề để mọi game đều nhận liên kết, sau đó theo độ phổ biến. */
     private function related(Game $game, int $limit = 12)
     {
         $categoryIds = $game->categories->pluck('id');
+        $ids = CatalogCache::remember('related-order', 600, fn () => Game::published()
+            ->leftJoin('category_game as cg', fn ($join) => $join->on('games.id', '=', 'cg.game_id')->where('cg.is_primary', true))
+            ->orderBy('cg.category_id')->orderBy('games.slug')
+            ->pluck('games.id')->unique()->values()->all());
+
+        $index = array_search($game->id, $ids, true);
+        $count = count($ids);
+        $neighbors = $index === false ? [] : [$ids[($index + $count - 1) % $count], $ids[($index + 1) % $count]];
 
         $related = Game::published()
             ->whereKeyNot($game->id)
-            ->whereHas('categories', fn ($q) => $q->whereIn('categories.id', $categoryIds))
-            ->orderByDesc('plays_count')
+            ->where(fn ($q) => $q->whereIn('games.id', $neighbors)
+                ->orWhereHas('categories', fn ($c) => $c->whereIn('categories.id', $categoryIds)))
+            ->when($neighbors, fn ($q) => $q->orderByRaw('CASE WHEN games.id IN (?, ?) THEN 0 ELSE 1 END', $neighbors))
+            ->orderByDesc('plays_count')->orderBy('id')
             ->limit($limit)
             ->get();
 

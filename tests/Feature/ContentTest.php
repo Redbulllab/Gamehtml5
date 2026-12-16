@@ -150,6 +150,17 @@ class ContentTest extends TestCase
         $this->assertStringNotContainsString('/game/co-vua"', $html);
     }
 
+    public function test_scheduled_post_link_activates_without_rebuilding_markdown(): void
+    {
+        app()->setLocale('en');
+        $content = app(ContentRepository::class);
+        $html = $content->markdown('categories', 'sports', '[Rules](post:future)')->html;
+        $this->assertSame('<p>Rules</p>', $content->expand($html));
+
+        $this->travelTo(now()->setDate(2099, 1, 2));
+        $this->assertStringContainsString('href="'.url('/blog/future-post').'"', $content->expand($html));
+    }
+
     public function test_duplicate_hosts_redirect_and_thin_lists_are_noindex(): void
     {
         config(['app.url' => 'https://example.test']);

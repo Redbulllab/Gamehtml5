@@ -12,7 +12,7 @@
         'gamePlatform' => ['Web browser', ...($game->is_mobile_friendly ? ['Mobile'] : [])],
         'applicationCategory' => 'Game',
         'operatingSystem' => 'Any',
-        'playMode' => 'SinglePlayer',
+        'playMode' => 'https://schema.org/SinglePlayer',
         'isAccessibleForFree' => true,
         'offers' => ['@type' => 'Offer', 'price' => 0, 'priceCurrency' => app()->getLocale() === 'vi' ? 'VND' : 'USD', 'availability' => 'https://schema.org/InStock'],
         'publisher' => ['@type' => 'Organization', 'name' => config('app.name'), 'url' => url('/')],
@@ -20,6 +20,11 @@
         'datePublished' => $game->published_at?->toDateString(),
         'dateModified' => $game->updated_at?->toDateString(),
     ];
+    if ($game->tags->contains('slug', 'multiplayer')) {
+        $schema['playMode'] = $game->tags->contains('slug', 'single-player')
+            ? [$schema['playMode'], 'https://schema.org/MultiPlayer']
+            : 'https://schema.org/MultiPlayer';
+    }
     if ($game->screenshots->isNotEmpty()) {
         $schema['screenshot'] = $game->screenshots->map(fn ($s) => $s->url())->all();
     }

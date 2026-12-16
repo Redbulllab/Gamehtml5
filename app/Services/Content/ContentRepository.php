@@ -151,6 +151,13 @@ class ContentRepository
         $html = preg_replace_callback('#<a href="[^"]*/(game|category|the-loai)/([a-z0-9-]+)">(.*?)</a>#s',
             fn ($m) => isset($live[$m[1] === 'game' ? 'game' : 'category'][$m[2]]) ? $m[0] : $m[3], $html);
 
+        // Kiểm tra khi hiển thị để liên kết tự bật đúng lịch dù Markdown đã được cache.
+        if (str_contains($html, '/blog/')) {
+            $blog = preg_quote(lroute('blog.index'), '#');
+            $html = preg_replace_callback('#<a href="'.$blog.'/([a-z0-9-]+)">(.*?)</a>#s',
+                fn ($m) => $this->post($m[1]) ? $m[0] : $m[2], $html);
+        }
+
         if (! preg_match_all('/<!--wg-games:([a-z0-9,-]+)-->/', $html, $m)) {
             return $html;
         }

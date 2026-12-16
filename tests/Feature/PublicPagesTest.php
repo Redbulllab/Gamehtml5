@@ -102,6 +102,47 @@ class PublicPagesTest extends TestCase
         $this->actingAs(User::factory()->admin()->create())->get('/vi/game/nhap')->assertOk()->assertSee('Bản xem trước');
     }
 
+    public function test_only_default_page_and_week_redirect_to_clean_urls(): void
+    {
+        $game = $this->playableGame(['slug' => 'demo', 'leaderboard_enabled' => true]);
+        $this->get('/new?page=1')->assertStatus(301)->assertRedirect('/new');
+        $this->get('/vi/the-loai/puzzle?sort=new&page=1')->assertStatus(301)->assertRedirect('/vi/the-loai/puzzle?sort=new');
+        $this->get('/vi/bang-xep-hang/demo?period=week')->assertStatus(301)->assertRedirect('/vi/bang-xep-hang/demo');
+        $this->get('/leaderboard/demo?period=day')->assertOk()
+            ->assertSee('rel="canonical" href="'.url('/leaderboard/demo').'?period=day"', false)
+            ->assertDontSee('?period=week', false);
+        $this->get($game->url('en').'?page=1')->assertOk();
+    }
+
+    public function test_paginated_lists_link_to_clean_first_page_and_related_games_include_quiet_neighbors(): void
+    {
+        for ($i = 1; $i <= 25; $i++) {
+            $this->playableGame(['slug' => sprintf('game-%02d', $i), 'plays_count' => $i]);
+        }
+        $this->get('/new?page=2')->assertOk()
+            ->assertSee('rel="canonical" href="'.url('/new').'?page=2"', false)
+            ->assertSee('href="'.url('/new').'" rel="prev"', false)
+            ->assertDontSee('?page=1"', false);
+        $this->get('/category/puzzle?sort=new&page=2')->assertOk()
+            ->assertSee('href="'.url('/category/puzzle').'?sort=new" rel="prev"', false);
+        $this->get('/game/game-02')->assertOk()->assertViewHas('related', function ($games) {
+            $slugs = $games->pluck('slug');
+
+            return $slugs->unique()->count() === 12 && ! $slugs->contains('game-02')
+                && $slugs->contains('game-01') && $slugs->contains('game-03');
+        });
+    }
+
+    public function test_schema_uses_shared_game_mode_tags_in_both_languages(): void
+    {
+        $game = $this->playableGame();
+        $game->tags()->attach(Tag::create(['slug' => 'multiplayer', 'name' => ['en' => 'Multiplayer']]));
+        $this->get($game->url('en'))->assertOk()->assertSee('"playMode":"https://schema.org/MultiPlayer"', false);
+        $game->tags()->attach(Tag::create(['slug' => 'single-player', 'name' => ['en' => 'Solo']]));
+        $this->get($game->url('vi'))->assertOk()
+            ->assertSee('"playMode":["https://schema.org/SinglePlayer","https://schema.org/MultiPlayer"]', false);
+    }
+
     public function test_category_and_tag_pages(): void
     {
         $game = $this->playableGame(['name' => ['vi' => 'Xếp gạch', 'en' => 'Block Stack']]);

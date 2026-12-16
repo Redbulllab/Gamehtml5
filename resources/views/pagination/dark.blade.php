@@ -3,7 +3,7 @@
         @if ($paginator->onFirstPage())
             <span class="rounded-lg px-3 py-2 text-slate-600">‹</span>
         @else
-            <a href="{{ $paginator->previousPageUrl() }}" rel="prev" class="rounded-lg bg-ink-800 px-3 py-2 hover:bg-ink-700" aria-label="{{ __('Trang trước') }}">‹</a>
+            <a href="{{ $paginator->currentPage() === 2 && isset($firstPageUrl) ? $firstPageUrl : $paginator->previousPageUrl() }}" rel="prev" class="rounded-lg bg-ink-800 px-3 py-2 hover:bg-ink-700" aria-label="{{ __('Trang trước') }}">‹</a>
         @endif
 
         @foreach ($elements as $element)
@@ -15,7 +15,7 @@
                     @if ($page == $paginator->currentPage())
                         <span aria-current="page" class="rounded-lg bg-brand-500 px-3 py-2 font-semibold">{{ $page }}</span>
                     @else
-                        <a href="{{ $url }}" class="rounded-lg bg-ink-800 px-3 py-2 hover:bg-ink-700">{{ $page }}</a>
+                        <a href="{{ $page === 1 && isset($firstPageUrl) ? $firstPageUrl : $url }}" class="rounded-lg bg-ink-800 px-3 py-2 hover:bg-ink-700">{{ $page }}</a>
                     @endif
                 @endforeach
             @endif

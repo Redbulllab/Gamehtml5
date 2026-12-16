@@ -7,6 +7,6 @@
 ]) }}>
     <x-game-thumb :game="$game" :eager="$eager" square class="max-md:rounded-2xl" />
     <div class="wg-game-caption">
-        <h3 class="max-md:truncate max-md:text-xs md:line-clamp-2 md:text-sm md:leading-tight md:font-semibold">{{ $game->name }}</h3>
+        <span class="block max-md:truncate max-md:text-xs md:line-clamp-2 md:text-sm md:leading-tight md:font-semibold">{{ $game->name }}</span>
     </div>
 </a>

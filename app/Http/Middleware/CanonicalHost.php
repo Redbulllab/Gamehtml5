@@ -2,8 +2,10 @@
 
 namespace App\Http\Middleware;
 
+use App\Support\Localization;
 use Closure;
 use Illuminate\Http\Request;
+use Illuminate\Support\Arr;
 use Symfony\Component\HttpFoundation\Response;
 
 /**
@@ -21,6 +23,17 @@ class CanonicalHost
         $host = parse_url($root, PHP_URL_HOST);
         $uri = $request->getRequestUri();
         $path = preg_replace('#^/index\.php(?=[/?]|$)#', '', $uri);
+
+        // Chỉ bỏ tham số mặc định trên các trang công khai dùng tham số đó.
+        $remove = match (Localization::baseName($request->route()?->getName())) {
+            'games.new', 'games.popular', 'categories.show', 'tags.show' => $request->query('page') === '1' ? 'page' : null,
+            'leaderboards.show' => $request->query('period') === 'week' ? 'period' : null,
+            default => null,
+        };
+        if ($remove !== null) {
+            $query = Arr::query(Arr::except($request->query(), $remove));
+            $path = explode('?', $path, 2)[0].($query === '' ? '' : '?'.$query);
+        }
 
         if ($request->isMethodSafe() && in_array($request->getHost(), [$host, 'www.'.$host], true)
             && ($request->getSchemeAndHttpHost() !== $root || $path !== $uri)) {
