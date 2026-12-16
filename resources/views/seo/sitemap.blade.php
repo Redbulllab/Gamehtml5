@@ -1,5 +1,5 @@
 {!! '<'.'?xml version="1.0" encoding="UTF-8"?>' !!}
-{{-- XML thuần cho công cụ tìm kiếm (không dùng XSLT – trình duyệt đang bỏ hỗ trợ). Bản cho người xem: trang "Sơ đồ trang web" --}}
+{!! '<'.'?xml-stylesheet type="text/css" href="/sitemap.css"?>' !!}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 @foreach ($entries as $entry)
 @foreach ($entry['urls'] as $locale => $url)

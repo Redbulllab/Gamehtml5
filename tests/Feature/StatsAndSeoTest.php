@@ -96,7 +96,8 @@ class StatsAndSeoTest extends TestCase
         $xml = $this->get('/sitemap.xml')->getContent();
         $doc = simplexml_load_string($xml);
         $this->assertNotFalse($doc);
-        $this->assertStringNotContainsString('xml-stylesheet', $xml); // XML thuần (trình duyệt đang bỏ XSLT)
+        $this->assertStringContainsString('<?xml-stylesheet type="text/css" href="/sitemap.css"?>', $xml);
+        $this->assertFileExists(public_path('sitemap.css'));
         $this->assertStringContainsString('<loc>'.url('/site-map').'</loc>', $xml);
         $this->assertStringContainsString('<image:loc>'.$game->thumbnailUrl().'</image:loc>', $xml);
         $this->assertStringContainsString('<image:loc>'.Storage::disk('public')->url('games/1/screens/a.webp').'</image:loc>', $xml);
