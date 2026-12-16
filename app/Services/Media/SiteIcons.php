@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\Storage;
 class SiteIcons
 {
     public const SIZES = [
+        'favicon-32.png' => 32,
         'apple-touch-icon.png' => 180,
         'icon-192.png' => 192,
         'icon-512.png' => 512,
