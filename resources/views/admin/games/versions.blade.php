@@ -43,8 +43,9 @@
             <span>
                 Cập nhật thông tin game từ <code>wg-game.json</code>
                 <span class="block text-xs text-slate-500">
-                    Ghi đè tên, mô tả, hướng dẫn, SEO, ảnh bìa, ảnh chụp, danh mục, tag, khung chơi, bảng xếp hạng
-                    theo file (mục nào file không khai báo thì giữ nguyên; không đổi slug và trạng thái). Áp dụng ngay khi tải lên, trước khi kích hoạt.
+                    ZIP không có tệp này vẫn tải được và giữ nguyên thông tin game.
+                    Nếu chọn đồng bộ, các trường trong tệp sẽ được cập nhật ngay khi tải lên, trừ slug và trạng thái.
+                    Khi bản mới sẵn sàng, bấm <strong>Chơi thử</strong> rồi <strong>Kích hoạt</strong> để thay bản đang chạy.
                 </span>
             </span>
         </label>

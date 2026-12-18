@@ -6,9 +6,9 @@
     <a href="{{ route('admin.games.index') }}" class="text-sm text-slate-400 hover:text-white">← Danh sách game</a>
     <h1 class="mt-2 text-xl font-bold">📦 Thêm game từ ZIP</h1>
     <p class="mt-1 max-w-2xl text-sm text-slate-400">
-        Tải lên bản build có file <code class="text-emerald-300">wg-game.json</code> ở gốc (cạnh index.html).
-        Website đọc thông tin và điền sẵn form – bạn chỉ cần xem lại rồi bấm <strong>Tạo game</strong>.
-        File ZIP này sẽ được dùng luôn làm phiên bản đầu tiên.
+        Chọn ZIP chứa <code>index.html</code> và các tệp của game, kể cả <code>.pck</code> của Godot.
+        <code class="text-emerald-300">wg-game.json</code> là tùy chọn. Nếu thiếu, GameHot sẽ gợi ý tên và ảnh bìa từ bản game.
+        Để cập nhật game đã có, vào <a href="{{ route('admin.games.index') }}" class="underline">Danh sách game</a> → <strong>Phiên bản</strong>.
     </p>
 
     <form method="POST" action="{{ route('admin.games.import.store') }}" enctype="multipart/form-data"

@@ -1,7 +1,10 @@
 # wg-game.json – thông tin game để tự điền form
 
-Đặt file `wg-game.json` ở **gốc bản build** (cạnh `index.html`). Với Vite: để trong thư mục `public/`
-(cùng ảnh bìa/ảnh chụp) => tự nằm trong `dist/` và file zip.
+`wg-game.json` là tùy chọn. Nếu sử dụng, đặt tệp cạnh `index.html`. Với Vite, đặt cả tệp và ảnh trong `public/` để đưa vào `dist/`.
+
+ZIP có thể chứa trực tiếp `index.html` hoặc một thư mục bọc duy nhất. Giữ nguyên các tệp đi kèm, bao gồm `.pck` và `.wasm` của Godot.
+Khi tạo game không có JSON, GameHot gợi ý tên từ `<title>` hoặc tên ZIP và tìm ảnh trong gói qua `og:image`, ảnh bìa hoặc biểu tượng. Kiểm tra thông tin và chọn danh mục trước khi tạo.
+Khi cập nhật game, vào **Phiên bản → Tải lên → Chơi thử → Kích hoạt**. Nếu thiếu JSON, thông tin đã lưu được giữ nguyên.
 
 ## Dùng ở đâu
 

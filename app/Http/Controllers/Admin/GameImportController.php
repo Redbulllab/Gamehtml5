@@ -14,7 +14,7 @@ use Illuminate\Support\Str;
 use Illuminate\View\View;
 
 /**
- * "Thêm game từ ZIP": tải ZIP có wg-game.json -> đọc thông tin -> mở form Thêm game đã điền sẵn.
+ * "Thêm game từ ZIP": đọc wg-game.json hoặc gợi ý thông tin từ index.html.
  * Admin xem lại rồi bấm Tạo game (GameController::store dùng lại ZIP này làm phiên bản đầu tiên).
  *
  * ZIP + ảnh tạm nằm ở storage/app/private/game-imports/{token}/, thông tin trong session.
@@ -46,20 +46,19 @@ class GameImportController extends Controller
         $token = Str::lower((string) Str::ulid());
         $dir = self::DIR."/{$token}";
         $disk = Storage::disk(self::DISK);
-        $disk->putFileAs($dir, $request->file('package'), 'package.zip');
+        $package = $request->file('package');
+        $disk->putFileAs($dir, $package, 'package.zip');
 
         try {
-            $result = $this->reader->read($disk->path("{$dir}/package.zip"), $disk->path("{$dir}/images"));
+            $result = $this->reader->read(
+                $disk->path("{$dir}/package.zip"),
+                $disk->path("{$dir}/images"),
+                fallbackName: $package->getClientOriginalName(),
+            );
         } catch (InvalidGamePackageException $e) {
             $disk->deleteDirectory($dir);
 
             return back()->with('error', $e->getMessage());
-        }
-
-        if ($result === null) {
-            $disk->deleteDirectory($dir);
-
-            return back()->with('error', 'ZIP chưa có file '.GameManifestReader::FILE.' ở gốc (cạnh index.html). Xem hướng dẫn bên dưới, hoặc dùng "Thêm game" để nhập tay.');
         }
 
         $manifest = $result['manifest'];
@@ -74,7 +73,7 @@ class GameImportController extends Controller
         $request->session()->put("game_import.{$token}", [
             'dir' => $dir,
             'zip' => "{$dir}/package.zip",
-            'file_name' => $request->file('package')->getClientOriginalName(),
+            'file_name' => $package->getClientOriginalName(),
             'manifest' => $manifest,
             'warnings' => $warnings,
             'thumbnail' => $relative($result['thumbnail']),

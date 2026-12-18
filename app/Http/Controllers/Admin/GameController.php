@@ -54,7 +54,7 @@ class GameController extends Controller
             'score_min_seconds' => self::SCORE_MIN_SECONDS,
         ]);
 
-        // Tạo từ ZIP có wg-game.json: điền sẵn form (admin xem lại rồi bấm Tạo game)
+        // Tạo từ ZIP: điền sẵn form để quản trị viên xem lại.
         $import = null;
         $token = (string) $request->query('import');
         if ($token !== '' && ($data = $request->session()->get("game_import.{$token}"))) {
@@ -195,7 +195,7 @@ class GameController extends Controller
         ];
     }
 
-    /** Điền model (chưa lưu) từ wg-game.json; trả về dữ liệu phụ cho form (tag mới, ảnh, cảnh báo) */
+    /** Điền thông tin từ ZIP và trả về dữ liệu phụ cho form. */
     private function prefillFromManifest(Game $game, array $data, string $token): array
     {
         $m = $data['manifest'];

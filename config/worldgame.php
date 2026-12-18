@@ -50,7 +50,7 @@ return [
                 'png', 'jpg', 'jpeg', 'gif', 'webp', 'avif', 'svg', 'ico', 'bmp', 'ktx2', 'basis',
                 'mp3', 'ogg', 'wav', 'm4a', 'aac', 'opus', 'webm', 'mp4',
                 'ttf', 'otf', 'woff', 'woff2', 'fnt',
-                'glb', 'gltf', 'bin', 'obj', 'mtl', 'fbx', 'hdr', 'exr',
+                'glb', 'gltf', 'bin', 'pck', 'obj', 'mtl', 'fbx', 'hdr', 'exr',
                 'atlas', 'tmx', 'tsx', 'csv',
             ],
         ],

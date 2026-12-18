@@ -81,8 +81,7 @@ class GameImportTest extends TestCase
         $this->tempFiles[] = $path;
         $zip = new ZipArchive;
         $zip->open($path, ZipArchive::CREATE | ZipArchive::OVERWRITE);
-        $zip->addFromString('index.html', '<h1>game</h1>');
-        $zip->addFromString('assets/app.js', 'console.log(1)');
+        $extra += ['index.html' => '<h1>game</h1>', 'assets/app.js' => 'console.log(1)'];
         if ($manifest !== null) {
             $zip->addFromString(GameManifestReader::FILE, json_encode($manifest, JSON_UNESCAPED_UNICODE));
             $zip->addFromString('cover.png', $this->png());
@@ -197,16 +196,59 @@ class GameImportTest extends TestCase
         $this->assertSame(0, Tag::where('slug', 'zombie')->count());
     }
 
-    public function test_zip_without_manifest_or_with_bad_json_is_rejected(): void
+    public function test_godot_zip_without_manifest_creates_game_and_updates_only_the_build(): void
     {
-        $admin = $this->admin();
+        $zip = $this->zip(null, [
+            'index.html' => '<title>Đế Đô Huyền Sử</title><link rel="icon" href="./art/icon.png?v=1">',
+            'art/icon.png' => $this->png(), 'index.wasm' => "\0asm", 'index-abc.pck' => 'GDPC',
+        ]);
+        $response = $this->actingAs($this->admin())->post(route('admin.games.import.store'), ['package' => $zip]);
+        $response->assertRedirect()->assertSessionHasNoErrors();
+        $url = $response->headers->get('Location');
+        $token = explode('import=', $url)[1];
+        $this->get($url)->assertOk()->assertSee('Đế Đô Huyền Sử')->assertSee('de-do-huyen-su')->assertSee('Dùng ảnh bìa trong ZIP');
 
-        $this->actingAs($admin)->from(route('admin.games.import'))
-            ->post(route('admin.games.import.store'), ['package' => $this->zip(null)])
-            ->assertRedirect(route('admin.games.import'))
-            ->assertSessionHas('error', fn ($m) => str_contains($m, 'wg-game.json'));
+        $category = Category::where('slug', 'arcade')->value('id');
+        $this->post(route('admin.games.store'), [
+            'import_token' => $token, 'name_vi' => 'Tên đã sửa', 'name_en' => 'Imperial Legends', 'slug' => 'de-do-huyen-su',
+            'categories' => [$category], 'primary_category' => $category, 'status' => 'draft',
+            'orientation' => 'landscape', 'aspect_width' => 16, 'aspect_height' => 9, 'import_thumbnail' => 1,
+        ])->assertRedirect()->assertSessionHasNoErrors();
+        $game = Game::where('slug', 'de-do-huyen-su')->sole();
+        $first = $game->currentVersion;
+        $cover = $game->thumbnail_path;
+        Storage::disk('public')->assertExists($cover);
+        Storage::disk('games')->assertExists($first->path.'/index-abc.pck');
 
-        $this->from(route('admin.games.import'))
+        $this->post(route('admin.games.versions.store', $game->id), [
+            'package' => $this->zip(null, ['index.html' => '<title>New build</title>', 'index.png' => $this->png(), 'v2.pck' => 'GDPC']),
+            'sync_info' => '1',
+        ], ['Accept' => 'application/json'])->assertOk();
+        $second = $game->versions()->first();
+        $this->assertTrue($second->isReady());
+        $this->assertSame($first->id, $game->refresh()->current_version_id);
+        $this->post(route('admin.versions.activate', $second))->assertRedirect();
+        $this->assertSame($second->id, $game->refresh()->current_version_id);
+        $this->assertSame('Tên đã sửa', $game->getTranslation('name', 'vi'));
+        $this->assertSame('Imperial Legends', $game->getTranslation('name', 'en'));
+        $this->assertSame($cover, $game->thumbnail_path);
+        Storage::disk('games')->assertExists($second->path.'/v2.pck');
+    }
+
+    public function test_import_falls_back_to_filename_and_ignores_invalid_or_remote_images(): void
+    {
+        $zip = $this->zip(null, [
+            'index.html' => '<link rel="icon" href="https://example.invalid/icon.png">',
+            'cover.png' => 'not an image',
+        ]);
+        $result = app(GameManifestReader::class)->read($zip->getRealPath(), fallbackName: 'sky-run.zip');
+        $this->assertSame('sky-run', $result['manifest']['slug']);
+        $this->assertNull($result['manifest']['thumbnail']);
+    }
+
+    public function test_zip_with_bad_json_is_rejected(): void
+    {
+        $this->actingAs($this->admin())->from(route('admin.games.import'))
             ->post(route('admin.games.import.store'), ['package' => $this->zip(null, [GameManifestReader::FILE => '{ hỏng'])])
             ->assertSessionHas('error', fn ($m) => str_contains($m, 'không phải JSON hợp lệ'));
 

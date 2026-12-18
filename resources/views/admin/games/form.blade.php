@@ -4,7 +4,7 @@
     $editing = $game->exists;
     $ranked = (bool) old('leaderboard_enabled', $game->leaderboard_enabled);
     $embedded = filled(old('embed_url', $game->embed_url));
-    $import ??= null; // có giá trị khi tạo từ ZIP có wg-game.json
+    $import ??= null;
     $t = fn ($field, $locale) => old("{$field}_{$locale}", $editing || $import ? $game->getTranslation($field, $locale, false) : '');
     $input = 'mt-1 w-full rounded-lg border border-white/10 bg-ink-900 px-3 py-2 text-sm focus:border-brand-500 focus:outline-none';
     $label = 'text-sm font-medium text-slate-300';
@@ -42,10 +42,10 @@
             <input type="hidden" name="import_token" value="{{ $import['token'] }}">
             <section class="space-y-4 rounded-xl border border-emerald-500/40 bg-emerald-500/5 p-5">
                 <div class="flex flex-wrap items-center justify-between gap-2">
-                    <h2 class="font-semibold">📦 Thông tin từ <code>wg-game.json</code></h2>
+                    <h2 class="font-semibold">📦 Thông tin từ ZIP</h2>
                     <span class="text-xs text-slate-400">{{ $import['file_name'] }}@if ($import['version']) · phiên bản {{ $import['version'] }}@endif</span>
                 </div>
-                <p class="text-sm text-slate-300">Các tab bên dưới đã được điền sẵn. Kiểm tra lại rồi bấm <strong>Tạo game</strong>: website tạo game, các mục được chọn ở đây, và dùng file ZIP này làm phiên bản đầu tiên (tự kích hoạt khi xử lý xong).</p>
+                <p class="text-sm text-slate-300">Kiểm tra tên, bổ sung thông tin và chọn danh mục trước khi tạo game. GameHot sẽ tự kích hoạt phiên bản đầu tiên sau khi xử lý ZIP thành công.</p>
 
                 @if ($import['warnings'])
                     <ul class="list-inside list-disc rounded-lg bg-amber-500/10 px-4 py-2 text-sm text-amber-300">

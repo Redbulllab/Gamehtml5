@@ -30,19 +30,18 @@ class GameManifestReader
     public function __construct(private readonly ZipInspector $inspector) {}
 
     /**
-     * Kiểm tra ZIP (như khi upload phiên bản) rồi đọc manifest.
+     * Chỉ truyền tên ZIP khi tạo game để gợi ý thông tin nếu thiếu manifest.
      * Ảnh bìa/ảnh chụp trong ZIP được chép ra $imageDir.
      *
      * @return array{manifest: array<string,mixed>, warnings: list<string>, thumbnail: ?string, screenshots: list<string>, preview_video: ?string}|null
-     *                                                                                                                                                  null nếu ZIP không có wg-game.json
      *
      * @throws InvalidGamePackageException ZIP không hợp lệ hoặc JSON hỏng
      */
-    public function read(string $zipPath, ?string $imageDir = null): ?array
+    public function read(string $zipPath, ?string $imageDir = null, ?string $fallbackName = null): ?array
     {
         $inspection = $this->inspector->inspect($zipPath);
         $index = array_search(self::FILE, $inspection->files, true);
-        if ($index === false) {
+        if ($index === false && $fallbackName === null) {
             return null;
         }
 
@@ -52,12 +51,16 @@ class GameManifestReader
         }
 
         try {
-            if (($zip->statIndex($index)['size'] ?? 0) > self::MAX_JSON_BYTES) {
-                throw new InvalidGamePackageException(self::FILE.' quá lớn (tối đa 64 KB).');
-            }
-            $json = json_decode((string) $zip->getFromIndex($index), true);
-            if (! is_array($json)) {
-                throw new InvalidGamePackageException(self::FILE.' không phải JSON hợp lệ: '.json_last_error_msg());
+            if ($index === false) {
+                $json = $this->inferMetadata($zip, $inspection, $fallbackName);
+            } else {
+                if (($zip->statIndex($index)['size'] ?? 0) > self::MAX_JSON_BYTES) {
+                    throw new InvalidGamePackageException(self::FILE.' quá lớn (tối đa 64 KB).');
+                }
+                $json = json_decode((string) $zip->getFromIndex($index), true);
+                if (! is_array($json)) {
+                    throw new InvalidGamePackageException(self::FILE.' không phải JSON hợp lệ: '.json_last_error_msg());
+                }
             }
 
             $warnings = [];
@@ -80,6 +83,44 @@ class GameManifestReader
         }
 
         return compact('manifest', 'warnings', 'thumbnail', 'screenshots', 'preview_video');
+    }
+
+    /** Chỉ đọc phần đầu HTML và ảnh nằm trong ZIP đã kiểm tra. */
+    private function inferMetadata(ZipArchive $zip, ZipInspection $inspection, string $filename): array
+    {
+        $files = array_flip($inspection->files);
+        $html = $zip->getFromIndex($files[$inspection->entryFile], 64 * 1024);
+        $doc = new \DOMDocument;
+        $doc->loadHTML('<?xml encoding="UTF-8">'.$html, LIBXML_NONET | LIBXML_NOERROR | LIBXML_NOWARNING);
+        $title = Str::squish($doc->getElementsByTagName('title')->item(0)?->textContent ?? '');
+        $name = $title ?: Str::headline(pathinfo($filename, PATHINFO_FILENAME));
+
+        $xpath = new \DOMXPath($doc);
+        $images = [$xpath->evaluate('string(//meta[@property="og:image"]/@content)')];
+        foreach (['cover', 'thumbnail', 'thumb'] as $base) {
+            foreach (self::IMAGE_EXT as $ext) {
+                $images[] = "{$base}.{$ext}";
+            }
+        }
+        $images[] = $xpath->evaluate('string(//link[contains(@rel,"icon")]/@href)');
+        $images[] = 'index.png';
+        $images[] = 'icon.png';
+        foreach ($images as $image) {
+            $path = Str::chopStart(preg_split('/[?#]/', $image, 2)[0], ['./', '/']);
+            if (! isset($files[$path]) || ! in_array(strtolower(pathinfo($path, PATHINFO_EXTENSION)), self::IMAGE_EXT, true)) {
+                continue;
+            }
+            $index = $files[$path];
+            if ($zip->statIndex($index)['size'] > self::MAX_IMAGE_BYTES) {
+                continue;
+            }
+            $size = @getimagesizefromstring((string) $zip->getFromIndex($index, 64 * 1024));
+            if ($size && $size[0] * $size[1] <= 16000000 && in_array($size[2], [IMAGETYPE_PNG, IMAGETYPE_JPEG, IMAGETYPE_WEBP], true)) {
+                return ['name' => $name, 'thumbnail' => $path];
+            }
+        }
+
+        return ['name' => $name];
     }
 
     /** @param list<string> $warnings */
