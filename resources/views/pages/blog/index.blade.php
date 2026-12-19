@@ -14,34 +14,42 @@
 @endpush
 
 @section('content')
-    <nav class="text-sm text-slate-500" aria-label="{{ __('Đường dẫn') }}">
-        <a href="{{ lroute('home') }}" class="hover:text-brand-400">{{ __('Trang chủ') }}</a> › <span>Blog</span>
+    <nav class="mb-3 text-xs text-slate-400" aria-label="{{ __('Đường dẫn') }}">
+        <a href="{{ lroute('home') }}" class="hover:text-brand-400">{{ __('Trang chủ') }}</a> / <span aria-current="page">Blog</span>
     </nav>
-    <h1 class="mt-2 text-3xl font-extrabold">📰 {{ __('Blog game') }}</h1>
-    <p class="mt-2 max-w-3xl text-slate-400">{{ __('Luật chơi, mẹo hay và những danh sách game đáng thử – viết bởi chính đội ngũ làm game của :site.', ['site' => config('app.name')]) }}</p>
+    <header class="mb-6 grid items-center gap-2 md:grid-cols-2">
+        <h1 class="text-3xl font-extrabold tracking-tight">{{ __('Blog game') }}</h1>
+        <p class="text-sm leading-relaxed text-slate-400">{{ __('Luật chơi, mẹo hay và những danh sách game đáng thử – viết bởi chính đội ngũ làm game của :site.', ['site' => config('app.name')]) }}</p>
+    </header>
 
-    @if (empty($posts))
-        <div class="mt-8 rounded-xl border border-dashed border-white/10 p-10 text-center text-slate-400">{{ __('Chưa có bài viết nào.') }}</div>
-    @else
-        @php $first = $posts[0]; $firstCover = $covers[$first->key] ?? null; @endphp
-        <a href="{{ $first->url() }}" @class(['group mt-6 grid overflow-hidden rounded-3xl bg-ink-800 shadow-sm ring-1 ring-white/5 transition hover:ring-brand-500/60', 'md:grid-cols-2' => $firstCover])>
-            @if ($firstCover)
-                <div class="aspect-video overflow-hidden bg-ink-700 md:aspect-auto">
-                    <img src="{{ $firstCover }}" alt="" class="size-full object-cover transition duration-500 group-hover:scale-105">
+    <div class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+        @forelse ($posts as $post)
+            @php $featured = $loop->first; @endphp
+            <a href="{{ $post->url() }}" @class([
+                'group relative isolate overflow-hidden rounded-2xl bg-ink-800 ring-1 ring-white/10 transition hover:ring-brand-400',
+                'flex min-h-80 flex-col justify-end p-5 sm:p-8 md:col-span-2 xl:row-span-2' => $featured,
+                'flex items-start gap-4 p-4' => !$featured,
+            ])>
+                @if ($cover = $covers[$post->key] ?? null)
+                    <img src="{{ $cover }}" alt="" loading="{{ $featured ? 'eager' : 'lazy' }}"
+                         class="{{ $featured ? 'absolute inset-0 -z-20 size-full' : 'size-20 shrink-0 rounded-xl sm:size-24' }} object-cover">
+                @endif
+                @if ($featured)
+                    <span class="absolute inset-0 -z-10 bg-linear-to-t from-black via-black/75 to-black/20"></span>
+                    <span class="mb-auto self-start rounded-md bg-brand-400 px-3 py-1 text-xs font-bold text-black">{{ __('Bài mới nhất') }}</span>
+                @endif
+                <div @class(['mt-10 max-w-xl' => $featured])>
+                    <div class="mb-2 text-xs {{ $featured ? 'text-slate-200' : 'text-slate-400' }}">
+                        @if ($date = $post->date())<time datetime="{{ $date->toDateString() }}">{{ $date->translatedFormat(app()->getLocale() === 'vi' ? 'd/m/Y' : 'M j, Y') }}</time> · @endif
+                        {{ __(':n phút đọc', ['n' => $post->readingMinutes()]) }}
+                    </div>
+                    <h2 class="leading-snug font-bold group-hover:text-brand-400 {{ $featured ? 'text-xl sm:text-3xl' : 'text-sm sm:text-base' }}">{{ $post->title() }}</h2>
+                    <p class="mt-2 text-sm {{ $featured ? 'text-slate-200' : 'line-clamp-2 text-slate-400' }}">{{ $post->get('description') }}</p>
+                    @if ($featured)<span class="mt-4 block text-sm font-bold text-brand-400">{{ __('Đọc bài') }} →</span>@endif
                 </div>
-            @endif
-            <div class="flex flex-col justify-center p-6 sm:p-8">
-                <span class="text-xs font-bold tracking-wide text-brand-400 uppercase">{{ __('Bài mới nhất') }}</span>
-                <h2 class="mt-2 text-2xl leading-tight font-extrabold group-hover:text-brand-400">{{ $first->title() }}</h2>
-                <p class="mt-3 text-slate-400">{{ $first->get('description') }}</p>
-                <span class="mt-4 text-sm font-semibold text-brand-400">{{ __('Đọc bài') }} →</span>
-            </div>
-        </a>
-
-        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            @foreach (array_slice($posts, 1) as $post)
-                <x-post-card :post="$post" :cover="$covers[$post->key] ?? null" />
-            @endforeach
-        </div>
-    @endif
+            </a>
+        @empty
+            <p class="wg-card col-span-full text-slate-400">{{ __('Chưa có bài viết nào.') }}</p>
+        @endforelse
+    </div>
 @endsection

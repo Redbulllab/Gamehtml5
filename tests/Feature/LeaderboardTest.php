@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 use App\Models\Badge;
 use App\Models\Game;
+use App\Models\GameSession;
 use App\Models\GameVersion;
 use App\Models\Score;
 use App\Models\User;
@@ -32,6 +33,25 @@ class LeaderboardTest extends TestCase
         $game->forceFill(['current_version_id' => $v->id])->save();
 
         return $game->fresh();
+    }
+
+    public function test_weekly_popularity_counts_published_games_even_without_scores(): void
+    {
+        $monday = CarbonImmutable::parse('2026-11-16 00:00', 'Asia/Ho_Chi_Minh')->utc();
+        $this->travelTo($monday->addHour());
+        $first = $this->game(['leaderboard_enabled' => false]);
+        $second = $this->game(['plays_count' => 500]);
+        $draft = Game::factory()->create();
+
+        foreach ([$first, $first, $second, $draft] as $game) {
+            GameSession::create(['game_id' => $game->id, 'started_at' => $monday]);
+        }
+        GameSession::create(['game_id' => $second->id, 'started_at' => $monday->subSecond()]);
+
+        $this->get(route('leaderboards.index'))->assertOk()->assertViewHas('popular', fn ($games) =>
+            $games->pluck('weekly_plays', 'id')->all() === [$first->id => 2, $second->id => 1]);
+        $this->travelTo($monday->addWeek());
+        $this->get(route('leaderboards.index'))->assertOk()->assertViewHas('popular', fn ($games) => $games->isEmpty());
     }
 
     public function test_keeps_only_best_score_per_player(): void

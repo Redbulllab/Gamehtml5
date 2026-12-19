@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Web;
 
 use App\Http\Controllers\Controller;
 use App\Models\Game;
+use App\Models\GameSession;
 use App\Models\User;
 use App\Services\Leaderboard\LeaderboardService;
 use App\Support\CatalogCache;
@@ -16,20 +17,25 @@ class LeaderboardController extends Controller
 {
     public function __construct(private readonly LeaderboardService $boards) {}
 
-    /** Trang tổng: xếp hạng người chơi theo XP + top 3 của từng game */
     public function index(): View
     {
-        $data = CatalogCache::remember('leaderboards-index', 120, function () {
+        $now = $this->boards->now();
+        $week = $now->startOfWeek(1);
+        $data = CatalogCache::remember('leaderboards-index:'.$week->toDateString(), 120, function () use ($week, $now) {
+            $plays = GameSession::selectRaw('game_id, COUNT(*) AS weekly_plays')
+                ->whereBetween('started_at', [$week->utc(), $now->utc()])->groupBy('game_id');
             $games = Game::published()->where('leaderboard_enabled', true)->orderByDesc('plays_count')->get();
 
             return [
+                'popular' => Game::published()->joinSub($plays, 'weekly', 'weekly.game_id', '=', 'games.id')
+                    ->orderByDesc('weekly_plays')->orderBy('games.id')->limit(3)->get(['games.*', 'weekly_plays']),
                 'players' => User::whereNull('banned_at')->where('xp', '>', 0)->orderByDesc('xp')->limit(50)
                     ->get(['id', 'name', 'username', 'email', 'avatar_path', 'level', 'xp']),
                 'boards' => $games->map(fn (Game $g) => ['game' => $g, 'top' => $this->boards->top($g, 'week', 3)]),
             ];
         });
 
-        return view('pages.leaderboards.index', $data);
+        return view('pages.leaderboards.index', $data + compact('week'));
     }
 
     /** Bảng đầy đủ của 1 game, tab ngày / tuần / mọi thời đại */

@@ -65,7 +65,7 @@ html { color-scheme: dark; }
     .wg-play-cover { display: none; }
 }
 
-html:has(.wg-fs) { overflow: hidden; }
+html:has(.wg-fs, #account-panel[open]) { overflow: hidden; }
 .wg-play-exit {
     top: calc(env(safe-area-inset-top, 0px) + .5rem);
     left: calc(env(safe-area-inset-left, 0px) + .5rem);

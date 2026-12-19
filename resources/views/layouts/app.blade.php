@@ -134,24 +134,36 @@
                 </div>
 
                 @auth
-                    <div x-data="{ open: false }" class="relative" x-on:click.outside="open = false">
-                        <button type="button" x-on:click="open = !open" class="wg-chip size-10 p-0.5 sm:size-11" aria-label="{{ auth()->user()->name }}">
-                            <img src="{{ auth()->user()->avatarUrl() }}" alt="" class="size-full rounded-full object-cover" width="40" height="40">
+                    @php $viewer = auth()->user(); @endphp
+                    <div x-data>
+                        <button type="button" x-on:click="$refs.profile.showModal()" class="wg-chip size-10 p-0.5 sm:size-11" aria-label="{{ $viewer->name }}" aria-haspopup="dialog" aria-controls="account-panel">
+                            <img src="{{ $viewer->avatarUrl() }}" alt="" class="size-full rounded-full object-cover" width="40" height="40">
                         </button>
-                        <div x-show="open" x-cloak class="absolute right-0 mt-2 w-48 overflow-hidden rounded-lg border border-white/10 bg-ink-800 shadow-xl">
-                            <div class="border-b border-white/10 px-3 py-2">
-                                <div class="truncate font-semibold">{{ auth()->user()->name }}</div>
-                                <div class="text-xs text-slate-400">{{ __('Cấp :level', ['level' => auth()->user()->level]) }}</div>
+                        <dialog id="account-panel" x-ref="profile" x-on:click.self="$el.close()" aria-labelledby="account-name"
+                                class="fixed inset-auto top-16 right-2 max-h-[calc(100dvh-5rem)] w-96 max-w-[calc(100vw-1rem)] overscroll-contain rounded-2xl bg-ink-800 text-slate-100 shadow-2xl ring-1 ring-white/10 backdrop:bg-black/65 sm:top-18 sm:right-4">
+                            <div class="bg-linear-to-b from-brand-400/15 to-transparent px-5 pt-8 pb-5 text-center">
+                                <button type="button" autofocus x-on:click="$refs.profile.close()" aria-label="{{ __('Đóng') }}" class="wg-chip absolute top-3 right-3 text-xl">×</button>
+                                <img src="{{ $viewer->avatarUrl() }}" alt="" class="mx-auto size-20 rounded-full object-cover ring-4 ring-white/15" width="80" height="80">
+                                <div id="account-name" class="mt-4 truncate text-xl font-bold">{{ $viewer->name }}</div>
+                                <p class="truncate text-slate-400">{{ '@'.$viewer->username }}</p>
+                                <a href="{{ $viewer->profileUrl() }}" class="mt-5 block rounded-full bg-brand-400 py-3 font-bold text-black hover:brightness-110">{{ __('Hồ sơ của tôi') }} →</a>
                             </div>
-                            <a href="{{ auth()->user()->profileUrl() }}" class="block px-3 py-2 hover:bg-white/5">👤 {{ __('Hồ sơ của tôi') }}</a>
-                            <a href="{{ route('account.edit') }}" class="block px-3 py-2 hover:bg-white/5">⚙️ {{ __('Cài đặt') }}</a>
-                            @if (auth()->user()->isAdmin())
-                                <a href="{{ route('admin.dashboard') }}" class="block px-3 py-2 hover:bg-white/5">🛠️ {{ __('Quản trị') }}</a>
-                            @endif
-                            <form method="POST" action="{{ route('logout') }}">@csrf
-                                <button class="w-full px-3 py-2 text-left hover:bg-white/5">{{ __('Đăng xuất') }}</button>
-                            </form>
-                        </div>
+                            <div class="bg-white/5 px-5 py-4 font-semibold">
+                                <span class="float-right text-brand-400">{{ number_format($viewer->xp) }} XP</span>
+                                {{ __('Cấp :level', ['level' => $viewer->level]) }}
+                                <progress class="mt-2 block h-2 w-full appearance-none overflow-hidden rounded-full bg-white/10 [&::-webkit-progress-bar]:bg-transparent [&::-webkit-progress-value]:bg-brand-400 [&::-moz-progress-bar]:bg-brand-400" max="100" value="{{ $viewer->levelProgress() }}" aria-label="XP"></progress>
+                            </div>
+                            <div class="grid p-3 font-medium [&_a]:rounded-xl [&_a]:p-3 [&_a:hover]:bg-white/5">
+                                <a href="{{ route('account.edit') }}"><span class="float-right text-slate-400">→</span>{{ __('Cài đặt') }}</a>
+                                @if ($viewer->isAdmin())
+                                    <a href="{{ route('admin.dashboard') }}"><span class="float-right text-slate-400">↗</span>{{ __('Quản trị') }}</a>
+                                @endif
+                                <a href="{{ lroute('contact') }}"><span class="float-right text-slate-400">→</span>{{ __('Liên hệ') }}</a>
+                                <form method="POST" action="{{ route('logout') }}" class="mt-2 border-t border-white/10 pt-2">@csrf
+                                    <button class="w-full rounded-xl p-3 text-left text-rose-300 hover:bg-rose-500/10">{{ __('Đăng xuất') }}</button>
+                                </form>
+                            </div>
+                        </dialog>
                     </div>
                 @else
                     {{-- Có JS: mở popup; không có JS: sang trang đăng nhập --}}
@@ -199,7 +211,7 @@
     </nav>
 
     <main class="wg-page-main mx-auto w-full @yield('main_width', 'max-w-7xl') py-5">
-        @if (session('status') && ! request()->routeIs('login', 'register', 'password.*', 'verification.*', 'account.*', 'contact', '*.contact'))
+        @if (session('status') && ! request()->routeIs('login', 'register', 'password.*', 'verification.*', 'account.*'))
             {{-- Các trang trên tự hiện thông báo trong khung của mình --}}
             <div class="mb-4 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-300">{{ session('status') }}</div>
         @endif

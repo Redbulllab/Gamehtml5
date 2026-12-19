@@ -32,13 +32,13 @@
     @vite(['resources/css/app.css', 'resources/js/app.js', 'resources/js/admin.js'])
 </head>
 <body class="min-h-screen bg-ink-900 font-sans text-slate-100 antialiased" x-data="{ menu: false }" @keydown.escape.window="menu = false">
-    <header class="sticky top-0 z-40 flex h-16 items-center gap-3 border-b border-white/10 bg-ink-800 px-4 lg:px-7">
+    <header class="sticky top-0 z-40 flex h-16 items-center gap-2 border-b border-white/10 bg-ink-800 px-2 sm:gap-3 sm:px-4 lg:px-7">
         <button type="button" class="rounded-lg border border-white/10 px-2 py-1 lg:hidden" @click="menu = !menu" :aria-expanded="menu" aria-controls="admin-nav" aria-label="Mở hoặc đóng menu">☰</button>
-        <a href="{{ route('admin.dashboard') }}" class="flex items-center gap-2 font-bold">
-            <x-brand-image class="h-8 w-auto max-w-28" />
-            <span>{{ config('app.name') }}<span class="ml-2 hidden border-l border-white/10 pl-2 text-sm font-medium text-slate-400 sm:inline">Quản trị</span></span>
+        <a href="{{ route('admin.dashboard') }}" class="flex min-w-0 items-center gap-2 font-bold" aria-label="{{ config('app.name') }}">
+            <x-brand-image class="h-8 w-auto max-w-full sm:max-w-28" />
+            <span class="hidden sm:inline">{{ config('app.name') }} · Quản trị</span>
         </a>
-        <div class="ml-auto flex items-center gap-3 text-xs font-medium sm:gap-5 sm:text-sm">
+        <div class="ml-auto flex shrink-0 items-center gap-3 text-xs font-medium sm:gap-5 sm:text-sm">
             <a href="{{ route('home') }}" class="text-brand-400 hover:underline">Về website ↗</a>
             <form method="POST" action="{{ route('logout') }}">@csrf<button class="rounded-lg border border-white/10 px-3 py-2 hover:bg-ink-900">Đăng xuất</button></form>
         </div>
