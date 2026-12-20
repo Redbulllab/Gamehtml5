@@ -3,81 +3,90 @@
 @section('title', 'Game')
 
 @section('content')
-    <div class="flex flex-wrap items-center justify-between gap-3">
-        <h1 class="text-xl font-bold">Game ({{ $games->total() }})</h1>
+    @php $statuses = ['draft' => 'Nháp', 'published' => 'Đã xuất bản', 'hidden' => 'Đã ẩn']; @endphp
+    <header class="flex flex-wrap items-center justify-between gap-4">
+        <h1 class="flex items-center gap-3 text-2xl font-extrabold tracking-tight sm:text-3xl">
+            Thư viện game <span class="rounded-lg bg-white/10 px-2.5 py-1 text-sm tabular-nums">{{ $games->total() }}</span>
+        </h1>
         <div class="flex flex-wrap gap-2">
-            <form class="flex gap-2 text-sm">
-                <input name="q" value="{{ request('q') }}" placeholder="Tìm tên/slug…" class="rounded-md border border-white/10 bg-ink-800 px-3 py-1.5">
-                <select name="status" class="rounded-md border border-white/10 bg-ink-800 px-2 py-1.5" onchange="this.form.submit()">
-                    <option value="">Mọi trạng thái</option>
-                    @foreach (['draft' => 'Nháp', 'published' => 'Đã xuất bản', 'hidden' => 'Đã ẩn'] as $k => $v)
-                        <option value="{{ $k }}" @selected(request('status') === $k)>{{ $v }}</option>
-                    @endforeach
-                </select>
-            </form>
-            <a href="{{ route('admin.games.import') }}" class="rounded-md bg-emerald-600 px-3 py-1.5 text-sm font-semibold hover:bg-emerald-500">📦 Thêm game từ ZIP</a>
-            <a href="{{ route('admin.games.create') }}" class="rounded-md bg-brand-500 px-3 py-1.5 text-sm font-semibold hover:bg-brand-600">+ Thêm game</a>
+            <a href="{{ route('admin.games.create') }}" class="wg-chip">+ Thêm game</a>
+            <a href="{{ route('admin.games.import') }}" class="wg-chip bg-brand-400 text-black hover:bg-orange-300">
+                <svg class="size-4" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V3m-6 6 6-6 6 6M3 15v5h18v-5"/></svg>
+                Thêm game từ ZIP
+            </a>
         </div>
-    </div>
+    </header>
+    <form role="search" class="my-6 flex flex-wrap items-center gap-3 border-y border-white/10 py-4">
+        <div class="relative min-w-0 flex-1 basis-64">
+            <input type="search" name="q" value="{{ request('q') }}" placeholder="Tìm theo tên hoặc slug…" aria-label="Tìm game" class="wg-input h-11 bg-ink-800 pr-12">
+            <button aria-label="Tìm kiếm" class="absolute inset-y-0 right-0 grid w-11 place-items-center text-slate-400 hover:text-brand-400">
+                <svg class="size-5" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            </button>
+        </div>
+        <select name="status" aria-label="Lọc theo trạng thái" class="wg-input h-11 w-auto bg-ink-800 max-sm:grow" onchange="this.form.submit()">
+            <option value="">Mọi trạng thái</option>
+            @foreach ($statuses as $key => $label)
+                <option value="{{ $key }}" @selected(request('status') === $key)>{{ $label }}</option>
+            @endforeach
+        </select>
+        @if (request()->filled('q') || request()->filled('status'))
+            <a href="{{ route('admin.games.index') }}" class="text-sm text-brand-400 hover:underline">Xóa bộ lọc</a>
+        @endif
+    </form>
 
-    <div class="mt-4 overflow-x-auto rounded-xl border border-white/10">
-        <table class="w-full min-w-[820px] text-left text-sm">
-            <thead class="bg-ink-800 text-slate-400">
-                <tr>
-                    <th class="px-4 py-2">Game</th>
-                    <th class="px-4 py-2">Phiên bản chạy</th>
-                    <th class="px-4 py-2 text-right">Lượt chơi</th>
-                    <th class="px-4 py-2">Trạng thái</th>
-                    <th class="px-4 py-2"></th>
-                </tr>
-            </thead>
-            <tbody class="divide-y divide-white/5">
-                @foreach ($games as $game)
-                    <tr>
-                        <td class="px-4 py-3">
-                            <div class="flex items-center gap-3">
-                                <x-game-thumb :game="$game" class="w-14 shrink-0 rounded-md" />
-                                <div>
-                                    <div class="font-medium">{{ $game->getTranslation('name', 'vi') }} @if ($game->is_featured)<span title="Nổi bật">⭐</span>@endif</div>
-                                    <div class="text-xs text-slate-500">/{{ $game->slug }}</div>
-                                </div>
-                            </div>
-                        </td>
-                        <td class="px-4 py-3">
+    <div class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,20rem),1fr))] gap-4">
+        @forelse ($games as $game)
+            @php $name = $game->getTranslation('name', 'vi'); @endphp
+            <article class="wg-card flex min-w-0 flex-col gap-4 p-4 text-sm ring-white/10 transition hover:ring-brand-400/50">
+                <div class="flex items-center gap-3">
+                    <x-game-thumb :game="$game" :square="true" class="w-16 shrink-0 rounded-xl sm:w-20" />
+                    <div class="min-w-0 flex-1">
+                        <h2 class="font-bold wrap-anywhere sm:text-base">
+                            @if ($game->is_featured)<span class="text-amber-300" title="Nổi bật">★</span>@endif
+                            <a href="{{ route('admin.games.edit', $game->id) }}" class="hover:text-brand-400">{{ $name }}</a>
+                        </h2>
+                        <p class="mt-1 truncate text-xs text-slate-400" title="/{{ $game->slug }}">/{{ $game->slug }}</p>
+                    </div>
+                    @if ($game->isPlayable())
+                        <a href="{{ $game->url('vi') }}" target="_blank" rel="noopener" class="grid size-8 shrink-0 place-items-center self-start rounded-full bg-white/5 text-slate-300 hover:text-brand-400" aria-label="Xem {{ $name }} trên website" title="Xem trên website">↗</a>
+                    @endif
+                </div>
+                <dl class="mt-auto grid grid-cols-[1.5fr_1fr_1fr] gap-2 border-y border-white/10 py-3 text-xs text-slate-400 [&_dd]:mt-1 [&_dd]:font-semibold [&_dd]:text-slate-100">
+                    <div class="min-w-0">
+                        <dt>Nguồn chạy</dt>
+                        <dd class="wrap-anywhere">
                             @if ($game->embed_url)
                                 Iframe ngoài
-                            @elseif ($game->currentVersion)
-                                #{{ $game->currentVersion->version_number }} <span class="text-slate-400">{{ $game->currentVersion->label }}</span>
+                            @elseif ($version = $game->currentVersion)
+                                #{{ $version->version_number }} @if ($version->label) · {{ $version->label }}@endif
                             @else
-                                <span class="text-slate-500">— chưa có</span>
+                                Chưa có
                             @endif
-                            <div class="text-xs text-slate-500">{{ $game->versions_count }} phiên bản</div>
-                        </td>
-                        <td class="px-4 py-3 text-right tabular-nums">{{ number_format($game->plays_count, 0, ',', '.') }}</td>
-                        <td class="px-4 py-3">
-                            <form method="POST" action="{{ route('admin.games.status', $game->id) }}">
-                                @csrf @method('PATCH')
-                                <select name="status" onchange="this.form.submit()" class="rounded-md border border-white/10 bg-ink-900 px-2 py-1 text-xs" aria-label="Trạng thái">
-                                    @foreach (\App\Enums\GameStatus::cases() as $s)
-                                        <option value="{{ $s->value }}" @selected($game->status === $s)>{{ ['draft' => 'Nháp', 'published' => 'Đã xuất bản', 'hidden' => 'Đã ẩn'][$s->value] }}</option>
-                                    @endforeach
-                                </select>
-                            </form>
-                        </td>
-                        <td class="px-4 py-3">
-                            <div class="flex justify-end gap-1.5 text-xs">
-                                <a href="{{ route('admin.games.edit', $game->id) }}" class="rounded-md bg-ink-700 px-2.5 py-1.5 hover:bg-ink-800">Sửa</a>
-                                <a href="{{ route('admin.games.versions.index', $game->id) }}" class="rounded-md bg-brand-500 px-2.5 py-1.5 font-semibold hover:bg-brand-600">Phiên bản</a>
-                                @if ($game->isPlayable())
-                                    <a href="{{ $game->url('vi') }}" target="_blank" class="rounded-md px-2 py-1.5 text-slate-400 hover:text-white" title="Xem trên website">↗</a>
-                                @endif
-                            </div>
-                        </td>
-                    </tr>
-                @endforeach
-            </tbody>
-        </table>
+                        </dd>
+                    </div>
+                    <div><dt>Phiên bản</dt><dd>{{ $game->versions_count }}</dd></div>
+                    <div class="text-right"><dt>Lượt chơi</dt><dd>{{ number_format($game->plays_count, 0, ',', '.') }}</dd></div>
+                </dl>
+                <div class="flex flex-wrap items-center gap-2 text-xs">
+                    <form method="POST" action="{{ route('admin.games.status', $game->id) }}" class="mr-auto">
+                        @csrf @method('PATCH')
+                        <select name="status" onchange="this.form.submit()" aria-label="Trạng thái của {{ $name }}"
+                                @class(['h-9 cursor-pointer rounded-lg px-2 font-medium [&_option]:bg-ink-800 [&_option]:text-white',
+                                    'bg-emerald-400/10 text-emerald-300' => $game->status->value === 'published',
+                                    'bg-amber-400/10 text-amber-300' => $game->status->value === 'draft',
+                                    'bg-white/10 text-slate-300' => $game->status->value === 'hidden'])>
+                            @foreach ($statuses as $key => $label)
+                                <option value="{{ $key }}" @selected($game->status->value === $key)>{{ $label }}</option>
+                            @endforeach
+                        </select>
+                    </form>
+                    <a href="{{ route('admin.games.edit', $game->id) }}" class="px-2 py-2 font-semibold hover:text-brand-400">Sửa</a>
+                    <a href="{{ route('admin.games.versions.index', $game->id) }}" class="rounded-lg bg-white/10 px-3 py-2.5 font-semibold hover:bg-white/15">Phiên bản</a>
+                </div>
+            </article>
+        @empty
+            <p class="wg-card col-span-full py-12 text-center text-slate-400">Không tìm thấy game phù hợp.</p>
+        @endforelse
     </div>
-
-    <div class="mt-4">{{ $games->links() }}</div>
+    <div class="mt-6">{{ $games->links() }}</div>
 @endsection
