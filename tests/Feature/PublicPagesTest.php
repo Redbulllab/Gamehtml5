@@ -45,9 +45,11 @@ class PublicPagesTest extends TestCase
 
         // Mặc định tiếng Anh ở gốc, tiếng Việt ở /vi
         $this->get('/')->assertOk()->assertSee('Snake Hunt')->assertDontSee('Draft Game')
-            ->assertSee('<html lang="en">', false)->assertSee('hreflang="vi"', false);
+            ->assertSee('<html lang="en">', false)->assertSee('hreflang="vi"', false)
+            ->assertSee('1 HTML5 game')->assertSee('Explore games');
 
-        $this->get('/vi')->assertOk()->assertSee('Rắn săn mồi')->assertDontSee('Game Nháp')->assertSee('<html lang="vi">', false);
+        $this->get('/vi')->assertOk()->assertSee('Rắn săn mồi')->assertDontSee('Game Nháp')
+            ->assertSee('<html lang="vi">', false)->assertSee('1 game HTML5')->assertSee('Khám phá game');
     }
 
     public function test_menu_hides_categories_without_published_games(): void

@@ -77,11 +77,37 @@
             </section>
         @endif
 
-        {{-- Giới thiệu (SEO): sửa ở Quản trị › Cấu hình website --}}
-        <section class="mt-12 rounded-2xl bg-ink-800 p-6 ring-1 ring-white/5 sm:p-8">
+        {{-- Tiêu đề và lời giới thiệu có thể chỉnh trong Quản trị › Cấu hình website. --}}
+        <section aria-labelledby="home-intro" class="mt-12 rounded-2xl bg-linear-to-br from-slate-950 to-slate-800 px-4 py-8 text-center ring-1 ring-white/10 sm:p-8 lg:py-10">
             @php $replace = ['app' => config('app.name'), 'count' => $totalGames] @endphp
-            <h2 class="text-xl font-extrabold sm:text-2xl">{{ SiteSettings::text('home_heading', $replace) }}</h2>
-            <p class="mt-3 max-w-4xl whitespace-pre-line text-slate-400">{{ SiteSettings::text('home_intro', $replace) }}</p>
+            <p class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-xs font-bold tracking-wide uppercase sm:text-sm">
+                <span aria-hidden="true" class="text-lg">🤝</span>
+                {{ __('website.home_badge', ['site' => parse_url(config('app.url'), PHP_URL_HOST)]) }}
+            </p>
+            <h2 id="home-intro" class="mt-4 text-xl font-extrabold text-balance sm:text-2xl lg:text-3xl">
+                {{ SiteSettings::text('home_heading', $replace) }}
+            </h2>
+            <p class="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-pretty whitespace-pre-line text-slate-300 sm:text-base">{{ SiteSettings::text('home_intro', $replace) }}</p>
+            <a href="{{ lroute('games.new') }}" class="mt-5 inline-flex min-h-11 items-center gap-2 rounded-full bg-brand-400 px-6 text-sm font-bold text-ink-900 hover:bg-orange-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+                {{ __('Khám phá game') }} <span aria-hidden="true">→</span>
+            </a>
+
+            <ul class="mt-8 grid gap-3 sm:grid-cols-2 xl:grid-cols-4 xl:gap-5">
+                @foreach ([
+                    ['🕹️', trans_choice('website.home_games', $totalGames), __('website.home_genres')],
+                    ['📱', __('website.home_devices'), __('website.home_mobile')],
+                    ['⚡', __('website.home_instant'), __('website.home_guest')],
+                    ['🔒', __('website.home_privacy'), __('website.home_cookies')],
+                ] as [$icon, $title, $detail])
+                    <li class="flex items-center gap-4 rounded-xl bg-white/8 p-4 text-left sm:block sm:p-5 sm:text-center">
+                        <span aria-hidden="true" class="block text-3xl sm:mb-4 sm:text-4xl">{{ $icon }}</span>
+                        <div>
+                            <h3 class="font-bold sm:text-lg">{{ $title }}</h3>
+                            <p class="mt-1 text-sm leading-relaxed text-pretty text-slate-300 sm:mt-2">{{ $detail }}</p>
+                        </div>
+                    </li>
+                @endforeach
+            </ul>
         </section>
     @endif
 @endsection
