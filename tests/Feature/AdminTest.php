@@ -96,6 +96,39 @@ class AdminTest extends TestCase
         $this->assertDatabaseHas('games', ['id' => $game->id, 'leaderboard_enabled' => false] + $scores);
     }
 
+    public function test_admin_can_schedule_reschedule_cancel_or_publish_an_embed_now(): void
+    {
+        $category = Category::create(['slug' => 'puzzle', 'name' => ['vi' => 'Giải đố']]);
+        $payload = [
+            'name_vi' => 'Ghép ô', 'slug' => 'ghep-o', 'status' => 'scheduled',
+            'categories' => [$category->id], 'primary_category' => $category->id,
+            'orientation' => 'portrait', 'aspect_width' => 9, 'aspect_height' => 16,
+            'embed_url' => 'https://example.org/game/',
+        ];
+        $this->actingAs($this->admin);
+        $local = now('Asia/Ho_Chi_Minh')->startOfMinute();
+        foreach ([null, 'invalid', $local->format('Y-m-d\TH:i')] as $date) {
+            $this->post(route('admin.games.store'), $payload + ['published_at' => $date])->assertSessionHasErrors('published_at');
+        }
+        $this->assertDatabaseMissing('games', ['slug' => 'ghep-o']);
+        $this->post(route('admin.games.store'), $payload + ['published_at' => $local->copy()->addMinutes(5)->format('Y-m-d\TH:i')])
+            ->assertSessionHasNoErrors();
+        $game = Game::whereSlug('ghep-o')->firstOrFail();
+        $url = route('admin.games.update', $game->id);
+        $this->put($url, $payload + ['published_at' => $local->copy()->addHour()->format('Y-m-d\TH:i')])->assertSessionHas('success');
+        $this->travel(6)->minutes();
+        $this->artisan('games:publish-due')->assertSuccessful();
+        $this->assertFalse($game->refresh()->isPlayable());
+
+        $this->patch(route('admin.games.status', $game->id), ['status' => 'draft'])->assertSessionHas('success');
+        $this->travel(2)->hours();
+        $this->artisan('games:publish-due')->assertSuccessful();
+        $this->assertNull($game->refresh()->published_at);
+        $this->assertFalse($game->isPlayable());
+        $this->put($url, ['status' => 'published'] + $payload)->assertSessionHas('success');
+        $this->assertTrue($game->refresh()->isPlayable());
+    }
+
     public function test_create_and_update_game_with_media(): void
     {
         Storage::fake('public');

@@ -2,6 +2,7 @@
 
 namespace App\Jobs;
 
+use App\Enums\GameStatus;
 use App\Enums\VersionStatus;
 use App\Models\GameVersion;
 use App\Services\Games\GameVersionManager;
@@ -20,13 +21,11 @@ class ProcessGameVersion implements ShouldQueue
 
     /**
      * @param  bool  $activate  xử lý xong thì kích hoạt luôn (tạo game từ ZIP)
-     * @param  bool  $publish  kích hoạt xong thì xuất bản game
      */
     public function __construct(
         public readonly int $versionId,
         public readonly string $storedZip,
         public readonly bool $activate = false,
-        public readonly bool $publish = false,
     ) {}
 
     public function handle(GameVersionManager $manager): void
@@ -36,20 +35,36 @@ class ProcessGameVersion implements ShouldQueue
             return;
         }
         $version = $manager->process($version, $this->storedZip);
-        if ($this->activate && $version->isReady()) {
+        if (! $this->activate) {
+            return;
+        }
+        if ($version->isReady()) {
             $manager->activate($version, $version->uploader);
-            if ($this->publish) {
-                $manager->publish($version->game);
-            }
+        } else {
+            $this->cancelPendingPublication($version);
         }
     }
 
     /** Lỗi không lường trước (hết đĩa, mất kết nối S3...) => đánh dấu Failed để admin thấy */
     public function failed(?Throwable $e): void
     {
-        GameVersion::whereKey($this->versionId)->update([
+        $version = GameVersion::find($this->versionId);
+        if (! $version || $version->status !== VersionStatus::Processing) {
+            return;
+        }
+        $version->update([
             'status' => VersionStatus::Failed,
             'error_message' => 'Lỗi hệ thống khi xử lý: '.($e?->getMessage() ?? 'không rõ'),
         ]);
+        if ($this->activate) {
+            $this->cancelPendingPublication($version);
+        }
+    }
+
+    private function cancelPendingPublication(GameVersion $version): void
+    {
+        $version->game()->where('status', GameStatus::Scheduled)
+            ->whereNull('current_version_id')->whereNull('embed_url')
+            ->update(['status' => GameStatus::Draft, 'published_at' => null]);
     }
 }

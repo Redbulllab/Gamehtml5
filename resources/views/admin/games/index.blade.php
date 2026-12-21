@@ -3,7 +3,7 @@
 @section('title', 'Game')
 
 @section('content')
-    @php $statuses = ['draft' => 'Nháp', 'published' => 'Đã xuất bản', 'hidden' => 'Đã ẩn']; @endphp
+    @php $statuses = ['draft' => 'Nháp', 'scheduled' => 'Đã lên lịch', 'published' => 'Đã xuất bản', 'hidden' => 'Đã ẩn']; @endphp
     <header class="flex flex-wrap items-center justify-between gap-4">
         <h1 class="flex items-center gap-3 text-2xl font-extrabold tracking-tight sm:text-3xl">
             Thư viện game <span class="rounded-lg bg-white/10 px-2.5 py-1 text-sm tabular-nums">{{ $games->total() }}</span>
@@ -51,6 +51,11 @@
                         <a href="{{ $game->url('vi') }}" target="_blank" rel="noopener" class="grid size-8 shrink-0 place-items-center self-start rounded-full bg-white/5 text-slate-300 hover:text-brand-400" aria-label="Xem {{ $name }} trên website" title="Xem trên website">↗</a>
                     @endif
                 </div>
+                @if ($game->status->value === 'scheduled')
+                    <a href="{{ route('admin.games.edit', $game->id) }}#published-at" class="text-xs text-sky-300 hover:underline">
+                        {{ $game->published_at->isFuture() ? 'Đăng lúc '.$game->published_at->timezone(\App\Models\Game::PUBLICATION_TIMEZONE)->format('H:i d/m/Y').' (UTC+7)' : 'Đang chờ xuất bản' }} · Sửa lịch
+                    </a>
+                @endif
                 <dl class="mt-auto grid grid-cols-[1.5fr_1fr_1fr] gap-2 border-y border-white/10 py-3 text-xs text-slate-400 [&_dd]:mt-1 [&_dd]:font-semibold [&_dd]:text-slate-100">
                     <div class="min-w-0">
                         <dt>Nguồn chạy</dt>
@@ -73,10 +78,13 @@
                         <select name="status" onchange="this.form.submit()" aria-label="Trạng thái của {{ $name }}"
                                 @class(['h-9 cursor-pointer rounded-lg px-2 font-medium [&_option]:bg-ink-800 [&_option]:text-white',
                                     'bg-emerald-400/10 text-emerald-300' => $game->status->value === 'published',
+                                    'bg-sky-400/10 text-sky-300' => $game->status->value === 'scheduled',
                                     'bg-amber-400/10 text-amber-300' => $game->status->value === 'draft',
                                     'bg-white/10 text-slate-300' => $game->status->value === 'hidden'])>
                             @foreach ($statuses as $key => $label)
-                                <option value="{{ $key }}" @selected($game->status->value === $key)>{{ $label }}</option>
+                                @if ($key !== 'scheduled' || $game->status->value === 'scheduled')
+                                    <option value="{{ $key }}" @disabled($key === 'scheduled') @selected($game->status->value === $key)>{{ $label }}</option>
+                                @endif
                             @endforeach
                         </select>
                     </form>

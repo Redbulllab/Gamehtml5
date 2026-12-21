@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 use App\Enums\GameStatus;
 use App\Enums\VersionStatus;
+use App\Jobs\ProcessGameVersion;
 use App\Models\Category;
 use App\Models\Game;
 use App\Models\Tag;
@@ -11,6 +12,7 @@ use App\Models\User;
 use App\Services\Games\GameManifestReader;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
+use Illuminate\Support\Facades\Queue;
 use Illuminate\Support\Facades\Storage;
 use Tests\TestCase;
 use ZipArchive;
@@ -139,7 +141,9 @@ class GameImportTest extends TestCase
             ->assertSee('khong-ton-tai')
             ->assertDontSee('first_blood')
             ->assertSee('Góc nhìn trên')
-            ->assertSee('Tạo game + phiên bản đầu tiên');
+            ->assertSee('Tạo game + phiên bản đầu tiên')
+            ->assertSee('Lưu nháp')->assertSee('Xuất bản ngay')->assertSee('Lên lịch')
+            ->assertDontSee('publish_when_ready');
 
         $action = Category::where('slug', 'action')->value('id');
         $arcade = Category::where('slug', 'arcade')->value('id');
@@ -150,11 +154,11 @@ class GameImportTest extends TestCase
             'name_vi' => 'Đêm Zombie', 'name_en' => 'Zombie Night', 'slug' => 'dem-zombie',
             'description_vi' => 'Bắn zombie',
             'categories' => [$action, $arcade], 'primary_category' => $action, 'tags' => [$touch],
-            'status' => 'draft', 'orientation' => 'landscape', 'aspect_width' => 16, 'aspect_height' => 9,
+            'status' => 'published', 'orientation' => 'landscape', 'aspect_width' => 16, 'aspect_height' => 9,
             'is_mobile_friendly' => 1, 'leaderboard_enabled' => 1, 'score_sort' => 'desc', 'score_format' => 'number',
             'score_min_seconds' => 20, 'score_max_per_second' => 150,
             'import_new_tags' => ['zombie', 'top-down'],
-            'import_thumbnail' => 1, 'import_screenshots' => 1, 'publish_when_ready' => 1,
+            'import_thumbnail' => 1, 'import_screenshots' => 1,
         ])->assertRedirect();
 
         $game = Game::where('slug', 'dem-zombie')->firstOrFail();
@@ -171,6 +175,67 @@ class GameImportTest extends TestCase
         // Dọn file tạm + session
         $this->assertSame([], Storage::disk('local')->allFiles('game-imports'));
         $this->assertNull(session("game_import.{$token}"));
+    }
+
+    public function test_zip_is_private_until_the_scheduled_vietnam_time(): void
+    {
+        $this->travelTo(now()->startOfMinute());
+        $response = $this->actingAs($this->admin())->post(route('admin.games.import.store'), ['package' => $this->zip($this->manifest())]);
+        $token = explode('import=', $response->headers->get('Location'))[1];
+        $category = Category::whereSlug('action')->value('id');
+        $due = now()->addMinutes(3);
+        $local = $due->copy()->timezone('Asia/Ho_Chi_Minh')->format('Y-m-d\TH:i');
+        $this->post(route('admin.games.store'), [
+            'import_token' => $token, 'name_vi' => 'Đêm Zombie', 'slug' => 'dem-zombie',
+            'categories' => [$category], 'primary_category' => $category,
+            'status' => 'scheduled', 'published_at' => $local,
+            'orientation' => 'landscape', 'aspect_width' => 16, 'aspect_height' => 9,
+        ])->assertSessionHasNoErrors()->assertSessionHas('success');
+
+        $game = Game::whereSlug('dem-zombie')->firstOrFail();
+        $this->assertNotNull($game->current_version_id);
+        $this->assertTrue($due->equalTo($game->published_at));
+        $this->get(route('admin.games.edit', $game->id))->assertOk()->assertSee($local);
+        $this->get(route('admin.games.index', ['status' => 'scheduled']))->assertOk()->assertSee('Sửa lịch');
+        auth()->logout();
+        $this->travelTo($due->copy()->subSecond());
+        $this->artisan('games:publish-due')->assertSuccessful();
+        $this->assertSame(GameStatus::Scheduled, $game->refresh()->status);
+        $this->assertFalse($game->isPlayable());
+        $this->get($game->url())->assertNotFound();
+        $this->get('/sitemap.xml')->assertDontSee('dem-zombie');
+        $this->get('/')->assertDontSee('dem-zombie');
+
+        $this->travelTo($due);
+        $this->artisan('games:publish-due')->assertSuccessful();
+        $this->assertSame(GameStatus::Published, $game->refresh()->status);
+        $this->assertTrue($game->isPlayable());
+        $this->get($game->url())->assertOk();
+        $this->get('/sitemap.xml')->assertSee('dem-zombie');
+        $this->get('/')->assertSee('dem-zombie');
+    }
+
+    public function test_cancelling_publication_while_the_zip_is_processing_keeps_the_game_private(): void
+    {
+        Queue::fake();
+        $response = $this->actingAs($this->admin())->post(route('admin.games.import.store'), ['package' => $this->zip(null)]);
+        $category = Category::whereSlug('action')->value('id');
+        $this->post(route('admin.games.store'), [
+            'import_token' => explode('import=', $response->headers->get('Location'))[1],
+            'name_vi' => 'Đêm Zombie', 'slug' => 'dem-zombie', 'status' => 'published',
+            'categories' => [$category], 'primary_category' => $category,
+            'orientation' => 'landscape', 'aspect_width' => 16, 'aspect_height' => 9,
+        ])->assertSessionHas('success');
+
+        $game = Game::whereSlug('dem-zombie')->firstOrFail();
+        $this->artisan('games:publish-due')->assertSuccessful();
+        $this->assertFalse($game->refresh()->isPlayable());
+        $this->patch(route('admin.games.status', $game->id), ['status' => 'draft'])->assertSessionHas('success');
+        $job = Queue::pushed(ProcessGameVersion::class)->sole();
+        app()->call([$job, 'handle']);
+        $this->assertNotNull($game->refresh()->current_version_id);
+        $this->assertSame(GameStatus::Draft, $game->status);
+        $this->assertNull($game->published_at);
     }
 
     public function test_unchecked_options_are_respected(): void

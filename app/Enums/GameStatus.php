@@ -6,6 +6,7 @@ namespace App\Enums;
 enum GameStatus: string
 {
     case Draft = 'draft';
+    case Scheduled = 'scheduled';
     case Published = 'published';
     case Hidden = 'hidden';
 

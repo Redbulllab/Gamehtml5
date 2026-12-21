@@ -6,6 +6,7 @@ use App\Enums\GameStatus;
 use App\Enums\Orientation;
 use App\Enums\ScoreFormat;
 use App\Enums\ScoreSort;
+use App\Models\Game;
 use Illuminate\Foundation\Http\FormRequest;
 use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
@@ -59,6 +60,10 @@ class GameRequest extends FormRequest
             'tags.*' => ['integer', 'exists:tags,id'],
 
             'status' => ['required', Rule::enum(GameStatus::class)],
+            'published_at' => [
+                'exclude_unless:status,scheduled', 'bail', 'required', 'date_format:Y-m-d\TH:i',
+                'after:'.now(Game::PUBLICATION_TIMEZONE)->format('Y-m-d\TH:i'),
+            ],
             'is_featured' => ['boolean'],
             'is_mobile_friendly' => ['boolean'],
             'orientation' => ['required', Rule::enum(Orientation::class)],
@@ -83,6 +88,23 @@ class GameRequest extends FormRequest
             'preview_video' => ['nullable', 'file', 'mimetypes:video/mp4,video/webm', 'max:3072'],
             'remove_preview_video' => ['boolean'],
         ];
+    }
+
+    public function messages(): array
+    {
+        return [
+            'published_at.required' => 'Hãy chọn ngày và giờ xuất bản.',
+            'published_at.date_format' => 'Ngày hoặc giờ xuất bản không hợp lệ.',
+            'published_at.after' => 'Hãy chọn thời điểm trong tương lai theo giờ Việt Nam (UTC+7).',
+        ];
+    }
+
+    public function applyPublication(Game $game): void
+    {
+        $status = GameStatus::from($this->validated('status'));
+        $game->setPublication($status, $status === GameStatus::Scheduled
+            ? $this->date('published_at', 'Y-m-d\TH:i', Game::PUBLICATION_TIMEZONE)->utc()
+            : null);
     }
 
     public function attributes(): array

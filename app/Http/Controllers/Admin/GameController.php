@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Enums\GameStatus;
+use App\Enums\VersionStatus;
 use App\Http\Controllers\Admin\Concerns\LogsAdminActions;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\Admin\GameRequest;
@@ -69,10 +70,16 @@ class GameController extends Controller
         $token = (string) $request->input('import_token');
         $import = $token !== '' ? $request->session()->get("game_import.{$token}") : null;
 
+        if ($token !== '' && (! $import || ! Storage::disk(GameImportController::DISK)->exists($import['zip']))) {
+            return redirect()->route('admin.games.import')->with('error', 'Phiên nhập đã hết hạn. Vui lòng chọn lại tệp ZIP.');
+        }
+        if (! $import && ! $request->filled('embed_url') && $request->input('status') !== 'draft') {
+            return back()->withInput()->with('error', 'Hãy thêm nguồn iframe, nhập từ ZIP hoặc lưu nháp để tải phiên bản sau.');
+        }
+
         $game = DB::transaction(function () use ($request, $import) {
             $game = new Game($request->gameAttributes() + ['score_min_seconds' => self::SCORE_MIN_SECONDS]);
-            $game->status = GameStatus::Draft; // chưa có phiên bản => luôn là nháp
-            $game->published_at = now();
+            $request->applyPublication($game);
             $game->save();
             $this->syncRelations($game, $request);
             if ($import) {
@@ -86,7 +93,7 @@ class GameController extends Controller
 
         if ($game->embed_url) {
             return redirect()->route('admin.games.edit', $game->id)
-                ->with('success', 'Đã lưu game nhúng ở trạng thái Nháp. Bạn có thể xem thử và xuất bản.');
+                ->with('success', $this->publicationMessage($game));
         }
 
         if (! $import) {
@@ -105,12 +112,17 @@ class GameController extends Controller
                 $import['manifest']['version'],
                 $import['manifest']['changelog'],
                 activateWhenReady: true,
-                publishWhenReady: $request->boolean('publish_when_ready'),
             );
-            $message = "Đã tạo game và tải lên phiên bản #{$version->version_number}. Xử lý xong sẽ tự kích hoạt"
-                .($request->boolean('publish_when_ready') ? ' và xuất bản.' : ' (game vẫn ở trạng thái Nháp).');
+            if ($version->refresh()->status === VersionStatus::Failed) {
+                return redirect()->route('admin.games.versions.index', $game->id)
+                    ->with('error', 'Xử lý ZIP thất bại. Game đã được lưu nháp.');
+            }
+            $message = "Đã nhận phiên bản #{$version->version_number}. ".$this->publicationMessage($game->refresh());
         } catch (InvalidGamePackageException $e) {
-            $message = 'Đã tạo game nhưng không tạo được phiên bản: '.$e->getMessage();
+            $game->setPublication(GameStatus::Draft);
+            $game->save();
+            return redirect()->route('admin.games.versions.index', $game->id)
+                ->with('error', 'Đã lưu nháp nhưng không tạo được phiên bản: '.$e->getMessage());
         } finally {
             $disk->deleteDirectory($import['dir']);
             $request->session()->forget("game_import.{$token}");
@@ -126,24 +138,29 @@ class GameController extends Controller
 
     public function update(GameRequest $request, Game $game): RedirectResponse
     {
-        $status = GameStatus::from($request->input('status'));
-        if ($status === GameStatus::Published && ! $game->current_version_id && ! filled($request->input('embed_url', $game->embed_url))) {
-            return back()->withInput()->with('error', 'Cần nhập nguồn iframe hoặc kích hoạt một phiên bản ZIP trước khi xuất bản.');
-        }
-
-        DB::transaction(function () use ($game, $request, $status) {
+        $game = DB::transaction(function () use ($game, $request) {
+            $game = Game::lockForUpdate()->findOrFail($game->id);
             $game->fill($request->gameAttributes());
-            $game->status = $status;
-            if ($status === GameStatus::Published && ! $game->published_at) {
-                $game->published_at = now();
+            $status = GameStatus::from($request->validated('status'));
+            if (in_array($status, [GameStatus::Published, GameStatus::Scheduled], true)
+                && ! $game->current_version_id && ! $game->embed_url
+                && ! $game->versions()->where('status', VersionStatus::Processing)->exists()) {
+                return null;
             }
+
+            $request->applyPublication($game);
             $game->save();
             $this->syncRelations($game, $request);
+
+            return $game;
         });
+        if (! $game) {
+            return back()->withInput()->with('error', 'Cần nhập nguồn iframe hoặc kích hoạt một phiên bản ZIP trước khi xuất bản.');
+        }
         $this->storeMedia($game, $request);
         $this->logAction($request, 'game.update', $game);
 
-        return back()->with('success', 'Đã lưu.');
+        return back()->with('success', $this->publicationMessage($game));
     }
 
     public function destroy(Request $request, Game $game): RedirectResponse
@@ -156,17 +173,15 @@ class GameController extends Controller
 
     public function updateStatus(Request $request, Game $game): RedirectResponse
     {
-        $data = $request->validate(['status' => ['required', 'in:'.implode(',', GameStatus::values())]]);
+        $data = $request->validate(['status' => ['required', 'in:draft,published,hidden']]);
         $status = GameStatus::from($data['status']);
 
         if ($status === GameStatus::Published && ! $game->current_version_id && ! $game->embed_url) {
             return back()->with('error', 'Cần nhập nguồn iframe hoặc kích hoạt một phiên bản ZIP trước khi xuất bản.');
         }
 
-        $game->forceFill([
-            'status' => $status,
-            'published_at' => $status === GameStatus::Published ? ($game->published_at ?? now()) : $game->published_at,
-        ])->save();
+        $game->setPublication($status);
+        $game->save();
         $this->logAction($request, 'game.status', $game, ['status' => $status->value]);
 
         return back()->with('success', 'Đã cập nhật trạng thái.');
@@ -181,6 +196,18 @@ class GameController extends Controller
     }
 
     // ------------------------------------------------------------------
+
+    private function publicationMessage(Game $game): string
+    {
+        return match ($game->status) {
+            GameStatus::Scheduled => $game->published_at->isFuture()
+                ? 'Đã lên lịch xuất bản lúc '.$game->published_at->timezone(Game::PUBLICATION_TIMEZONE)->format('H:i d/m/Y').' (giờ Việt Nam).'
+                : 'Game sẽ tự xuất bản khi ZIP được kích hoạt thành công.',
+            GameStatus::Published => 'Đã lưu và xuất bản game.',
+            GameStatus::Draft => 'Đã lưu nháp. Game chưa hiển thị công khai.',
+            GameStatus::Hidden => 'Đã ẩn game.',
+        };
+    }
 
     private function formData(Game $game, ?array $import = null): array
     {

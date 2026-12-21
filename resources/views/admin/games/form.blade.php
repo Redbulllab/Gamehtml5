@@ -1,10 +1,15 @@
 @extends('layouts.admin')
+@use(App\Models\Game)
+@use(App\Enums\GameStatus)
 
 @php
     $editing = $game->exists;
     $ranked = (bool) old('leaderboard_enabled', $game->leaderboard_enabled);
     $embedded = filled(old('embed_url', $game->embed_url));
     $import ??= null;
+    $scheduled = $game->status === GameStatus::Scheduled;
+    $scheduleTime = $scheduled ? $game->published_at?->timezone(Game::PUBLICATION_TIMEZONE) : null;
+    $publication = old('status', $scheduleTime?->lte(now()) ? 'published' : $game->status->value);
     $t = fn ($field, $locale) => old("{$field}_{$locale}", $editing || $import ? $game->getTranslation($field, $locale, false) : '');
     $input = 'wg-input mt-1.5';
     $file = 'mt-3 block w-full text-sm file:mr-3 file:rounded-lg file:bg-white/10 file:px-3 file:py-2';
@@ -92,10 +97,6 @@
                             </div>
                         </div>
                     @endif
-                    <label class="flex items-center gap-2 rounded-lg bg-ink-900 p-3 text-sm font-medium">
-                        <input type="checkbox" name="publish_when_ready" value="1" @checked(old('publish_when_ready', true))>
-                        Xuất bản ngay khi xử lý xong
-                    </label>
                 </section>
             @endif
             <nav aria-label="Chỉnh sửa game" class="grid grid-cols-2 gap-1 rounded-xl bg-ink-800 p-1.5 text-sm sm:flex">
@@ -272,21 +273,39 @@
                 </section>
             @endunless
             <section class="wg-card space-y-4 bg-linear-to-b from-brand-400/10 to-transparent">
-                <h2 class="font-bold">Xuất bản</h2>
-                <div>
-                    <label for="game-status" class="{{ $label }}">Trạng thái</label>
-                    <select id="game-status" name="status" class="{{ $input }}" @unless ($editing) disabled @endunless>
-                        @foreach (['draft' => 'Nháp', 'published' => 'Đã xuất bản', 'hidden' => 'Đã ẩn'] as $k => $v)
-                            <option value="{{ $k }}" @selected(old('status', $game->status?->value) === $k)>{{ $v }}</option>
-                        @endforeach
-                    </select>
-                    @unless ($editing)
-                        <input type="hidden" name="status" value="draft">
-                        @unless ($import)
-                            <p class="mt-2 text-xs text-slate-400">Game mới được lưu nháp. Thêm nguồn iframe hoặc kích hoạt ZIP để xuất bản.</p>
-                        @endunless
-                    @endunless
-                </div>
+                <fieldset class="min-w-0 space-y-2" x-data="{ mode: @js($publication) }">
+                    <legend class="mb-3 font-bold">Xuất bản</legend>
+                    @foreach ([
+                        'draft' => 'Lưu nháp',
+                        'published' => $game->status === GameStatus::Published ? 'Đã xuất bản' : 'Xuất bản ngay',
+                        'scheduled' => 'Lên lịch',
+                        ...($editing ? ['hidden' => 'Ẩn game'] : []),
+                    ] as $key => $text)
+                        <label class="flex cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-ink-900/60 px-3 py-3 text-sm font-medium has-checked:border-brand-400/70 has-checked:bg-brand-400/10 has-checked:text-orange-200">
+                            <input type="radio" name="status" value="{{ $key }}" x-model="mode" @checked($publication === $key)>
+                            {{ $text }}
+                        </label>
+                    @endforeach
+                    <div x-show="mode === 'scheduled'" x-cloak class="pt-2">
+                        <label for="published-at" class="{{ $label }}">Ngày và giờ đăng</label>
+                        <input id="published-at" type="datetime-local" name="published_at" class="{{ $input }} min-w-0 [color-scheme:dark]"
+                               min="{{ now(Game::PUBLICATION_TIMEZONE)->addMinute()->format('Y-m-d\TH:i') }}"
+                               value="{{ old('published_at', $scheduleTime?->format('Y-m-d\TH:i')) }}"
+                               :required="mode === 'scheduled'" :disabled="mode !== 'scheduled'" aria-describedby="schedule-help">
+                        <p id="schedule-help" class="mt-2 text-xs leading-relaxed text-slate-300">
+                            Giờ Việt Nam (UTC+7). Game sẽ tự đăng khi đến giờ và có nguồn chơi sẵn sàng.
+                            @if ($game->status === GameStatus::Published)
+                                <strong class="text-amber-300">Lưu lịch sẽ tạm ẩn game đến giờ đăng.</strong>
+                            @endif
+                        </p>
+                        @error('published_at')<p role="alert" class="mt-1 text-sm text-rose-300">{{ $message }}</p>@enderror
+                    </div>
+                    @if ($import)
+                        <p x-show="mode === 'published'" x-cloak class="text-xs text-slate-300">Tự đăng ngay khi xử lý ZIP thành công.</p>
+                    @elseif (! $game->current_version_id && ! $scheduled)
+                        <p x-show="!embedded" class="text-xs text-slate-300">Nhập nguồn iframe hoặc lưu nháp để tải bản ZIP trước khi đăng.</p>
+                    @endif
+                </fieldset>
                 <div class="space-y-3 text-sm">
                     <label class="flex items-center gap-2"><input type="checkbox" name="is_mobile_friendly" value="1" @checked(old('is_mobile_friendly', $game->is_mobile_friendly))> Chơi được trên điện thoại</label>
                     <label class="flex items-center gap-2"><input type="checkbox" name="is_featured" value="1" @checked(old('is_featured', $game->is_featured))> Nổi bật trên trang chủ</label>

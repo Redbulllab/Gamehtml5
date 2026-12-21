@@ -25,6 +25,8 @@ class Game extends Model
 {
     use HasFactory, HasTranslations, SoftDeletes;
 
+    public const PUBLICATION_TIMEZONE = 'Asia/Ho_Chi_Minh';
+
     public array $translatable = ['name', 'description', 'instructions', 'meta_title', 'meta_description'];
 
     protected $fillable = [
@@ -201,6 +203,19 @@ class Game extends Model
         }
 
         return number_format($score, 0, ',', '.');
+    }
+
+    public function setPublication(GameStatus $status, ?\DateTimeInterface $scheduledAt = null): void
+    {
+        $this->published_at = match ($status) {
+            GameStatus::Scheduled => $scheduledAt,
+            GameStatus::Published => $this->status === GameStatus::Published && $this->published_at?->lte(now())
+                ? $this->published_at : now(),
+            default => null,
+        };
+        // Khi nhập ZIP, chỉ công khai sau khi kích hoạt thành công.
+        $this->status = $status === GameStatus::Published && ! $this->current_version_id && ! $this->embed_url
+            ? GameStatus::Scheduled : $status;
     }
 
     public function isPlayable(): bool

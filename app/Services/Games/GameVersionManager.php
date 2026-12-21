@@ -2,6 +2,7 @@
 
 namespace App\Services\Games;
 
+use App\Enums\GameStatus;
 use App\Enums\VersionStatus;
 use App\Jobs\ProcessGameVersion;
 use App\Models\AdminLog;
@@ -42,7 +43,6 @@ class GameVersionManager
         ?string $changelog = null,
         bool $sync = false,
         bool $activateWhenReady = false,
-        bool $publishWhenReady = false,
     ): GameVersion {
         $sourcePath = $zip instanceof UploadedFile ? $zip->getRealPath() : $zip;
         $hash = hash_file('sha256', $sourcePath);
@@ -75,7 +75,7 @@ class GameVersionManager
             ]);
         });
 
-        $job = new ProcessGameVersion($version->id, $storedZip, $activateWhenReady, $publishWhenReady);
+        $job = new ProcessGameVersion($version->id, $storedZip, $activateWhenReady);
         if ($sync) {
             dispatch_sync($job);
 
@@ -94,10 +94,8 @@ class GameVersionManager
         if (! $game->current_version_id) {
             return;
         }
-        $game->forceFill([
-            'status' => \App\Enums\GameStatus::Published,
-            'published_at' => $game->published_at ?? now(),
-        ])->save();
+        $game->setPublication(GameStatus::Published);
+        $game->save();
     }
 
     /**
@@ -134,11 +132,15 @@ class GameVersionManager
             throw new InvalidGamePackageException('Chỉ kích hoạt được phiên bản đã xử lý thành công.');
         }
 
-        $game = $version->game;
-        $previousId = $game->current_version_id;
-
-        DB::transaction(function () use ($game, $version, $admin, $previousId) {
-            $game->forceFill(['current_version_id' => $version->id])->save();
+        DB::transaction(function () use ($version, $admin) {
+            // Đọc lại lịch vì quản trị viên có thể đổi giờ hoặc hủy đăng trong lúc giải nén.
+            $game = $version->game()->lockForUpdate()->firstOrFail();
+            $previousId = $game->current_version_id;
+            $game->current_version_id = $version->id;
+            if ($game->status === GameStatus::Scheduled && $game->published_at?->lte(now())) {
+                $game->setPublication(GameStatus::Published);
+            }
+            $game->save();
             $version->update(['activated_at' => now()]);
 
             AdminLog::create([
