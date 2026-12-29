@@ -12,6 +12,7 @@
         'mainEntity' => array_filter([
             '@type' => 'Organization',
             'name' => config('app.name'),
+            'alternateName' => config('worldgame.alternate_names'),
             'url' => lroute('home'),
             ...\App\Support\SiteSettings::publisherLogo(),
             'description' => $page->description,

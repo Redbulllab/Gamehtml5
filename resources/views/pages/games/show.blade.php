@@ -92,13 +92,13 @@
             <div class="mt-5 grid gap-4 md:grid-cols-2">
                 @if ($game->description)
                     <section class="rounded-xl bg-ink-800 p-4">
-                        <h2 class="font-bold">{{ __('Giới thiệu') }}</h2>
+                        <h2 class="font-bold">{{ __('Giới thiệu :game', ['game' => $game->name]) }}</h2>
                         <p class="mt-2 text-sm leading-relaxed whitespace-pre-line text-slate-300">{{ $game->description }}</p>
                     </section>
                 @endif
                 @if ($game->instructions)
                     <section class="rounded-xl bg-ink-800 p-4">
-                        <h2 class="font-bold">{{ __('Cách chơi') }}</h2>
+                        <h2 class="font-bold">{{ __('Cách chơi :game', ['game' => $game->name]) }}</h2>
                         <p class="mt-2 text-sm leading-relaxed whitespace-pre-line text-slate-300">{{ $game->instructions }}</p>
                     </section>
                 @endif

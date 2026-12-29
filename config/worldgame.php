@@ -9,6 +9,8 @@
 */
 
 return [
+    // Cách viết khác của tên website (schema.org alternateName) để máy tìm kiếm hiểu là một thương hiệu
+    'alternate_names' => ['Gamehot', 'gamehot.cc'],
 
     // Ngôn ngữ hỗ trợ. Ngôn ngữ ĐẦU TIÊN là mặc định (URL không có tiền tố): / = tiếng Anh,
     // các ngôn ngữ khác có tiền tố: /vi/...

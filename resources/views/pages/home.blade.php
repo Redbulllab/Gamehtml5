@@ -6,6 +6,7 @@
     {!! jsonld([
         '@type' => 'WebSite',
         'name' => config('app.name'),
+        'alternateName' => config('worldgame.alternate_names'),
         'url' => lroute('home'),
         'inLanguage' => app()->getLocale(),
         'potentialAction' => [
@@ -17,6 +18,7 @@
             '@type' => 'Organization',
             '@id' => url('/').'#organization',
             'name' => config('app.name'),
+            'alternateName' => config('worldgame.alternate_names'),
             'url' => url('/'),
             ...\App\Support\SiteSettings::publisherLogo(),
             'contactPoint' => ['@type' => 'ContactPoint', 'contactType' => 'customer support', 'url' => lroute('contact'), 'availableLanguage' => ['en', 'vi']],
@@ -31,6 +33,10 @@
 
 @section('content')
     <h1 class="sr-only">{{ config('app.name') }} – {{ __('Chơi game miễn phí trên trình duyệt') }}</h1>
+
+    @if ($totalGames > 0 && $categories->isNotEmpty())
+        <p class="mb-4 text-sm leading-relaxed text-pretty text-slate-400">{{ __('website.home_definition', ['app' => config('app.name'), 'count' => $totalGames, 'categories' => $categories->count()]) }}</p>
+    @endif
 
     {{-- Thẻ thể loại: cuộn ngang --}}
     @if ($categories->isNotEmpty())
