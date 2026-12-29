@@ -1,6 +1,6 @@
-# gamehotcc
+# Gamehot
 
-> gamehotcc is a free browser game portal: HTML5/WebGL games you can play instantly on PC and mobile, with no download and no install, in English and Vietnamese. Guests can play without an account; a free account saves progress, XP, levels and badges. The catalogue spans 14 categories.
+> Gamehot is a free browser game portal: HTML5/WebGL games you can play instantly on PC and mobile, with no download and no install, in English and Vietnamese. Guests can play without an account; a free account saves progress, XP, levels and badges. The catalogue spans 14 categories.
 
 English is served at the site root and Vietnamese under /vi. Games run in modern desktop and mobile browsers with keyboard, mouse or touch controls. The site is supported by ads.
 
@@ -38,7 +38,7 @@ English is served at the site root and Vietnamese under /vi. Games run in modern
 - [Site map](https://gamehot.cc/site-map)
 
 ## About and policies
-- [About gamehotcc](https://gamehot.cc/about)
+- [About Gamehot](https://gamehot.cc/about)
 - [Contact](https://gamehot.cc/contact)
 - [Privacy policy](https://gamehot.cc/privacy-policy)
 - [Terms of service](https://gamehot.cc/terms-of-service)

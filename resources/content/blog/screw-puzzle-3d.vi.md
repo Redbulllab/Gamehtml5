@@ -10,7 +10,7 @@ categories: puzzle, casual
 ---
 Game vặn ốc vít 3D là dạng giải đố cơ khí: trên bàn có nhiều tấm kim loại, gỗ hoặc nhựa chồng lên nhau, bị ghim bằng ốc vít, và bạn tháo từng con ốc cho tới khi mọi tấm rơi hết. Một tấm chỉ rơi khi không còn con ốc nào giữ nó. Cái khó nằm ở chỗ ốc không thể vứt đi tùy ý: bạn phải đặt nó vào một lỗ trống, một ô chờ hoặc một hộp cùng màu, mà số chỗ và số lượt thì có hạn.
 
-Vậy cách giải cơ bản là: tìm tấm nằm trên cùng, tháo những con ốc giải phóng được nhiều tấm nhất trước, luôn giữ lại ít nhất một chỗ trống để đặt ốc, và đếm số lượt trước khi đi. Bài này giải thích kỹ từng bước, chia theo hai kiểu luật phổ biến, rồi đi qua 6 game vặn ốc vít miễn phí trên gamehotcc với mẹo riêng cho từng game. Tất cả chạy ngay trên trình duyệt, chơi được với tư cách khách.
+Vậy cách giải cơ bản là: tìm tấm nằm trên cùng, tháo những con ốc giải phóng được nhiều tấm nhất trước, luôn giữ lại ít nhất một chỗ trống để đặt ốc, và đếm số lượt trước khi đi. Bài này giải thích kỹ từng bước, chia theo hai kiểu luật phổ biến, rồi đi qua 6 game vặn ốc vít miễn phí trên Gamehot với mẹo riêng cho từng game. Tất cả chạy ngay trên trình duyệt, chơi được với tư cách khách.
 
 {{games:screw-puzzle,unbolt-screw-51,unscrew-bolts-3d,hammer-screw-jam,unbolt-escape-jam,nuts-and-bolts-2}}
 
@@ -57,7 +57,7 @@ Kiểu dời ốc giống bài toán đỗ xe: lỗ trống là chỗ đỗ, và
 - Nhớ rằng lỗ trên tấm sắp rơi sẽ mất. Đừng cắm ốc vào một tấm mà bạn định gỡ ngay sau đó, vì ốc đó sẽ phải dời thêm lần nữa.
 - Đếm lượt từ đầu. Có game thưởng điểm cho lượt chưa dùng, nên đi tiết kiệm vừa dễ thắng vừa được nhiều điểm hơn.
 
-## 6 game vặn ốc vít miễn phí trên gamehotcc
+## 6 game vặn ốc vít miễn phí trên Gamehot
 
 ### Screw Jam: Unbolt Everything: phân loại ốc vào hộp cùng màu
 

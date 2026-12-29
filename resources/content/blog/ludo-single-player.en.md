@@ -10,7 +10,7 @@ categories: co
 ---
 The ludo tips and tricks that win the most games are about choosing which piece to move: capture a rival whenever you can, keep pieces out of the six squares in front of an enemy, park on safe squares when someone is chasing you, and count the exact roll you need before you reach home. Dice decide what number you get, but you decide what to do with it, and over a whole game that choice matters more than luck.
 
-This guide uses two free browser games on gamehotcc to show each tip in practice. Aeroplane Chess Ludo is a classic four-fleet race, and Power-Up Ludo is a one-on-one duel with power cards. Both are played against computer opponents, so you can practise any time without waiting for a match.
+This guide uses two free browser games on Gamehot to show each tip in practice. Aeroplane Chess Ludo is a classic four-fleet race, and Power-Up Ludo is a one-on-one duel with power cards. Both are played against computer opponents, so you can practise any time without waiting for a match.
 
 {{games:ludo-aero-chess,power-ludo-chess,gomoku-ai-pro,chess-game,chinese-chess-solo}}
 
@@ -24,7 +24,7 @@ If you grew up with Ludo, Parcheesi or Sorry!, you already know the shape of it.
 - After a full lap, each piece turns into a home lane in its own colour.
 - To finish, a piece needs the exact number to reach the end.
 
-The two games on gamehotcc add their own rules on top:
+The two games on Gamehot add their own rules on top:
 
 | Rule | Aeroplane Chess Ludo | Power-Up Ludo |
 |---|---|---|

@@ -8,7 +8,7 @@ cover: gold-miner
 games: gold-miner, dig-deeper, kitty-fishing-bay, barehand-fish-catch
 categories: casual
 ---
-The gold miner game tips that matter most are simple: grab the big nuggets while you still have plenty of time, leave big rocks alone unless you have dynamite to blow them up, and keep enough money to clear the next level's goal before you spend anything in the shop. In [Gold Miner Classic](game:gold-miner) on gamehotcc each level lasts 60 seconds and heavy items reel in slowly, so every throw of the claw is a trade between money and time.
+The gold miner game tips that matter most are simple: grab the big nuggets while you still have plenty of time, leave big rocks alone unless you have dynamite to blow them up, and keep enough money to clear the next level's goal before you spend anything in the shop. In [Gold Miner Classic](game:gold-miner) on Gamehot each level lasts 60 seconds and heavy items reel in slowly, so every throw of the claw is a trade between money and time.
 
 Three more are worth knowing from the start. Press E (or the dynamite button in the bottom right) when you hook a big rock by mistake. Buy the strength potion when the next level is full of heavy items. And don't fire the claw when it's pointing at empty ground. Below I go through each tip in detail, with the money goal for each level, the shop prices and a translation table, because the whole interface is in Chinese in both the English and Vietnamese versions of the site.
 

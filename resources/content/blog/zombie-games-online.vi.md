@@ -8,7 +8,7 @@ cover: doomsday-zombie-rush
 games: doomsday-zombie-rush, zombie-siege-3d, doomsday-survivor, doomsday-escape-run, dead-again-dtq, merge-plants-zombies, plants-vs-zombies, necrofort
 categories: shooter, strategy
 ---
-Game zombie online free trên gamehotcc có bảy game chơi được ngay trong trình duyệt, không cần tải, không cần tài khoản: hai game 3D giữ căn cứ trước làn sóng zombie, hai game bắn tự động trên phố, một game chạy thoát theo làn đường, và hai game trồng cây chặn zombie theo kiểu thủ thành. Game nào cũng có điều khiển cảm ứng, nên bạn chơi trên điện thoại được như trên máy tính.
+Game zombie online free trên Gamehot có bảy game chơi được ngay trong trình duyệt, không cần tải, không cần tài khoản: hai game 3D giữ căn cứ trước làn sóng zombie, hai game bắn tự động trên phố, một game chạy thoát theo làn đường, và hai game trồng cây chặn zombie theo kiểu thủ thành. Game nào cũng có điều khiển cảm ứng, nên bạn chơi trên điện thoại được như trên máy tính.
 
 Điểm chung của gần hết danh sách là súng tự bắn. Bạn lo di chuyển, nhặt tiền hoặc kinh nghiệm, chọn xây gì, nâng cấp gì. Vì vậy kể cả người không quen game bắn súng vẫn vào được ngay. Mình chơi thử từng game, chụp màn hình lúc đang đánh, và ghi lại phím bấm, các màn, cùng vài mẹo sống sót lâu hơn.
 
@@ -207,6 +207,6 @@ Doomsday Escape, vì bạn chỉ lái trái phải và đội tự bắn. Doomsd
 
 Merge Plants vs Zombies và Garden vs Zombies. Bạn không cầm súng mà trồng và ghép cây để chặn zombie.
 
-### Chơi game zombie trên gamehotcc có cần tài khoản không?
+### Chơi game zombie trên Gamehot có cần tài khoản không?
 
 Không. Bạn chơi ngay với tư cách khách. Tài khoản miễn phí chỉ dùng để lưu XP, cấp độ và huy hiệu.

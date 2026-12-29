@@ -8,7 +8,7 @@ cover: fire-water-duo
 games: fire-water-duo, tiny-hero-quest, duke-duck-quest, color-jump-arcade, pudding-boy-hop
 categories: platformer, puzzle
 ---
-The fire and water game for 1 player on gamehotcc is [Fire & Water Duo](game:fire-water-duo), where one person controls both heroes, swapping between Fire and Water with Shift or Q, and walks each of them to their own exit door. You don't need a second player or a shared keyboard. It is free, runs in the browser, and has on-screen buttons, so it works on a phone too.
+The fire and water game for 1 player on Gamehot is [Fire & Water Duo](game:fire-water-duo), where one person controls both heroes, swapping between Fire and Water with Shift or Q, and walks each of them to their own exit door. You don't need a second player or a shared keyboard. It is free, runs in the browser, and has on-screen buttons, so it works on a phone too.
 
 The rule fits in one line: Fire can walk through fire pools but is hurt by water, Water is the reverse, so each hero has to jump over the other one's pool. I played through the opening room and loaded all ten rooms to read the hint each one shows at the start. Below are the controls, the pool and lever rules, what every room asks of you, and the tips that helped me most.
 

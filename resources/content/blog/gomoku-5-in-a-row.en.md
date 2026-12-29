@@ -10,7 +10,7 @@ categories: co
 ---
 How to win gomoku comes down to one idea: create two threats with a single move. Your opponent can only block one, so the other becomes five in a row. You get there by building open threes (three stones in a line with both ends empty), turning one into an open four (four in a row with both ends empty, which can't be stopped), and looking for moves that make two of those threats at once, called forks. On defence, block every open three before it grows and never ignore a four.
 
-This guide explains each of those shapes, then walks through a real win against [Gomoku AI Pro](game:gomoku-ai-pro), a free five-in-a-row game on gamehotcc with a 15 by 15 board and an AI that runs in your browser. Its ten stages, from Beginner to Grandmaster, each come with a hint that teaches one of these ideas.
+This guide explains each of those shapes, then walks through a real win against [Gomoku AI Pro](game:gomoku-ai-pro), a free five-in-a-row game on Gamehot with a 15 by 15 board and an AI that runs in your browser. Its ten stages, from Beginner to Grandmaster, each come with a hint that teaches one of these ideas.
 
 The game is free and you can play as a guest with nothing to download.
 

@@ -8,7 +8,7 @@ cover: chibi-3kingdoms
 games: chibi-3kingdoms, peach-garden-brawl, three-kingdoms-cmd, stickman-3kingdoms, idle-kingdoms-rpg, stickman-kingdom-clash
 categories: strategy
 ---
-Game Tam Quốc chibi là những game lấy các tướng thời Tam Quốc như Triệu Vân, Quan Vũ, Tào Tháo, vẽ lại thành nhân vật đầu to người nhỏ, rồi cho bạn đánh qua những trận nổi tiếng như Hổ Lao quan hay Xích Bích. Trên gamehotcc có 5 game như vậy, chơi miễn phí ngay trên trình duyệt: hai game chibi đúng nghĩa, một game chỉ huy quân theo làn, một game người que chém theo màn và một game nhập vai tự đánh.
+Game Tam Quốc chibi là những game lấy các tướng thời Tam Quốc như Triệu Vân, Quan Vũ, Tào Tháo, vẽ lại thành nhân vật đầu to người nhỏ, rồi cho bạn đánh qua những trận nổi tiếng như Hổ Lao quan hay Xích Bích. Trên Gamehot có 5 game như vậy, chơi miễn phí ngay trên trình duyệt: hai game chibi đúng nghĩa, một game chỉ huy quân theo làn, một game người que chém theo màn và một game nhập vai tự đánh.
 
 Mình đã mở từng game và đọc kỹ mô tả của chúng. Bài này nói rõ mỗi game thuộc kiểu chiến thuật nào, bạn điều khiển cái gì, có những tướng nào, đi qua những trận nào và vài mẹo để qua màn. Nếu bạn lớn lên với truyện Tam Quốc diễn nghĩa hoặc mấy bộ game Tam Quốc trên máy tính ngày trước, phần lớn tên trận trong bài sẽ quen.
 
@@ -204,7 +204,7 @@ Mẹo:
 
 Nếu chơi trên điện thoại, ba game dọc (Peach Garden Brawl, Three Kingdoms Commander, Idle Kingdoms RPG) cầm một tay là đủ. Hai game ngang (Chibi Three Kingdoms, Stickman Three Kingdoms) nên xoay ngang máy. Stickman Three Kingdoms dùng nút ảo trên màn hình, nên chơi trên máy tính với bàn phím sẽ sướng tay hơn.
 
-Muốn thêm game cùng thể loại, vào mục [game chiến thuật](category:strategy) trên gamehotcc. Còn nếu muốn đổi gió sang thể loại khác, bài [20 game online chơi trên trình duyệt không cần tải](post:free-browser-games) gom những game nổi bật nhất trên site.
+Muốn thêm game cùng thể loại, vào mục [game chiến thuật](category:strategy) trên Gamehot. Còn nếu muốn đổi gió sang thể loại khác, bài [20 game online chơi trên trình duyệt không cần tải](post:free-browser-games) gom những game nổi bật nhất trên site.
 
 ## Câu hỏi thường gặp
 

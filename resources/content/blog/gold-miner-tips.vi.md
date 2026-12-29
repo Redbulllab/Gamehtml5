@@ -8,7 +8,7 @@ cover: gold-miner
 games: gold-miner, dig-deeper, kitty-fishing-bay, barehand-fish-catch
 categories: casual
 ---
-Mẹo chơi game đào vàng quan trọng nhất là gắp cục vàng to khi còn nhiều thời gian, bỏ qua đá to trừ khi bạn có bom để phá, và giữ đủ tiền để vượt mục tiêu màn sau trước khi mua đồ. Trong [Gold Miner Classic](game:gold-miner) trên gamehotcc, mỗi màn chỉ có 60 giây, vật càng nặng thì móc kéo lên càng chậm, nên mỗi lần thả móc là một lần đánh đổi giữa tiền và thời gian.
+Mẹo chơi game đào vàng quan trọng nhất là gắp cục vàng to khi còn nhiều thời gian, bỏ qua đá to trừ khi bạn có bom để phá, và giữ đủ tiền để vượt mục tiêu màn sau trước khi mua đồ. Trong [Gold Miner Classic](game:gold-miner) trên Gamehot, mỗi màn chỉ có 60 giây, vật càng nặng thì móc kéo lên càng chậm, nên mỗi lần thả móc là một lần đánh đổi giữa tiền và thời gian.
 
 Ba mẹo nữa đáng nhớ ngay từ đầu: bấm E (hoặc nút thuốc nổ góc dưới bên phải) khi lỡ móc trúng một tảng đá to, mua lọ thuốc sức mạnh khi màn sau có nhiều vật nặng, và đừng thả móc khi nó đang chỉ vào khoảng trống. Phần dưới đi chi tiết từng mẹo, kèm mục tiêu tiền của từng màn, giá đồ trong cửa hàng và bảng dịch chữ Trung trên giao diện, vì game này hiện toàn bộ chữ bằng tiếng Trung ở cả hai bản tiếng Việt và tiếng Anh.
 

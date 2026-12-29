@@ -8,7 +8,7 @@ cover: super-stress-box
 games: smash-room, draw-to-smash-logic-puzzle, arkanoid-blocks, journey-brick-breaker, super-stress-box, ultimate-stress-box, cyber-wooden-fish, bubble-bath-pop, car-crash
 categories: casual, puzzle
 ---
-Stress relief games online free to play are short browser games built to let off steam: you break things, pop things or tap a steady rhythm for a few minutes, then close the tab. The most direct one on gamehotcc is Smash Room, where you pick up a sledgehammer and work through vases, tube TVs and a steel safe against the clock. Around it are a few games with the same idea in a different shape, from dropping hand-drawn shapes onto eggs to a digital temple wooden fish that counts your merit.
+Stress relief games online free to play are short browser games built to let off steam: you break things, pop things or tap a steady rhythm for a few minutes, then close the tab. The most direct one on Gamehot is Smash Room, where you pick up a sledgehammer and work through vases, tube TVs and a steel safe against the clock. Around it are a few games with the same idea in a different shape, from dropping hand-drawn shapes onto eggs to a digital temple wooden fish that counts your merit.
 
 I split them into two groups. The first is for when you are angry and want to hear something break. The second is for when you are tired and want your hands busy while your head rests. For each game you get how it plays, the keyboard and touch controls, stage names and a few tips from playing it.
 
@@ -203,7 +203,7 @@ Turn the sound on, or wear headphones if you are around other people, since the 
 
 ## More to play after you calm down
 
-When you want something with a goal again, the [gold miner game tips](post:gold-miner-tips) guide covers when to use dynamite and which items are worth pulling up. For more quiet games, read the [relaxing games](post:relaxing-games) guide, or browse [casual games](category:casual) and [puzzle games](category:puzzle) on gamehotcc. The list of [20 free browser games with no download](post:free-browser-games) covers the best games across every genre.
+When you want something with a goal again, the [gold miner game tips](post:gold-miner-tips) guide covers when to use dynamite and which items are worth pulling up. For more quiet games, read the [relaxing games](post:relaxing-games) guide, or browse [casual games](category:casual) and [puzzle games](category:puzzle) on Gamehot. The list of [20 free browser games with no download](post:free-browser-games) covers the best games across every genre.
 
 ## FAQ
 

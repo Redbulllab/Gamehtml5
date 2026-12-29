@@ -10,7 +10,7 @@ categories: puzzle, casual
 ---
 Cách chơi game sắp xếp màu nước rất ngắn gọn: mỗi lọ chứa vài lớp nước màu, bạn đổ lớp trên cùng từ lọ này sang lọ khác, và chỉ đổ được khi lọ đích còn trống hoặc lớp trên cùng của nó cùng màu. Đổ qua đổ lại cho tới khi mỗi lọ chỉ còn một màu là thắng. Mẹo quan trọng nhất là giữ lọ rỗng càng lâu càng tốt, vì lọ rỗng là chỗ duy nhất bạn đặt được bất kỳ màu nào.
 
-Phần còn lại của bài là cách áp dụng luật đó vào màn khó: đọc bàn trước khi đổ, thứ tự ưu tiên các nước đổ, lúc nào nên dùng hoàn tác và lọ dự phòng. Mình tập trên [Chroma Pour Lab](game:water-sort-puzzle), game đổ nước màu vào ống trên gamehotcc, và cuối bài có thêm bốn game cùng kiểu để luyện: đổ chai, xếp len, xếp xu và xếp vòng.
+Phần còn lại của bài là cách áp dụng luật đó vào màn khó: đọc bàn trước khi đổ, thứ tự ưu tiên các nước đổ, lúc nào nên dùng hoàn tác và lọ dự phòng. Mình tập trên [Chroma Pour Lab](game:water-sort-puzzle), game đổ nước màu vào ống trên Gamehot, và cuối bài có thêm bốn game cùng kiểu để luyện: đổ chai, xếp len, xếp xu và xếp vòng.
 
 Tất cả đều miễn phí, chơi ngay trên trình duyệt, không cần tải, chơi được với tư cách khách.
 

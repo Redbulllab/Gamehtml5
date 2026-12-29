@@ -8,7 +8,7 @@ cover: stickman-sniper-pro
 games: stickman-sniper-pro, alien-sniper-3d, master-hunter-3d, target-range-shot, periscope-depth, crazy-crow-shooter
 categories: shooter
 ---
-Game bắn tỉa 3D miễn phí là những game bạn nhìn qua ống ngắm, chờ đúng lúc rồi mới bóp cò, và trên gamehotcc có 6 game kiểu này chơi ngay trên trình duyệt, không cần tải. Có game bắn tỉa trên sân thượng thành phố về đêm, có game soi đám đông tìm người ngoài hành tinh đội lốt, có game nhìn qua kính tiềm vọng tàu ngầm, và có cả một trường bắn để luyện tay trước khi vào nhiệm vụ.
+Game bắn tỉa 3D miễn phí là những game bạn nhìn qua ống ngắm, chờ đúng lúc rồi mới bóp cò, và trên Gamehot có 6 game kiểu này chơi ngay trên trình duyệt, không cần tải. Có game bắn tỉa trên sân thượng thành phố về đêm, có game soi đám đông tìm người ngoài hành tinh đội lốt, có game nhìn qua kính tiềm vọng tàu ngầm, và có cả một trường bắn để luyện tay trước khi vào nhiệm vụ.
 
 Mình chơi thử cả 6 game, ghi lại cách ngắm, phím bấm trên máy tính, thao tác trên điện thoại, tên các màn và những mẹo thật sự giúp qua màn. Nhóm game này có một điểm chung: bắn nhanh hiếm khi thắng. Bạn thắng nhờ đọc đường đi của mục tiêu, bắn đón trước và không phí đạn.
 

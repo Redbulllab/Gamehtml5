@@ -10,7 +10,7 @@ categories: co
 ---
 Cách nhập thành trong game cờ vua rất đơn giản: bạn bấm vào quân Vua, rồi bấm vào ô cách Vua hai ô về phía quân Xe. Game sẽ tự đưa Xe nhảy qua Vua và đứng ngay cạnh nó. Bên trắng nhập thành gần thì Vua từ e1 sang g1, Xe từ h1 sang f1. Nhập thành xa thì Vua từ e1 sang c1, Xe từ a1 sang d1. Bên đen làm y hệt ở hàng 8.
 
-Nhập thành chỉ được phép khi đủ bốn điều kiện: Vua và quân Xe đó chưa từng di chuyển, giữa Vua và Xe không còn quân nào, Vua không đang bị chiếu, và Vua không đi qua hoặc đứng vào ô đang bị quân đối phương tấn công. Bài này giải thích từng điều kiện, chỉ cách bấm nhập thành trong [Chess Game](game:chess-game) trên gamehotcc kèm ảnh chụp từng bước, và khi nào nên nhập thành trong một ván thật.
+Nhập thành chỉ được phép khi đủ bốn điều kiện: Vua và quân Xe đó chưa từng di chuyển, giữa Vua và Xe không còn quân nào, Vua không đang bị chiếu, và Vua không đi qua hoặc đứng vào ô đang bị quân đối phương tấn công. Bài này giải thích từng điều kiện, chỉ cách bấm nhập thành trong [Chess Game](game:chess-game) trên Gamehot kèm ảnh chụp từng bước, và khi nào nên nhập thành trong một ván thật.
 
 Chess Game miễn phí, chơi ngay trên trình duyệt máy tính hoặc điện thoại, có chế độ hai người chơi trên cùng một máy và chế độ đấu với máy.
 

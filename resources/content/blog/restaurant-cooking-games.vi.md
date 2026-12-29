@@ -8,7 +8,7 @@ cover: dream-kitchen-chef
 games: dream-kitchen-chef, master-chef-bistro, my-burger-bistro, boba-tea-adventure, kitty-snack-shop, merge-bakery, gourmet-piggy-feast, bistro-match-pop
 categories: casual, puzzle
 ---
-Game nấu ăn nhà hàng online là kiểu game bạn đứng sau quầy một quán ăn, nhận order của khách, nấu cho kịp và mang ra trước khi khách hết kiên nhẫn. Trên gamehotcc có 7 game như vậy, chơi miễn phí ngay trên trình duyệt: từ bếp nướng ba món Ý, Nhật, Mexico, quán burger 3D, quán trà sữa trân châu cho tới tiệm bánh ghép bánh kiếm xu trong 90 giây.
+Game nấu ăn nhà hàng online là kiểu game bạn đứng sau quầy một quán ăn, nhận order của khách, nấu cho kịp và mang ra trước khi khách hết kiên nhẫn. Trên Gamehot có 7 game như vậy, chơi miễn phí ngay trên trình duyệt: từ bếp nướng ba món Ý, Nhật, Mexico, quán burger 3D, quán trà sữa trân châu cho tới tiệm bánh ghép bánh kiếm xu trong 90 giây.
 
 Mình đã mở từng game, chơi vài ca đầu và đọc kỹ mô tả để ghi lại điều khiển, tên các màn, món ăn và nâng cấp của từng quán. Bài này hợp với người lớn muốn chơi vài phút giờ nghỉ, và với ai thích cảm giác chạy bàn mà không phải rửa chén thật. Game nào cũng dùng được chuột lẫn cảm ứng, nên chơi trên điện thoại cũng ổn.
 
@@ -227,7 +227,7 @@ Muốn xem thêm game ở những thể loại khác, bài [20 game online chơi
 
 ### Game nấu ăn online có cần tải về không?
 
-Không. Cả 7 game chạy ngay trong trình duyệt trên máy tính và điện thoại. Bạn bấm vào game là chơi được với tư cách khách. Tài khoản miễn phí chỉ cần nếu muốn lưu XP, cấp độ và huy hiệu trên gamehotcc.
+Không. Cả 7 game chạy ngay trong trình duyệt trên máy tính và điện thoại. Bạn bấm vào game là chơi được với tư cách khách. Tài khoản miễn phí chỉ cần nếu muốn lưu XP, cấp độ và huy hiệu trên Gamehot.
 
 ### Có game kinh doanh quán trà sữa nào chơi online không?
 

@@ -1,14 +1,14 @@
 ---
 slug: new-browser-games-january-2027
 title: New browser games January 2027: 10 free games to try
-description: New browser games for January 2027 on gamehotcc: a 3D sailing adventure, a 3D harbour shooter, yarn puzzles, a tower stacker and more, with PC and phone controls.
+description: New browser games for January 2027 on Gamehot: a 3D sailing adventure, a 3D harbour shooter, yarn puzzles, a tower stacker and more, with PC and phone controls.
 date: 2027-01-01
 updated: 2027-01-01
 cover: tidewright
 games: tidewright, saltline, yarnglen, stacking, hanging-net, zombie-siege-3d, yarn-sort-color, xiangqi-endgame-pro, neon-snake-arena, ws-e4eb4c78-1943-46e2-8b66-e83458e1d2ca-sv
 categories: 3d, casual
 ---
-The new browser games on gamehotcc for January 2027 are ten free games you can play straight away in a browser tab: two larger 3D games, Tidewright (sail a small boat and relight lighthouses in a storm) and Saltline (a first-person shooter on a rainy harbour), plus eight shorter games ranging from yarn puzzles and tower stacking to rope cutting, zombie defence and xiangqi endgames.
+The new browser games on Gamehot for January 2027 are ten free games you can play straight away in a browser tab: two larger 3D games, Tidewright (sail a small boat and relight lighthouses in a storm) and Saltline (a first-person shooter on a rainy harbour), plus eight shorter games ranging from yarn puzzles and tower stacking to rope cutting, zombie defence and xiangqi endgames.
 
 The list comes from the top of the [New games](page:new) page at the time of writing, plus the two 3D games that were added to the catalog in December. For each one I have noted how it plays, the controls on a computer and on a phone, a few stage names and the tips from the game's own instructions. All of them can be played as a guest. A free account only keeps your XP, levels and badges.
 
@@ -155,7 +155,7 @@ Ten arenas run from Ember Gate and Clover Court to the Crown Pinnacle, and the A
 
 If you enjoy 3D adventures like Tidewright, the [3D games](category:3d) section has more. The smaller games such as Stacking and Yarnglen sit in [casual games](category:casual).
 
-The New games page also lists Zuma Marble Blast and Zen Tile Triple, which have already appeared in a few of our roundups. If gamehotcc is new to you, [20 free browser games with no download](post:free-browser-games) is the best list to start with.
+The New games page also lists Zuma Marble Blast and Zen Tile Triple, which have already appeared in a few of our roundups. If Gamehot is new to you, [20 free browser games with no download](post:free-browser-games) is the best list to start with.
 
 ## FAQ
 
@@ -163,7 +163,7 @@ The New games page also lists Zuma Marble Blast and Zen Tile Triple, which have 
 
 Yes. All ten are free, run in the browser and can be played as a guest. A free account only keeps your XP, levels and badges.
 
-### Where can I find the newest games on gamehotcc?
+### Where can I find the newest games on Gamehot?
 
 The [New games](page:new) page lists the games most recently added to the catalog.
 

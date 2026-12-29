@@ -8,7 +8,7 @@ cover: zuma-marble-blast
 games: zuma-marble-blast, classic-sudoku-pro, classic-2048-zen, 3d-mahjong, water-sort-puzzle, screw-puzzle, zen-tile-triple, classic-jigsaw, onet-fish
 categories: puzzle, casual
 ---
-Free puzzle games online let you open a tab and start thinking straight away: fill a Sudoku grid, merge tiles toward 2048, pour coloured liquid until every vial is pure, or work out which bolt to pull first. Everything on gamehotcc runs in the browser with no download and no sign-up. This guide picks nine puzzle games from the catalog that each test a different kind of thinking, and for each one it covers the rules, the controls on desktop and mobile, the stage names and the tips that actually help.
+Free puzzle games online let you open a tab and start thinking straight away: fill a Sudoku grid, merge tiles toward 2048, pour coloured liquid until every vial is pure, or work out which bolt to pull first. Everything on Gamehot runs in the browser with no download and no sign-up. This guide picks nine puzzle games from the catalog that each test a different kind of thinking, and for each one it covers the rules, the controls on desktop and mobile, the stage names and the tips that actually help.
 
 The nine games fall into a few families. Some are pure logic, like Sudoku. Some reward planning a few moves ahead, like 2048 and the screw puzzle. Some mostly need sharp eyes, like Onet Fish and the jigsaw. And one, Zuma Marble Blast, adds a bit of time pressure to a colour-matching puzzle.
 
@@ -224,7 +224,7 @@ After enough puzzle games, the same few habits keep paying off:
 
 ## More puzzle games and guides
 
-The [puzzle games](category:puzzle) section on gamehotcc has many more in the same families: other number merge games, more water sort and screw puzzles, and plenty of triple-match games. Lighter games like Onet Fish also appear under [casual games](category:casual).
+The [puzzle games](category:puzzle) section on Gamehot has many more in the same families: other number merge games, more water sort and screw puzzles, and plenty of triple-match games. Lighter games like Onet Fish also appear under [casual games](category:casual).
 
 For more on single games, see [how to win 2048 every time](post:2048-strategy) and [how to solve water sort puzzles](post:water-sort-tips). If you'd like to look beyond puzzles at racing, 3D and shooting games, [free browser games with no download](post:free-browser-games) rounds up the standouts across the whole site.
 

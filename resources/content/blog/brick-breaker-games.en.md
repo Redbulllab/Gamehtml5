@@ -10,7 +10,7 @@ categories: casual, arcade
 ---
 To win brick breaker, control the angle instead of chasing the ball: hit it with the edge of the paddle to send it where you want, dig a tunnel through one side of the wall so the ball gets behind the bricks and bounces around up there on its own, and grab the wider paddle power-up when a stage gets crowded. In the newer ball-volley style, where you aim and fire a stream of balls at numbered bricks, you win by aiming tight along a side wall and clearing the lowest row first.
 
-Below are the tips in detail for both styles, followed by six free brick breaker games on gamehotcc that I played to test them: three classic paddle games and three volley games. All six run in the browser on desktop or mobile, use a portrait board, and can be played as a guest.
+Below are the tips in detail for both styles, followed by six free brick breaker games on Gamehot that I played to test them: three classic paddle games and three volley games. All six run in the browser on desktop or mobile, use a portrait board, and can be played as a guest.
 
 {{games:arkanoid-blocks,classic-hit-brick,journey-brick-breaker,king-brick-breaker,pinball-bricks-2999,ball-laser-bounce}}
 

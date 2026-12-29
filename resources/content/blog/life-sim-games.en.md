@@ -8,7 +8,7 @@ cover: life-restart-sim
 games: life-restart-sim, ceo-comeback-sim, comeback-life-quest, earn-100-million, marry-billionaire-sim, happy-village-life, grandma-bay-tycoon
 categories: story, casual
 ---
-Life simulator games online free to play let you try out a different life in a browser tab: roll talents at birth and watch the years go by, climb the corporate ladder, trade your way to a fortune, run a market stall or tend a small farm. gamehotcc has seven of them. They need no download, and all seven are built for a portrait screen, so they work just as well on a phone as on a laptop.
+Life simulator games online free to play let you try out a different life in a browser tab: roll talents at birth and watch the years go by, climb the corporate ladder, trade your way to a fortune, run a market stall or tend a small farm. Gamehot has seven of them. They need no download, and all seven are built for a portrait screen, so they work just as well on a phone as on a laptop.
 
 Each game covers a different kind of life. One is a comedy where you draw silly talents and watch a whole life unfold year by year. One follows an office temp in the records room all the way to the chairperson's seat, with a billion-dollar net worth as the target. One has you trading bubble tea, arcade chips and vinyl at a night market until you hit 100 million yen. Two are gentle village games about turnips, jam, fishing and cooking for the neighbours.
 
@@ -218,7 +218,7 @@ A few things make phone play nicer:
 - Comeback Life Quest and Happy Village Life run on a clock. If you get interrupted mid-shift, hit pause.
 - Earn 100 Million counts days, not seconds, so you can think as long as you like before pressing Next day.
 
-None of them need an app. Open the browser on your phone, go to gamehotcc and tap a game.
+None of them need an app. Open the browser on your phone, go to Gamehot and tap a game.
 
 ## Three habits that help in every life sim
 

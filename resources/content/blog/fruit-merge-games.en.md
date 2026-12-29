@@ -8,7 +8,7 @@ cover: watermelon-merge-3d
 games: watermelon-merge-3d, merge-to-ten, number-stack-drop, merge-cards-vintage, merge-dream-home, imperial-palace-merge, merge-bakery, dino-merge-evo
 categories: puzzle
 ---
-Merge games without energy let you keep playing for as long as you like: no lightning bolts that run out, no refill timer, no prompt to wait four hours or pay to continue. The eight merge games on gamehotcc work that way. Each stage has its own limit, such as a number of drops, moves or cards, but when you lose you press restart and go again straight away.
+Merge games without energy let you keep playing for as long as you like: no lightning bolts that run out, no refill timer, no prompt to wait four hours or pay to continue. The eight merge games on Gamehot work that way. Each stage has its own limit, such as a number of drops, moves or cards, but when you lose you press restart and go again straight away.
 
 I went through all eight to check how their limits work, and the list below covers each one: what you merge, what limits a stage, the controls on desktop and mobile, the stage names and some tips. It starts with Mega Melon 3D, a 3D take on the fruit-dropping watermelon game, and moves through number merges, a card merge, three story-style merges and a dinosaur battle.
 

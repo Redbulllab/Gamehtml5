@@ -8,7 +8,7 @@ cover: last-light
 games: last-light, haunted-dorm-clash, your-nightmare-hunt, dead-again-dtq, necrofort, doomsday-survivor, dreamy-backroom, night-train
 categories: horror, casual, story
 ---
-Horror games online free are creepy games you can open in a browser tab and play in seconds, and the gamehotcc catalog has six worth your time: an abandoned school at 2:17 in the morning, a dorm where a neon ghost is trying to break your door down, a night jungle full of hiding spirits, and three games about surviving undead hordes until the clock runs out. All six are free, run on a laptop or a phone, and need nothing installed.
+Horror games online free are creepy games you can open in a browser tab and play in seconds, and the Gamehot catalog has six worth your time: an abandoned school at 2:17 in the morning, a dorm where a neon ghost is trying to break your door down, a night jungle full of hiding spirits, and three games about surviving undead hordes until the clock runs out. All six are free, run on a laptop or a phone, and need nothing installed.
 
 None of these are gore games. They scare you with darkness, countdown timers and being hunted. I opened each one, took screenshots mid-game and noted the controls, stages and tips. At the end are two games that look creepy but are actually calm.
 
@@ -188,7 +188,7 @@ Two games in the catalog have names or artwork that are easy to misread. Skip th
 
 ## More to play
 
-If you liked the choices and multiple endings in Night Train Letters, the guide to [free life simulator games online](post:life-sim-games) covers games where you live a character's life one decision at a time. To see every horror title on the site, open the [horror games](category:horror) category, or [story games](category:story) for the reading-heavy ones. For a wider list across every genre, [20 free browser games with no download](post:free-browser-games) rounds up the best games on gamehotcc.
+If you liked the choices and multiple endings in Night Train Letters, the guide to [free life simulator games online](post:life-sim-games) covers games where you live a character's life one decision at a time. To see every horror title on the site, open the [horror games](category:horror) category, or [story games](category:story) for the reading-heavy ones. For a wider list across every genre, [20 free browser games with no download](post:free-browser-games) rounds up the best games on Gamehot.
 
 ## FAQ
 

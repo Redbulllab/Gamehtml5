@@ -8,7 +8,7 @@ cover: stickman-race
 games: stickman-race, stickman-bike, stickman-sniper-pro, stick-soccer-duel, stickman-3kingdoms, stickman-kingdom-clash
 categories: casual, action
 ---
-Stickman games online free on gamehotcc come in six flavours, all starring the same simple hero: a round head and a body made of a few straight lines. You can run across rooftops, ride a bike over hills, snipe from a city roof, play one-on-one soccer, fight through a Three Kingdoms campaign or command an army across three roads. Every one of them runs in the browser with nothing to install.
+Stickman games online free on Gamehot come in six flavours, all starring the same simple hero: a round head and a body made of a few straight lines. You can run across rooftops, ride a bike over hills, snipe from a city roof, play one-on-one soccer, fight through a Three Kingdoms campaign or command an army across three roads. Every one of them runs in the browser with nothing to install.
 
 Below, each game gets a short rundown: how it plays, the keyboard controls, the touch controls, the stage names and a few tips that help you get through faster. At the end there is a quick guide to picking one and an FAQ.
 
@@ -209,7 +209,7 @@ Two. Stickman Three Kingdoms puts you in direct control of Zhao Yun as he fights
 
 ### Can I still play old Flash stickman games?
 
-Most old Flash games no longer run in modern browsers. The stickman games on gamehotcc are new HTML5 games that keep the stick-figure style and work on computers and phones.
+Most old Flash games no longer run in modern browsers. The stickman games on Gamehot are new HTML5 games that keep the stick-figure style and work on computers and phones.
 
 ### Are there 2 player stickman games here?
 

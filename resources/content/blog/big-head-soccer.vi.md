@@ -8,7 +8,7 @@ cover: head-soccer
 games: head-soccer, soccer-blitz-2d, beach-soccer-pro, stick-soccer-duel, dual-hand-soccer
 categories: sports
 ---
-Game bóng đá đầu to trên gamehotcc là [Head Soccer 2022](game:head-soccer): hai cầu thủ đầu to, mỗi người đứng trước một khung thành trên sân cát, nhảy lên đánh đầu và sút bóng cho tới khi hết giờ. Bạn đá một đấu một với máy qua 10 trận của giải Coastal Cup. Game miễn phí, chơi ngay trên trình duyệt, có nút cảm ứng cho điện thoại.
+Game bóng đá đầu to trên Gamehot là [Head Soccer 2022](game:head-soccer): hai cầu thủ đầu to, mỗi người đứng trước một khung thành trên sân cát, nhảy lên đánh đầu và sút bóng cho tới khi hết giờ. Bạn đá một đấu một với máy qua 10 trận của giải Coastal Cup. Game miễn phí, chơi ngay trên trình duyệt, có nút cảm ứng cho điện thoại.
 
 Ngoài Head Soccer 2022, site còn bốn game bóng đá khác chơi trên web. Một game cũng là kiểu một đấu một trên bãi biển nhưng nhịp nhanh hơn, một game sút phạt vượt thủ môn, một game người que trong lồng sắt và một game luyện chân trái chân phải theo nhịp. Mình đã mở và đá thử cả năm. Bài này ghi lại phím bấm, số bàn cần ghi, thời gian mỗi trận và mấy mẹo để thắng máy.
 
@@ -182,7 +182,7 @@ Lưu ý: cả năm game đều đá với máy hoặc chơi một mình, không 
 
 ### Game bóng đá đầu to có chơi 2 người được không?
 
-Head Soccer 2022 trên gamehotcc chỉ đá với máy, không có chế độ hai người. Bạn có thể thay phiên nhau đá cùng một trận rồi so cách biệt bàn thắng.
+Head Soccer 2022 trên Gamehot chỉ đá với máy, không có chế độ hai người. Bạn có thể thay phiên nhau đá cùng một trận rồi so cách biệt bàn thắng.
 
 ### Game bóng đá trên web có cần tải về không?
 

@@ -8,7 +8,7 @@ cover: arkanoid-blocks
 games: arkanoid-blocks, classic-hit-brick, journey-brick-breaker, king-brick-breaker, pinball-bricks-2999, ball-laser-bounce
 categories: casual, arcade
 ---
-Game bắn bóng phá gạch trên gamehotcc có hai kiểu, và cả sáu game đều miễn phí, chơi ngay trên trình duyệt máy tính hoặc điện thoại. Kiểu thứ nhất là phá gạch cổ điển: bạn trượt thanh đỡ dưới đáy màn hình, giữ cho quả bóng nảy lên phá hết gạch. Kiểu thứ hai là bắn chùm bóng: kéo để ngắm, thả tay là cả loạt bóng bay ra, mỗi viên gạch có một con số cho biết còn chịu được bao nhiêu cú chạm.
+Game bắn bóng phá gạch trên Gamehot có hai kiểu, và cả sáu game đều miễn phí, chơi ngay trên trình duyệt máy tính hoặc điện thoại. Kiểu thứ nhất là phá gạch cổ điển: bạn trượt thanh đỡ dưới đáy màn hình, giữ cho quả bóng nảy lên phá hết gạch. Kiểu thứ hai là bắn chùm bóng: kéo để ngắm, thả tay là cả loạt bóng bay ra, mỗi viên gạch có một con số cho biết còn chịu được bao nhiêu cú chạm.
 
 Mình chơi thử cả sáu game, chụp ảnh lúc bóng đang bay, và ghi lại số màn, các loại gạch, vật phẩm rơi ra, cùng mẹo để qua màn mà không mất mạng. Cuối bài có phần mẹo chung cho từng kiểu và một bảng chọn nhanh.
 

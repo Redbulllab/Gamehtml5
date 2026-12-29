@@ -8,7 +8,7 @@ cover: onet-fish
 games: onet-fish, fruit-link-match, joy-tile-connect, mahjong-pairs, vita-mahjong-pairs
 categories: puzzle, casual
 ---
-A tile matching game online free to play is a puzzle where you find two identical tiles, remove them, and keep going until the board is empty, and gamehotcc has five of them that run straight in your browser with no download. They all share that one goal, but each uses a different rule for which two tiles you are allowed to pick. That rule decides how the game feels, so it is the first thing worth knowing.
+A tile matching game online free to play is a puzzle where you find two identical tiles, remove them, and keep going until the board is empty, and Gamehot has five of them that run straight in your browser with no download. They all share that one goal, but each uses a different rule for which two tiles you are allowed to pick. That rule decides how the game feels, so it is the first thing worth knowing.
 
 This guide covers the three rule families you will meet (linking with a path, clearing unblocked tiles, and sliding rows), then goes through each game: stage names, modes, controls on desktop and mobile, and tips that help you clear boards faster. All five are free and playable as a guest. A free account only keeps your XP, levels and badges.
 

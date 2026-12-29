@@ -10,7 +10,7 @@ categories: puzzle, casual
 ---
 To solve a water sort puzzle, pour only onto an empty vial or onto a matching top colour, keep at least one vial empty for as long as you can, and prefer pours that finish a vial or empty one out. Before each pour, look at the layer underneath the one you are moving, because that is the colour the vial will show next. Those habits clear most levels; the rest is planning two or three pours ahead and using undo to test ideas.
 
-This guide shows the method on [Chroma Pour Lab](game:water-sort-puzzle), the water sort game on gamehotcc, with a worked first level and a set of rules for the hard stages. At the end there are four more sorting games that use the same thinking with bottles, yarn, coins and rings.
+This guide shows the method on [Chroma Pour Lab](game:water-sort-puzzle), the water sort game on Gamehot, with a worked first level and a set of rules for the hard stages. At the end there are four more sorting games that use the same thinking with bottles, yarn, coins and rings.
 
 All of them are free and run in the browser with nothing to download. You can play as a guest.
 

@@ -1,14 +1,14 @@
 ---
 slug: game-moi-thang-1-2027
-title: Game mới tháng 1 2027: 10 game online mới ra trên gamehotcc
-description: Game mới tháng 1 2027 trên gamehotcc: 10 game online mới ra, miễn phí trên trình duyệt, từ thuyền buồm 3D, bắn súng 3D tới giải đố len, xếp tháp. Cách chơi, điều khiển.
+title: Game mới tháng 1 2027: 10 game online mới ra trên Gamehot
+description: Game mới tháng 1 2027 trên Gamehot: 10 game online mới ra, miễn phí trên trình duyệt, từ thuyền buồm 3D, bắn súng 3D tới giải đố len, xếp tháp. Cách chơi, điều khiển.
 date: 2027-01-01
 updated: 2027-01-01
 cover: tidewright
 games: tidewright, saltline, yarnglen, stacking, hanging-net, zombie-siege-3d, yarn-sort-color, xiangqi-endgame-pro, neon-snake-arena, ws-e4eb4c78-1943-46e2-8b66-e83458e1d2ca-sv
 categories: 3d, casual
 ---
-Game mới tháng 1 2027 trên gamehotcc gồm 10 game online mới ra mà bạn chơi được ngay trên trình duyệt, miễn phí và không cần tải: hai game 3D lớn là Tidewright (lái thuyền buồm thắp lại hải đăng) và Saltline (bắn súng góc nhìn thứ nhất ở bến cảng), cùng tám game nhỏ hơn từ giải đố len, xếp tháp, cắt dây, thủ thành zombie tới cờ tướng tàn cuộc.
+Game mới tháng 1 2027 trên Gamehot gồm 10 game online mới ra mà bạn chơi được ngay trên trình duyệt, miễn phí và không cần tải: hai game 3D lớn là Tidewright (lái thuyền buồm thắp lại hải đăng) và Saltline (bắn súng góc nhìn thứ nhất ở bến cảng), cùng tám game nhỏ hơn từ giải đố len, xếp tháp, cắt dây, thủ thành zombie tới cờ tướng tàn cuộc.
 
 Danh sách này lấy từ những game đứng đầu mục [Game mới](page:new) lúc mình viết bài, cộng với hai game 3D được thêm vào kho trong tháng 12 vừa rồi. Với mỗi game, mình ghi lại cách chơi, phím điều khiển trên máy tính và điện thoại, tên vài màn đầu và mẹo lấy từ chính phần hướng dẫn của game. Game nào cũng chơi được với tư cách khách. Tài khoản miễn phí chỉ để lưu XP, cấp độ và huy hiệu.
 
@@ -155,17 +155,17 @@ Mười đấu trường từ Ember Gate, Clover Court tới Crown Pinnacle, má
 
 Nếu bạn thích phiêu lưu 3D kiểu Tidewright, mục [game 3D](category:3d) có thêm nhiều game cùng loại. Các game nhỏ như Stacking hay Yarnglen nằm trong mục [game giải trí](category:casual).
 
-Ngoài 10 game ở đây, mục Game mới còn có Zuma Marble Blast và Zen Tile Triple, hai game đã có mặt trong vài bài tổng hợp trước. Còn nếu bạn mới biết tới gamehotcc, bài [20 game online chơi trên trình duyệt không cần tải](post:free-browser-games) là danh sách nên xem đầu tiên.
+Ngoài 10 game ở đây, mục Game mới còn có Zuma Marble Blast và Zen Tile Triple, hai game đã có mặt trong vài bài tổng hợp trước. Còn nếu bạn mới biết tới Gamehot, bài [20 game online chơi trên trình duyệt không cần tải](post:free-browser-games) là danh sách nên xem đầu tiên.
 
 ## Câu hỏi thường gặp
 
-### Game online mới ra trên gamehotcc có miễn phí không?
+### Game online mới ra trên Gamehot có miễn phí không?
 
 Có. Cả 10 game đều miễn phí, chạy ngay trong trình duyệt, chơi được với tư cách khách. Tài khoản miễn phí chỉ dùng để lưu XP, cấp độ và huy hiệu.
 
 ### Xem game mới nhất ở đâu?
 
-Trang [Game mới](page:new) của gamehotcc liệt kê các game vừa được thêm vào kho.
+Trang [Game mới](page:new) của Gamehot liệt kê các game vừa được thêm vào kho.
 
 ### Game 3D mới có chạy trên điện thoại không?
 

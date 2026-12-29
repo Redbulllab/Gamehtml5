@@ -8,7 +8,7 @@ cover: life-restart-sim
 games: life-restart-sim, ceo-comeback-sim, comeback-life-quest, earn-100-million, marry-billionaire-sim, happy-village-life, grandma-bay-tycoon
 categories: story, casual
 ---
-Game mô phỏng cuộc sống miễn phí là kiểu game cho bạn sống thử một cuộc đời khác: chọn tài năng lúc mới sinh, đi làm và leo chức, buôn bán gom tiền, mở một sạp hàng nhỏ hay chăm một mảnh vườn ở quê. Trên gamehotcc có 7 game như vậy, chơi ngay trên trình duyệt, không cần tải, và chạy tốt trên cả điện thoại vì đều là game màn hình dọc.
+Game mô phỏng cuộc sống miễn phí là kiểu game cho bạn sống thử một cuộc đời khác: chọn tài năng lúc mới sinh, đi làm và leo chức, buôn bán gom tiền, mở một sạp hàng nhỏ hay chăm một mảnh vườn ở quê. Trên Gamehot có 7 game như vậy, chơi ngay trên trình duyệt, không cần tải, và chạy tốt trên cả điện thoại vì đều là game màn hình dọc.
 
 Mỗi game kể một kiểu đời khác nhau. Có game hài hước cho bạn bốc thăm tài năng rồi xem cả cuộc đời trôi qua từng năm. Có game kể chuyện một nhân viên tạm thời trong phòng lưu trữ leo lên ghế chủ tịch với mục tiêu tài sản một tỷ đô. Có game buôn trà sữa, chip game và đĩa than ở chợ đêm để kiếm đủ 100 triệu yên. Và có hai game làng quê nhẹ nhàng, trồng củ cải, làm mứt, câu cá, nấu ăn cho hàng xóm.
 
@@ -20,7 +20,7 @@ Bài này đi qua cả 7 game: bạn bắt đầu cuộc đời ở đâu, mục
 
 Nói gọn, đây là game mà nhân vật chính là một cuộc đời chứ không phải một trận đánh. Bạn không cần phản xạ nhanh. Thứ bạn làm nhiều nhất là chọn: chia điểm vào chỉ số nào, trả lời sếp ra sao, mua món hàng nào hôm nay, đầu tư tiền vào đâu, nâng cấp quầy nào trước. Mỗi lựa chọn dẫn tới một kết quả, và kết quả đó cộng dồn thành câu chuyện của riêng bạn.
 
-Trên các máy chơi game lớn, thể loại này có những cái tên nổi tiếng với hàng trăm giờ chơi. Các game trên gamehotcc gọn hơn nhiều. Mỗi game chia thành khoảng 8 tới 10 chương hoặc màn, mỗi chương vài phút, nên bạn chơi được một đoạn đời trong giờ nghỉ trưa rồi quay lại sau.
+Trên các máy chơi game lớn, thể loại này có những cái tên nổi tiếng với hàng trăm giờ chơi. Các game trên Gamehot gọn hơn nhiều. Mỗi game chia thành khoảng 8 tới 10 chương hoặc màn, mỗi chương vài phút, nên bạn chơi được một đoạn đời trong giờ nghỉ trưa rồi quay lại sau.
 
 7 game trong bài chia thành ba nhóm khá rõ:
 

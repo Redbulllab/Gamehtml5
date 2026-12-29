@@ -10,7 +10,7 @@ categories: puzzle
 ---
 Cách chơi game 2048 được điểm cao là dồn ô lớn nhất vào một góc và giữ nó ở đó suốt ván: chỉ vuốt theo hai hướng chính (ví dụ xuống và trái), dùng hướng thứ ba khi bị kẹt, và gần như không bao giờ dùng hướng thứ tư. Hàng sát góc đó được xếp theo thứ tự giảm dần, ví dụ 256, 128, 64, 32, để mỗi lần ghép lại đẩy ô lớn thêm một bậc.
 
-Chỉ cần làm đúng ba việc đó, bạn sẽ qua mốc 512 và 1024 đều hơn hẳn so với vuốt ngẫu nhiên. Phần dưới giải thích từng bước bằng bàn cờ thật trong [Classic 2048 Zen](game:classic-2048-zen) trên gamehotcc, kèm mẹo cứu ván khi bàn sắp đầy, chín màn thử thách của game, và năm game 2048 kiểu mới nếu bạn đã chán bàn 4x4.
+Chỉ cần làm đúng ba việc đó, bạn sẽ qua mốc 512 và 1024 đều hơn hẳn so với vuốt ngẫu nhiên. Phần dưới giải thích từng bước bằng bàn cờ thật trong [Classic 2048 Zen](game:classic-2048-zen) trên Gamehot, kèm mẹo cứu ván khi bàn sắp đầy, chín màn thử thách của game, và năm game 2048 kiểu mới nếu bạn đã chán bàn 4x4.
 
 {{games:classic-2048-zen,cloud-2048-match,cube-chain-2048,number-stack-drop,merge-to-ten,number-link-2248}}
 

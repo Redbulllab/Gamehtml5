@@ -10,7 +10,7 @@ categories: co
 ---
 Game cờ caro 5 chặn 2 đầu là kiểu caro mà bạn phải xếp được 5 quân liền nhau, nhưng nếu cả hai đầu của hàng 5 đó đã bị quân đối phương chặn thì hàng đó không được tính thắng. Vì vậy người chơi theo luật này luôn nhắm tới hàng "mở", tức hàng còn ít nhất một đầu trống, và cách thắng chắc nhất là tạo bốn mở (bốn quân liền, hai đầu đều trống) hoặc một nước đi tạo hai mối đe dọa cùng lúc.
 
-Trên gamehotcc, bạn tập caro với [Gomoku AI Pro](game:gomoku-ai-pro): bàn 15 x 15, đánh với máy chạy ngay trong trình duyệt, 10 màn từ Beginner tới Grandmaster. Có một điểm cần biết trước: game này dùng luật gomoku thường, 5 quân liền là thắng, kể cả khi hai đầu đã bị chặn. Mình đã thử và có ảnh chụp ở phần dưới. Bài này giải thích cả hai luật, cách chơi game và các thế cờ giúp bạn thắng dù chơi theo luật nào.
+Trên Gamehot, bạn tập caro với [Gomoku AI Pro](game:gomoku-ai-pro): bàn 15 x 15, đánh với máy chạy ngay trong trình duyệt, 10 màn từ Beginner tới Grandmaster. Có một điểm cần biết trước: game này dùng luật gomoku thường, 5 quân liền là thắng, kể cả khi hai đầu đã bị chặn. Mình đã thử và có ảnh chụp ở phần dưới. Bài này giải thích cả hai luật, cách chơi game và các thế cờ giúp bạn thắng dù chơi theo luật nào.
 
 Game miễn phí, chơi ngay với tư cách khách, không cần tải.
 
@@ -155,7 +155,7 @@ Caro thường tính thắng mọi hàng 5. Caro chặn 2 đầu không tính h�
 
 Không. Mình đã tạo hàng 5 bị chặn cả hai đầu ở màn Hidden Fork và game vẫn tính qua màn.
 
-### Có chơi cờ caro 2 người trên gamehotcc được không?
+### Có chơi cờ caro 2 người trên Gamehot được không?
 
 Gomoku AI Pro chỉ đánh với máy. Hai người có thể thi xem ai qua màn cao hơn, hoặc chơi Chess Game ở chế độ 2P cục bộ nếu muốn đấu trực tiếp.
 

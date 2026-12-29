@@ -8,7 +8,7 @@ cover: doomsday-zombie-rush
 games: doomsday-zombie-rush, zombie-siege-3d, doomsday-survivor, doomsday-escape-run, dead-again-dtq, merge-plants-zombies, plants-vs-zombies, necrofort
 categories: shooter, strategy
 ---
-You can play zombie games online free and in 3D on gamehotcc without downloading anything: Doomsday Zombie Rush has you holding a roadside barricade, and Zombie Siege 3D has you defending a relay tower attacked from four directions. Five more zombie and undead games round out the list, from auto-firing street survival to two lawn defence games where plants do the fighting.
+You can play zombie games online free and in 3D on Gamehot without downloading anything: Doomsday Zombie Rush has you holding a roadside barricade, and Zombie Siege 3D has you defending a relay tower attacked from four directions. Five more zombie and undead games round out the list, from auto-firing street survival to two lawn defence games where plants do the fighting.
 
 I played each one, took screenshots mid-fight and wrote down the controls, the stages and what helped me last longer. Every game here runs in a desktop or mobile browser, works with touch, and lets you play as a guest.
 

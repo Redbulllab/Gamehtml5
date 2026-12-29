@@ -3,7 +3,7 @@ intro: Game giải đố miễn phí chơi online ngay trên trình duyệt, kh�
 ---
 ## Game giải đố miễn phí, chơi online không cần tải
 
-Game giải đố là nơi cái đầu quan trọng hơn đôi tay: nhìn ra quy luật, tính trước vài nước, tìm đúng một lượt xoay để mọi thứ khớp vào nhau. Tất cả game giải đố trên gamehotcc đều miễn phí, chơi ngay trên trình duyệt, không cần tải, chơi tốt trên cả máy tính lẫn điện thoại.
+Game giải đố là nơi cái đầu quan trọng hơn đôi tay: nhìn ra quy luật, tính trước vài nước, tìm đúng một lượt xoay để mọi thứ khớp vào nhau. Tất cả game giải đố trên Gamehot đều miễn phí, chơi ngay trên trình duyệt, không cần tải, chơi tốt trên cả máy tính lẫn điện thoại.
 
 Bộ sưu tập nay đã lớn hơn nhiều: game vặn ốc, xếp màu, xếp kẹo match-3, ghép ô, ghép số kiểu 2048, cùng các trò cờ kinh điển có máy biết tính nước.
 

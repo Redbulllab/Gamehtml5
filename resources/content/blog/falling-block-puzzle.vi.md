@@ -10,7 +10,7 @@ categories: casual, puzzle
 ---
 Game xếp gạch rơi xuống là kiểu game mà các khối gạch rơi từ đỉnh màn hình, bạn di chuyển sang trái phải và xoay khối để nó nằm khít vào chỗ trống bên dưới. Khi một hàng ngang được lấp đầy, hàng đó biến mất và mọi thứ phía trên tụt xuống. Nếu chồng gạch chạm tới đỉnh, ván kết thúc. Toàn bộ luật chỉ có vậy, và cái khó nằm ở chỗ khối rơi ngày càng nhanh.
 
-Để chơi tốt, bạn cần ba thói quen: giữ mặt chồng gạch phẳng, không để lỗ trống bị che bên dưới, và luôn nhìn khung khối tiếp theo (Next) để biết nên đặt khối hiện tại ở đâu. Phần dưới bài giải thích từng mẹo, rồi đi qua 6 game xếp gạch online miễn phí trên gamehotcc: ba game gạch rơi kiểu cổ điển và ba game đặt khối trên bàn 8x8 mà nhiều người cũng gọi là xếp gạch.
+Để chơi tốt, bạn cần ba thói quen: giữ mặt chồng gạch phẳng, không để lỗ trống bị che bên dưới, và luôn nhìn khung khối tiếp theo (Next) để biết nên đặt khối hiện tại ở đâu. Phần dưới bài giải thích từng mẹo, rồi đi qua 6 game xếp gạch online miễn phí trên Gamehot: ba game gạch rơi kiểu cổ điển và ba game đặt khối trên bàn 8x8 mà nhiều người cũng gọi là xếp gạch.
 
 Cả 6 game đều miễn phí, chơi ngay trên trình duyệt máy tính hoặc điện thoại, không cần tải, không cần tài khoản.
 
@@ -167,7 +167,7 @@ Chế độ Play có mười màn có tên, từ First Spark, Cross Grain qua Co
 
 Game xếp gạch chỉ là một nhánh trong kho game giải đố. Bài [game giải đố online miễn phí](post:puzzle-games) giới thiệu 9 game trí tuệ khác nhau, từ Sudoku tới mạt chược 3D. Nếu bạn thích kiểu gộp số trên bàn 4x4, hãy đọc [cách chơi 2048 được điểm cao](post:2048-strategy). Còn bài [mẹo chơi game đổ nước màu](post:water-sort-tips) hợp với ai thích game sắp xếp không áp lực thời gian.
 
-Cả 6 game xếp gạch trong bài nằm trong mục [game giải trí](category:casual) của gamehotcc.
+Cả 6 game xếp gạch trong bài nằm trong mục [game giải trí](category:casual) của Gamehot.
 
 ## Câu hỏi thường gặp
 

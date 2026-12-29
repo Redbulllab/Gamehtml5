@@ -10,7 +10,7 @@ categories: shooter
 ---
 To be a good sniper in games, you identify the target before you aim, lead anything that moves, wait for the moment it pauses, aim for the head and keep count of your rounds. Speed matters far less than in other shooters. Most missed shots come from firing at where a target is instead of where it will be, or from a hand that twitches as it releases the mouse.
 
-Those habits are easy to describe and take a while to build, so this guide pairs each one with a free browser game where you can practise it. There are six games below, all on gamehotcc, all playable straight away as a guest. For each one I cover the aiming controls on a computer and a phone, the stage names, how scoring works and what actually helped me clear stages. A free account is only needed if you want to keep XP, levels and badges.
+Those habits are easy to describe and take a while to build, so this guide pairs each one with a free browser game where you can practise it. There are six games below, all on Gamehot, all playable straight away as a guest. For each one I cover the aiming controls on a computer and a phone, the stage names, how scoring works and what actually helped me clear stages. A free account is only needed if you want to keep XP, levels and badges.
 
 {{games:stickman-sniper-pro,alien-sniper-3d,master-hunter-3d,target-range-shot,periscope-depth,crazy-crow-shooter}}
 

@@ -8,7 +8,7 @@ cover: head-soccer
 games: head-soccer, soccer-blitz-2d, beach-soccer-pro, stick-soccer-duel, dual-hand-soccer
 categories: sports
 ---
-The big head soccer game online at gamehotcc is [Head Soccer 2022](game:head-soccer), a one-on-one beach football match where two oversized heads guard a goal each, jump for headers and kick until the clock runs out. You play against the computer through the ten matches of the Coastal Cup. It's free, it runs in your browser, and it has touch controls for phones.
+The big head soccer game online at Gamehot is [Head Soccer 2022](game:head-soccer), a one-on-one beach football match where two oversized heads guard a goal each, jump for headers and kick until the clock runs out. You play against the computer through the ten matches of the Coastal Cup. It's free, it runs in your browser, and it has touch controls for phones.
 
 The site has four more football games you can play in a browser tab, and each one does something different. One is another one-on-one beach match with a faster pace and mid-air volleys, one is a free-kick challenge against a keeper and a wall of defenders, one is a stick-figure duel in a caged arena, and one is a rhythm trainer for your left and right foot. I played all five. Below are the controls, the goal targets and match lengths, and the tips that helped me beat the CPU.
 
@@ -178,7 +178,7 @@ All five are played against the computer or solo, with no two-player mode on one
 
 ### Can you play big head soccer with 2 players?
 
-Head Soccer 2022 on gamehotcc is played against the CPU only. With a friend, you can take turns on the same match and compare winning margins.
+Head Soccer 2022 on Gamehot is played against the CPU only. With a friend, you can take turns on the same match and compare winning margins.
 
 ### Do I need to download anything to play soccer games online?
 

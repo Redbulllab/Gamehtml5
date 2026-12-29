@@ -10,7 +10,7 @@ categories: casual, co, sports
 ---
 2 player games on one computer are games where two people sit side by side and play against each other on the same keyboard or the same screen. There is no second account, no matchmaking queue and no lag between you, because every key press goes straight into one browser tab. One player takes the left side of the keyboard, the other takes the right, and that is the whole setup.
 
-I went through the descriptions of every game in the gamehotcc catalog and then opened each one that looked like it might support two players. Seven of them have a real same-device two player mode. This guide covers all seven: which keys each player uses, how a match is won, how long a round lasts and a few tips for beating the person next to you. At the end there is a short list of games that look like two player games but only let you play against the computer, so you don't open them by mistake.
+I went through the descriptions of every game in the Gamehot catalog and then opened each one that looked like it might support two players. Seven of them have a real same-device two player mode. This guide covers all seven: which keys each player uses, how a match is won, how long a round lasts and a few tips for beating the person next to you. At the end there is a short list of games that look like two player games but only let you play against the computer, so you don't open them by mistake.
 
 All seven are free and run in the browser with nothing to download. Every one of them also has touch controls, so a tablet or a large phone works as well as a laptop.
 

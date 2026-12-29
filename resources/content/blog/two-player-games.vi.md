@@ -10,7 +10,7 @@ categories: casual, co, sports
 ---
 Game 2 người chơi trên máy tính là kiểu game hai người ngồi cạnh nhau, dùng chung một bàn phím hoặc chung một màn hình, đấu trực tiếp với nhau thay vì đấu với máy. Không cần hai tài khoản, không cần mạng nhanh, cũng không phải chờ ghép trận. Một người giữ nửa trái bàn phím, người kia giữ nửa phải, vậy là đủ.
 
-Mình đã lọc mô tả của toàn bộ kho game trên gamehotcc, rồi mở thử từng game có dấu hiệu chơi được hai người. Chỉ có 7 game thật sự có chế độ hai người cùng máy. Bài này đi qua cả 7: mỗi người bấm phím nào, luật thắng thua ra sao, ván kéo dài bao lâu và vài mẹo để thắng người ngồi cạnh. Cuối bài có danh sách những game trông giống game 2 người nhưng thực ra chỉ cho đấu với máy, để bạn khỏi mở nhầm.
+Mình đã lọc mô tả của toàn bộ kho game trên Gamehot, rồi mở thử từng game có dấu hiệu chơi được hai người. Chỉ có 7 game thật sự có chế độ hai người cùng máy. Bài này đi qua cả 7: mỗi người bấm phím nào, luật thắng thua ra sao, ván kéo dài bao lâu và vài mẹo để thắng người ngồi cạnh. Cuối bài có danh sách những game trông giống game 2 người nhưng thực ra chỉ cho đấu với máy, để bạn khỏi mở nhầm.
 
 Cả 7 game đều miễn phí, chạy ngay trên trình duyệt, không cần tải. Game nào cũng có điều khiển cảm ứng, nên ngoài laptop bạn có thể chơi trên máy tính bảng hoặc điện thoại màn hình lớn.
 

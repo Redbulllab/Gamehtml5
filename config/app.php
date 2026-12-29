@@ -13,7 +13,8 @@ return [
     |
     */
 
-    'name' => env('APP_NAME', 'gamehotcc'),
+    // Tên hiển thị cố định. Không đổi APP_NAME trong .env: nó là tiền tố Redis, cache và cookie phiên.
+    'name' => 'Gamehot',
 
     /*
     |--------------------------------------------------------------------------

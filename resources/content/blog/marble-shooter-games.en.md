@@ -8,7 +8,7 @@ cover: zuma-marble-blast
 games: zuma-marble-blast, bubble-key-shooter, bubble-hex-dragon, panda-bubble-pop, fruit-bubble-pop, crazy-ball-bubble3d, bubble-bath-pop, ball-match
 categories: puzzle, casual
 ---
-A marble shooter game online free to play is one where you fire coloured marbles or bubbles into a group of the same colours, and any three or more that touch pop. gamehotcc has seven of them that run in the browser with no download: one Zuma-style game where a chain of marbles rolls along a track, and six bubble shooters where the marbles hang from the ceiling and you bank shots off the walls. This guide covers each one, with its twist, its controls, its stage names and the tips that help.
+A marble shooter game online free to play is one where you fire coloured marbles or bubbles into a group of the same colours, and any three or more that touch pop. Gamehot has seven of them that run in the browser with no download: one Zuma-style game where a chain of marbles rolls along a track, and six bubble shooters where the marbles hang from the ceiling and you bank shots off the walls. This guide covers each one, with its twist, its controls, its stage names and the tips that help.
 
 Each game adds a rule of its own: rescuing panda cubs, bubbles rising out of a bathtub instead of hanging from above, or a strict count of missed shots. They are all free, all work on a phone as well as a computer, and you can play as a guest.
 

@@ -8,7 +8,7 @@ cover: neon-snake-arena
 games: neon-snake-arena, longcat, snowball-rush-io, crowd-rush-3d
 categories: casual, arcade
 ---
-Game rắn săn mồi online trên điện thoại là kiểu game bạn lái một con rắn đi ăn mồi cho dài ra, tránh đâm vào thân rắn khác hoặc vào chính mình, và chơi ngay trên trình duyệt mà không cần cài ứng dụng. Trên gamehotcc, game đúng chất rắn săn mồi nhất là Neon Snake Arena: rắn phát sáng neon, ăn hạt để lớn, tránh thân của những con rắn đối thủ. Bên cạnh đó có ba game mượn những ý tưởng quen thuộc của game rắn: Longcat (con mèo dài ra sau mỗi bước, giống rắn Nokia ngày xưa), Snowball Rush IO (lăn quả cầu tuyết to dần kiểu game io) và Crowd Rush 3D (gom đám đông cho dài hàng).
+Game rắn săn mồi online trên điện thoại là kiểu game bạn lái một con rắn đi ăn mồi cho dài ra, tránh đâm vào thân rắn khác hoặc vào chính mình, và chơi ngay trên trình duyệt mà không cần cài ứng dụng. Trên Gamehot, game đúng chất rắn săn mồi nhất là Neon Snake Arena: rắn phát sáng neon, ăn hạt để lớn, tránh thân của những con rắn đối thủ. Bên cạnh đó có ba game mượn những ý tưởng quen thuộc của game rắn: Longcat (con mèo dài ra sau mỗi bước, giống rắn Nokia ngày xưa), Snowball Rush IO (lăn quả cầu tuyết to dần kiểu game io) và Crowd Rush 3D (gom đám đông cho dài hàng).
 
 Mình chọn bốn game này sau khi đọc mô tả của toàn bộ kho game trên site và loại những game chỉ có tên na ná. Cả bốn đều màn hình dọc, chơi bằng một ngón tay trên điện thoại, và đều miễn phí, chơi được với tư cách khách. Phần cuối bài là những mẹo chơi rắn săn mồi dùng được cả ở game Nokia cũ lẫn bản đấu trường mới.
 
@@ -187,7 +187,7 @@ Cả bốn game trong bài đều nằm trong mục [game giải trí](category:
 
 ### Có game rắn săn mồi Nokia chơi online không?
 
-Trên gamehotcc chưa có bản sao y rắn Nokia. Gần nhất về cảm giác là Longcat, nơi thân con mèo dài ra sau mỗi bước và bạn phải tránh tự nhốt mình, giống rắn Nokia. Nếu muốn rắn ăn mồi lớn dần thì có Neon Snake Arena.
+Trên Gamehot chưa có bản sao y rắn Nokia. Gần nhất về cảm giác là Longcat, nơi thân con mèo dài ra sau mỗi bước và bạn phải tránh tự nhốt mình, giống rắn Nokia. Nếu muốn rắn ăn mồi lớn dần thì có Neon Snake Arena.
 
 ### Chơi game rắn săn mồi trên điện thoại có cần tải app không?
 

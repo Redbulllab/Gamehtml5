@@ -8,7 +8,7 @@ cover: zuma-marble-blast
 games: zuma-marble-blast, bubble-key-shooter, bubble-hex-dragon, panda-bubble-pop, fruit-bubble-pop, crazy-ball-bubble3d, bubble-bath-pop, ball-match
 categories: puzzle, casual
 ---
-Game bắn bi màu là kiểu game bạn bắn từng viên bi (hoặc bong bóng) vào một đám bi màu, sao cho ba viên cùng màu trở lên chạm nhau thì cả nhóm nổ tung. Đây là một trong những game giải trí lâu đời nhất trên máy tính, nhiều người gọi là game bắn bi tuổi thơ vì từng chơi nó trên máy tính ở nhà hoặc ở quán net. Trên gamehotcc có 7 game bắn bi màu chơi miễn phí ngay trên trình duyệt, và bài này đi qua cả 7: luật riêng, phím bấm, tên màn và mẹo.
+Game bắn bi màu là kiểu game bạn bắn từng viên bi (hoặc bong bóng) vào một đám bi màu, sao cho ba viên cùng màu trở lên chạm nhau thì cả nhóm nổ tung. Đây là một trong những game giải trí lâu đời nhất trên máy tính, nhiều người gọi là game bắn bi tuổi thơ vì từng chơi nó trên máy tính ở nhà hoặc ở quán net. Trên Gamehot có 7 game bắn bi màu chơi miễn phí ngay trên trình duyệt, và bài này đi qua cả 7: luật riêng, phím bấm, tên màn và mẹo.
 
 Bảy game chia thành hai kiểu. Zuma Marble Blast là kiểu chuỗi bi lăn theo đường ray về phía đầu lâu. Sáu game còn lại là kiểu bắn bong bóng: một đám bi treo trên trần, bệ bắn nằm dưới đáy, và bạn ngắm cho bi bật tường để chui vào chỗ khó. Mỗi game thêm một luật nhỏ riêng, như giải cứu gấu trúc con, bi trồi lên từ bồn tắm hay đếm số lần bắn trượt.
 

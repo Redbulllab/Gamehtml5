@@ -8,7 +8,7 @@ cover: dream-kitchen-chef
 games: dream-kitchen-chef, master-chef-bistro, my-burger-bistro, boba-tea-adventure, kitty-snack-shop, merge-bakery, gourmet-piggy-feast, bistro-match-pop
 categories: casual, puzzle
 ---
-These cooking games online are free for adults and anyone else who likes running a busy kitchen for a few minutes: you take orders, cook against a timer and serve before the customer gives up and walks out. There are seven of them on gamehotcc, and all run in the browser with nothing to install. The list goes from a grill that cooks Italian, Japanese and Mexican food to a 3D burger joint, a bubble tea counter and a bakery where you merge pastries for 90 seconds.
+These cooking games online are free for adults and anyone else who likes running a busy kitchen for a few minutes: you take orders, cook against a timer and serve before the customer gives up and walks out. There are seven of them on Gamehot, and all run in the browser with nothing to install. The list goes from a grill that cooks Italian, Japanese and Mexican food to a 3D burger joint, a bubble tea counter and a bakery where you merge pastries for 90 seconds.
 
 I played the opening shifts of each one and went through their descriptions to note the controls, stage names, recipes and upgrades. They are short and reward planning, which suits a lunch break. Every game supports both mouse and touch, so a phone is fine too.
 
@@ -215,7 +215,7 @@ For other genres, start with [20 free browser games with no download](post:free-
 
 ### Do I need to download these cooking games?
 
-No. All seven run in the browser on a computer or phone. Click a game and you can play as a guest straight away. A free gamehotcc account is only needed if you want to keep XP, levels and badges.
+No. All seven run in the browser on a computer or phone. Click a game and you can play as a guest straight away. A free Gamehot account is only needed if you want to keep XP, levels and badges.
 
 ### Are there cooking games for adults that aren't too childish?
 

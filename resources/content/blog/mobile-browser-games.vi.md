@@ -10,7 +10,7 @@ categories: casual, puzzle
 ---
 Trình duyệt chơi game trên điện thoại tốt nhất thường chính là trình duyệt đã có sẵn trong máy: Chrome trên Android, Safari trên iPhone, hoặc Cốc Cốc, Edge, Firefox nếu bạn quen dùng. Bạn mở trình duyệt, vào gamehot.cc, chạm vào một game là chơi ngay, không cần tải app, không tốn dung lượng cài đặt và không phải chờ cập nhật.
 
-Lý do là các game trên gamehotcc đều là game HTML5. Chúng chạy thẳng trong trang web giống như một trang tin tức hay một video, chỉ khác là bạn chạm vào để điều khiển. Bài này giải thích cách chơi game trên điện thoại không cần tải app từ đầu tới cuối: chọn trình duyệt, đưa game ra màn hình chính cho giống một app, cầm máy dọc hay ngang, làm sao để game mượt hơn và đỡ tốn pin. Cuối bài có 6 game mình thấy hợp điện thoại nhất, chụp ngay trong khung hình cỡ điện thoại, kèm cách chạm và mẹo.
+Lý do là các game trên Gamehot đều là game HTML5. Chúng chạy thẳng trong trang web giống như một trang tin tức hay một video, chỉ khác là bạn chạm vào để điều khiển. Bài này giải thích cách chơi game trên điện thoại không cần tải app từ đầu tới cuối: chọn trình duyệt, đưa game ra màn hình chính cho giống một app, cầm máy dọc hay ngang, làm sao để game mượt hơn và đỡ tốn pin. Cuối bài có 6 game mình thấy hợp điện thoại nhất, chụp ngay trong khung hình cỡ điện thoại, kèm cách chạm và mẹo.
 
 Mọi game đều miễn phí và chơi được với tư cách khách. Nếu tạo tài khoản miễn phí, XP, cấp độ và huy hiệu của bạn được lưu lại.
 
@@ -54,7 +54,7 @@ Biểu tượng này chỉ là một lối tắt tới trang web. Nó không chi
 
 ## Cầm điện thoại dọc hay ngang?
 
-Mỗi game trên gamehotcc được làm cho một hướng màn hình. Phần lớn game giải đố và game một chạm là màn hình dọc, hợp cầm một tay. Một số game thể thao và đua xe là màn hình ngang, cần xoay máy.
+Mỗi game trên Gamehot được làm cho một hướng màn hình. Phần lớn game giải đố và game một chạm là màn hình dọc, hợp cầm một tay. Một số game thể thao và đua xe là màn hình ngang, cần xoay máy.
 
 Cách nhận biết nhanh: nếu mở game mà hai bên có viền đen rộng và khung chơi nhỏ ở giữa, đó là game màn hình ngang, hãy xoay ngang điện thoại. Nếu xoay rồi mà màn hình không đổi, kiểm tra xem bạn có đang khóa xoay màn hình trong bảng điều khiển nhanh không.
 
@@ -67,7 +67,7 @@ Trong 6 game ở dưới, chỉ Head Soccer 2022 là màn hình ngang. Năm game
 - Dùng Wi-Fi cho lần mở đầu tiên của game lớn. Sau đó trình duyệt có thể giữ một phần dữ liệu trong bộ nhớ đệm.
 - Tắt thông báo hoặc bật chế độ không làm phiền. Một thông báo bật xuống giữa ván Knife Throw Frenzy đủ để bạn chạm nhầm.
 - Nếu game bị đơ, tải lại trang. Đây là cách xử lý nhanh nhất với game trên trình duyệt.
-- Đừng mở chế độ ẩn danh nếu muốn giữ tiến độ trong game, vì chế độ này xóa dữ liệu khi đóng tab. Đăng nhập tài khoản gamehotcc giúp giữ XP, cấp độ và huy hiệu.
+- Đừng mở chế độ ẩn danh nếu muốn giữ tiến độ trong game, vì chế độ này xóa dữ liệu khi đóng tab. Đăng nhập tài khoản Gamehot giúp giữ XP, cấp độ và huy hiệu.
 
 ## 6 game hợp chơi trên điện thoại
 
@@ -196,7 +196,7 @@ Có. Bunny Rush 3D là game 3D chạy trên điện thoại và máy tính mà k
 
 ### Chơi trên điện thoại có lưu tiến độ không?
 
-Nếu bạn đăng nhập tài khoản gamehotcc miễn phí, XP, cấp độ và huy hiệu được lưu lại. Bunny Rush 3D còn lưu tiến độ vào tài khoản gamehot.cc. Tránh chế độ ẩn danh nếu muốn giữ dữ liệu.
+Nếu bạn đăng nhập tài khoản Gamehot miễn phí, XP, cấp độ và huy hiệu được lưu lại. Bunny Rush 3D còn lưu tiến độ vào tài khoản gamehot.cc. Tránh chế độ ẩn danh nếu muốn giữ dữ liệu.
 
 ### Vì sao game hiện nhỏ ở giữa màn hình?
 

@@ -158,7 +158,7 @@ The puzzle names are clues. Borrowed Screen is about a cannon using an enemy pie
 
 ## Can you play xiangqi with a friend here?
 
-Both xiangqi games on gamehotcc are against the computer only. There is no two-player mode on one device and no online play against other people.
+Both xiangqi games on Gamehot are against the computer only. There is no two-player mode on one device and no online play against other people.
 
 If you want to compete with a friend, try the same puzzle and see who solves it without Hint, or both play Grandmaster Court and compare how long you last. For a board game two people can play on one device, [Chess Game](game:chess-game) has a Local 2P mode, and the [2 player games on one computer](post:two-player-games) guide lists all seven same-device games on the site. If you want something simpler, [Gomoku AI Pro](game:gomoku-ai-pro) is five-in-a-row on a 15 by 15 board against an AI. All board games are in the [board games](category:co) category, and [20 free browser games with no download](post:free-browser-games) covers the best of every genre.
 

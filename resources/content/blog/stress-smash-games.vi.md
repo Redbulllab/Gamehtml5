@@ -8,7 +8,7 @@ cover: super-stress-box
 games: smash-room, draw-to-smash-logic-puzzle, arkanoid-blocks, journey-brick-breaker, super-stress-box, ultimate-stress-box, cyber-wooden-fish, bubble-bath-pop, car-crash
 categories: casual, puzzle
 ---
-Game xả stress đập phá là kiểu game cho bạn đập vỡ đồ vật, bắn nổ bong bóng hay phá tan gạch trên màn hình, chơi vài phút cho nhẹ đầu rồi thoát ra. Trên gamehotcc có một game đúng nghĩa đập phá là Smash Room, nơi bạn cầm búa tạ đập bình gốm, ti vi ống và cả két sắt. Quanh nó có thêm vài game cùng tinh thần: vẽ hình rơi xuống đập trứng, đánh bóng phá gạch có cục TNT nổ dây chuyền, và mấy game nhẹ hơn như gõ mõ, ghép đồ, bắn bong bóng bồn tắm.
+Game xả stress đập phá là kiểu game cho bạn đập vỡ đồ vật, bắn nổ bong bóng hay phá tan gạch trên màn hình, chơi vài phút cho nhẹ đầu rồi thoát ra. Trên Gamehot có một game đúng nghĩa đập phá là Smash Room, nơi bạn cầm búa tạ đập bình gốm, ti vi ống và cả két sắt. Quanh nó có thêm vài game cùng tinh thần: vẽ hình rơi xuống đập trứng, đánh bóng phá gạch có cục TNT nổ dây chuyền, và mấy game nhẹ hơn như gõ mõ, ghép đồ, bắn bong bóng bồn tắm.
 
 Mình chia bài làm hai nhóm. Nhóm đầu dành cho lúc bực, muốn nghe tiếng vỡ và thấy đồ tan tành. Nhóm sau dành cho lúc mệt, chỉ muốn tay bấm đều đều cho đầu nghỉ. Mỗi game có cách chơi, phím bấm trên máy tính, thao tác trên điện thoại, tên màn và vài mẹo rút ra khi chơi thử.
 
@@ -223,7 +223,7 @@ Nên bật tiếng (hoặc đeo tai nghe nếu đang ở chỗ đông người),
 
 ## Muốn chơi tiếp sau khi xả stress?
 
-Khi đầu đã nhẹ hơn và bạn muốn một game có mục tiêu rõ ràng hơn, thử game đào vàng. Bài [mẹo chơi game đào vàng](post:gold-miner-tips) chỉ cách dùng bom và chọn món đáng kéo để qua màn nhanh. Còn muốn thêm game nhẹ nhàng thì đọc bài [game nhẹ nhàng thư giãn](post:relaxing-games), hoặc vào thẳng mục [game giải trí](category:casual) và [game giải đố](category:puzzle) trên gamehotcc. Bài [20 game online chơi trên trình duyệt không cần tải](post:free-browser-games) thì gom những game nổi bật của mọi thể loại.
+Khi đầu đã nhẹ hơn và bạn muốn một game có mục tiêu rõ ràng hơn, thử game đào vàng. Bài [mẹo chơi game đào vàng](post:gold-miner-tips) chỉ cách dùng bom và chọn món đáng kéo để qua màn nhanh. Còn muốn thêm game nhẹ nhàng thì đọc bài [game nhẹ nhàng thư giãn](post:relaxing-games), hoặc vào thẳng mục [game giải trí](category:casual) và [game giải đố](category:puzzle) trên Gamehot. Bài [20 game online chơi trên trình duyệt không cần tải](post:free-browser-games) thì gom những game nổi bật của mọi thể loại.
 
 ## Câu hỏi thường gặp
 
@@ -239,7 +239,7 @@ Cyber Wooden Fish, vì chỉ có một thao tác là chạm vào con cá. Super 
 
 Có. Smash Room có chế độ Zen, bỏ đồng hồ đếm ngược, bạn đập hết phòng theo tốc độ của mình. Draw To Smash Logic Puzzle cũng không tính giờ, chỉ giới hạn mực vẽ.
 
-### Game gõ mõ tích công đức có trên gamehotcc không?
+### Game gõ mõ tích công đức có trên Gamehot không?
 
 Có, đó là Cyber Wooden Fish. Mỗi lần gõ được một điểm công đức. Free play cho gõ không giới hạn, Journey có 10 màn với mục tiêu từ 8 tới 75 công đức, và bạn có thể tự đặt chữ hiện ra mỗi lần gõ.
 

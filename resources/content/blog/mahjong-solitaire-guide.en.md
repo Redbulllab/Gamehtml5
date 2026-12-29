@@ -10,7 +10,7 @@ categories: puzzle
 ---
 How to play mahjong solitaire for beginners comes down to one rule: find two identical tiles that are both free, click them to remove the pair, and keep going until the board is empty. A tile is free when nothing is stacked on top of it and at least one of its long sides, left or right, is open. Clear every tile and you win. Run out of free pairs while tiles remain and you are stuck.
 
-That is enough to start playing. The rest of this guide covers the tile set, the full rules, a step-by-step first game and the habits that keep you from getting stuck. After that come six free mahjong games on gamehotcc to practise with. One follows the classic rules exactly. The other five change them, with a three-tile tray, sliding rows or real mahjong melds. All of them run in the browser and you can play as a guest.
+That is enough to start playing. The rest of this guide covers the tile set, the full rules, a step-by-step first game and the habits that keep you from getting stuck. After that come six free mahjong games on Gamehot to practise with. One follows the classic rules exactly. The other five change them, with a three-tile tray, sliding rows or real mahjong melds. All of them run in the browser and you can play as a guest.
 
 {{games:vita-mahjong-pairs,3d-mahjong,mahjong-chill-sort,mahjong-pairs,mahjong-slide-pairs,mahjong-kong-pop}}
 
@@ -18,7 +18,7 @@ That is enough to start playing. The rest of this guide covers the tile set, the
 
 Mahjong itself is a four-player game from China. Players draw and discard tiles to build sets, a bit like rummy with tiles instead of cards. Mahjong solitaire only borrows the tiles. You don't need to know any four-player rules, no chow, pong or kong, no calling a win. The single-player tile-matching game appeared on computers in the 1980s and has been on almost every platform since, which is why most people searching for "mahjong" online mean this version.
 
-On gamehotcc, "mahjong" in a game title can mean one of three things:
+On Gamehot, "mahjong" in a game title can mean one of three things:
 
 - Classic pair matching: remove two identical free tiles at a time. This is mahjong solitaire proper.
 - Triple matching into a tray: pick tiles into a seven-slot tray, and three of a kind vanish. This plays more like a triple tile match game dressed in mahjong tiles.

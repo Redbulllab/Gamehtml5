@@ -10,7 +10,7 @@ categories: puzzle
 ---
 The best sudoku tips when stuck are boring but they work: rescan the grid one digit at a time for a number that has only one possible home, then check that your pencil notes are up to date, then look for two cells in the same row, column or box that share the same two candidates. Most "impossible" positions open up at the first step, because the move you missed was a simple one.
 
-If none of that works, you move on to locked candidates, hidden pairs and X-Wing, and only then to a hint. This guide walks through each step in order on real boards from [Classic Sudoku Pro](game:classic-sudoku-pro), a free 9x9 sudoku game on gamehotcc, with screenshots of every move. You can open the game and follow along with the same cells.
+If none of that works, you move on to locked candidates, hidden pairs and X-Wing, and only then to a hint. This guide walks through each step in order on real boards from [Classic Sudoku Pro](game:classic-sudoku-pro), a free 9x9 sudoku game on Gamehot, with screenshots of every move. You can open the game and follow along with the same cells.
 
 {{games:classic-sudoku-pro,classic-2048-zen,3d-mahjong,screw-puzzle}}
 

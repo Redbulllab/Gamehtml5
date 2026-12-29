@@ -8,7 +8,7 @@ cover: watermelon-merge-3d
 games: watermelon-merge-3d, merge-to-ten, number-stack-drop, merge-cards-vintage, merge-dream-home, imperial-palace-merge, merge-bakery, dino-merge-evo
 categories: puzzle
 ---
-Game hợp nhất trái cây là kiểu game bạn thả từng quả xuống một cái chậu, hai quả giống nhau chạm vào nhau thì hợp lại thành quả to hơn, cứ thế cho tới quả dưa hấu. Trên gamehotcc, game đúng kiểu này là Mega Melon 3D: mười loại quả từ quả anh đào tới dưa hấu, vẽ 3D và lăn, nảy như quả bóng thật.
+Game hợp nhất trái cây là kiểu game bạn thả từng quả xuống một cái chậu, hai quả giống nhau chạm vào nhau thì hợp lại thành quả to hơn, cứ thế cho tới quả dưa hấu. Trên Gamehot, game đúng kiểu này là Mega Melon 3D: mười loại quả từ quả anh đào tới dưa hấu, vẽ 3D và lăn, nảy như quả bóng thật.
 
 Cùng cơ chế "hai món giống nhau thành một món cấp cao hơn", site còn có 7 game hợp nhất khác: ghép số tới 10, thả số tới 2048, ghép lá bài, sửa nhà, thăng chức trong cung, làm bánh và tiến hóa khủng long. Bài này đi qua từng game: luật, thao tác trên máy tính và điện thoại, tên màn, mục tiêu và mẹo.
 
@@ -185,7 +185,7 @@ Nếu bạn thích kiểu tính chỗ cho từng món rơi xuống, bài [game x
 
 ## Câu hỏi thường gặp
 
-### Game hợp nhất trái cây trên gamehotcc tên là gì?
+### Game hợp nhất trái cây trên Gamehot tên là gì?
 
 Mega Melon 3D. Bạn thả quả vào chậu, hai quả giống nhau chạm vào nhau thì thành quả to hơn, qua mười loại quả từ anh đào tới dưa hấu.
 

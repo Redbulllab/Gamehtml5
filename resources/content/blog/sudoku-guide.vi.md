@@ -10,7 +10,7 @@ categories: puzzle
 ---
 Cách giải game sudoku gồm hai thao tác lặp đi lặp lại: tìm ô chỉ còn đúng một số có thể điền, và tìm số chỉ còn đúng một chỗ trong một hàng, một cột hay một khối 3x3. Khi hai cách đó hết tác dụng, bạn ghi chú các số còn khả năng vào từng ô rồi tìm cặp số khóa nhau để loại bớt ứng viên. Không cần đoán, cũng không cần giỏi toán: sudoku chỉ dùng chữ số như ký hiệu, không có phép cộng trừ nào.
 
-Bài này đi từng bước trên một ván thật: thế Morning Light trong [Classic Sudoku Pro](game:classic-sudoku-pro), game sudoku 9x9 miễn phí trên gamehotcc. Mọi ví dụ về hàng, cột và số trong bài đều lấy từ bàn này, có ảnh chụp kèm theo, nên bạn có thể mở game ra và làm theo. Phần cuối nói về thế Moon Terrace mức Expert, nơi các cách cơ bản không còn đủ.
+Bài này đi từng bước trên một ván thật: thế Morning Light trong [Classic Sudoku Pro](game:classic-sudoku-pro), game sudoku 9x9 miễn phí trên Gamehot. Mọi ví dụ về hàng, cột và số trong bài đều lấy từ bàn này, có ảnh chụp kèm theo, nên bạn có thể mở game ra và làm theo. Phần cuối nói về thế Moon Terrace mức Expert, nơi các cách cơ bản không còn đủ.
 
 {{games:classic-sudoku-pro,classic-2048-zen,3d-mahjong,screw-puzzle}}
 

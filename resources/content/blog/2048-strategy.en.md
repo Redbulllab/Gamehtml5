@@ -10,7 +10,7 @@ categories: puzzle
 ---
 How to win 2048 every time comes down to one habit: put your biggest tile in a corner and never let it leave. Press mostly two directions (say Down and Left), use a third (Right) only when you're stuck, and avoid the fourth (Up) almost completely. Keep the row along that corner full and in descending order, such as 256, 128, 64, 32, so each merge pushes the corner tile one step higher.
 
-No strategy literally wins every single game, because new tiles appear at random. But this one turns 2048 from luck into something a careful player wins most of the time. Below I walk through it on a real board in [Classic 2048 Zen](game:classic-2048-zen) on gamehotcc, then cover how to rescue a nearly full board, the game's nine challenge stages, and five newer 2048 variants for when the 4x4 grid gets old.
+No strategy literally wins every single game, because new tiles appear at random. But this one turns 2048 from luck into something a careful player wins most of the time. Below I walk through it on a real board in [Classic 2048 Zen](game:classic-2048-zen) on Gamehot, then cover how to rescue a nearly full board, the game's nine challenge stages, and five newer 2048 variants for when the 4x4 grid gets old.
 
 {{games:classic-2048-zen,cloud-2048-match,cube-chain-2048,number-stack-drop,merge-to-ten,number-link-2248}}
 

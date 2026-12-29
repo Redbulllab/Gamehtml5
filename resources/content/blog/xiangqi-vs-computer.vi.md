@@ -8,7 +8,7 @@ cover: chinese-chess-solo
 games: chinese-chess-solo, xiangqi-endgame-pro, chess-game, gomoku-ai-pro
 categories: co
 ---
-Game cờ tướng với máy trên gamehotcc là [Chinese Chess Solo](game:chinese-chess-solo): bạn cầm quân đỏ, đánh với một đối thủ máy tên là Jade General (Ngọc Tướng), ngay trong trình duyệt, không cần tải và không cần đăng nhập. Game có 10 màn, đi từ thế cờ tàn chỉ còn vài quân lên tới ván cờ đủ 32 quân ở màn cuối Grandmaster Court, nơi máy tính toán sâu nhất.
+Game cờ tướng với máy trên Gamehot là [Chinese Chess Solo](game:chinese-chess-solo): bạn cầm quân đỏ, đánh với một đối thủ máy tên là Jade General (Ngọc Tướng), ngay trong trình duyệt, không cần tải và không cần đăng nhập. Game có 10 màn, đi từ thế cờ tàn chỉ còn vài quân lên tới ván cờ đủ 32 quân ở màn cuối Grandmaster Court, nơi máy tính toán sâu nhất.
 
 Nếu bạn chỉ muốn tập tính nước chiếu hết, game thứ hai là [Xiangqi Endgame Puzzles](game:xiangqi-endgame-pro), một bộ 10 câu đố cờ tàn từ chiếu hết 1 nước tới 4 nước. Bài này đi qua luật đi của từng quân cho người mới, cách chơi hai game trên cả máy tính lẫn điện thoại, nội dung từng màn và những mẹo mình rút ra khi đánh với máy.
 
@@ -163,7 +163,7 @@ Tên câu đố gợi ý luôn ý tưởng chính. Borrowed Screen (mượn ngò
 
 ## Có game cờ tướng 2 người chơi hay chơi online không?
 
-Hai game cờ tướng trên gamehotcc đều chỉ có đối thủ là máy. Không có chế độ hai người cùng máy và không có phòng đánh online với người khác.
+Hai game cờ tướng trên Gamehot đều chỉ có đối thủ là máy. Không có chế độ hai người cùng máy và không có phòng đánh online với người khác.
 
 Nếu muốn đấu với một người bạn, cách đơn giản là cả hai cùng giải một câu đố trong Xiangqi Endgame Puzzles, ai giải được mà không bấm Gợi ý thì thắng. Hoặc mỗi người đánh màn Grandmaster Court với máy, so xem ai cầm cự được lâu hơn hay ăn được nhiều quân hơn.
 

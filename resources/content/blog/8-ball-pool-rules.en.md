@@ -10,7 +10,7 @@ categories: sports
 ---
 8 ball pool rules come down to this: break the rack of 15 balls, claim either the solids (1 to 7) or the stripes (9 to 15), pocket all seven of your group, then legally pocket the black 8 ball to win. Sink the 8 before your group is cleared, or scratch while potting it, and you lose the game on the spot.
 
-Everything else is detail: how the rack is set, what counts as a legal break, which shots are fouls and what happens after one. This guide goes through each rule in the order you meet it at the table. Then it shows where to play 8-ball for free in your browser, in the Classic 8-Ball mode of [3D Billiards Pro](game:billiards-3d-pro) on gamehotcc, and two more pool games that are good for practising specific shots.
+Everything else is detail: how the rack is set, what counts as a legal break, which shots are fouls and what happens after one. This guide goes through each rule in the order you meet it at the table. Then it shows where to play 8-ball for free in your browser, in the Classic 8-Ball mode of [3D Billiards Pro](game:billiards-3d-pro) on Gamehot, and two more pool games that are good for practising specific shots.
 
 All three games are free, run in the browser with nothing to install, and work with a mouse or a touch screen.
 
@@ -198,7 +198,7 @@ If you want a change from pool, the [big head soccer game guide](post:big-head-s
 
 ### Where can I play 8 ball pool online for free?
 
-3D Billiards Pro on gamehotcc has a Classic 8-Ball mode with a full 15-ball rack. Open the game page and play as a guest, with nothing to download. A free account only saves XP, levels and badges.
+3D Billiards Pro on Gamehot has a Classic 8-Ball mode with a full 15-ball rack. Open the game page and play as a guest, with nothing to download. A free account only saves XP, levels and badges.
 
 ### When are you allowed to shoot the 8 ball?
 

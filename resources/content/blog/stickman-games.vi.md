@@ -8,7 +8,7 @@ cover: stickman-race
 games: stickman-race, stickman-bike, stickman-sniper-pro, stick-soccer-duel, stickman-3kingdoms, stickman-kingdom-clash
 categories: casual, action
 ---
-Game người que online là những game mà nhân vật chỉ là một hình người vẽ bằng vài nét: cái đầu tròn, thân và tay chân là những đường thẳng. Trên gamehotcc có 6 game người que chơi miễn phí ngay trên trình duyệt, mỗi game một kiểu: chạy parkour trên mái nhà, đạp xe qua đồi, bắn tỉa trên sân thượng, đá bóng một chọi một, chém trận Tam Quốc và chỉ huy quân trên ba con đường.
+Game người que online là những game mà nhân vật chỉ là một hình người vẽ bằng vài nét: cái đầu tròn, thân và tay chân là những đường thẳng. Trên Gamehot có 6 game người que chơi miễn phí ngay trên trình duyệt, mỗi game một kiểu: chạy parkour trên mái nhà, đạp xe qua đồi, bắn tỉa trên sân thượng, đá bóng một chọi một, chém trận Tam Quốc và chỉ huy quân trên ba con đường.
 
 Bài này đi qua cả 6 game: chơi thế nào, bấm phím gì trên máy tính, thao tác gì trên điện thoại, có những màn nào và vài mẹo để qua màn nhanh hơn. Cuối bài có phần chọn game theo sở thích và vài câu hỏi hay gặp.
 
@@ -20,7 +20,7 @@ Mọi game đều miễn phí, không cần tải, chơi được với tư các
 
 Ai từng chơi game trên máy tính ở quán net hay phòng máy trường học khoảng những năm 2005 tới 2012 chắc còn nhớ các game người que thời Flash. Người que dễ vẽ, dễ làm chuyển động, nên rất nhiều người làm game nghiệp dư chọn kiểu nhân vật này. Một nhân vật chỉ có vài đường nét nhưng chạy, nhảy, ngã vẫn rất rõ, và người chơi nhìn vào là hiểu ngay chuyện gì đang xảy ra.
 
-Flash đã bị trình duyệt ngừng hỗ trợ từ lâu, nên phần lớn game cũ không còn mở được. Các game người que trên gamehotcc là game HTML5, chạy được trên trình duyệt hiện nay của cả máy tính lẫn điện thoại. Hình ảnh vẫn giữ tinh thần đơn giản đó, nhưng có thêm nền trời hoàng hôn, mái nhà thành phố, bảng điểm, danh sách màn và điều khiển cảm ứng.
+Flash đã bị trình duyệt ngừng hỗ trợ từ lâu, nên phần lớn game cũ không còn mở được. Các game người que trên Gamehot là game HTML5, chạy được trên trình duyệt hiện nay của cả máy tính lẫn điện thoại. Hình ảnh vẫn giữ tinh thần đơn giản đó, nhưng có thêm nền trời hoàng hôn, mái nhà thành phố, bảng điểm, danh sách màn và điều khiển cảm ứng.
 
 Nếu bạn tìm "game người que ngày xưa" vì nhớ cảm giác cũ, Stickman Parkour và Stickman Bike là hai game gần với kiểu đó nhất: một nút nhảy, một nút trượt, hoặc giữ phím để đạp và nghiêng người cho xe tiếp đất.
 
@@ -211,7 +211,7 @@ Có hai game. Stickman Three Kingdoms cho bạn trực tiếp điều khiển Tr
 
 ### Game người que ngày xưa trên Flash còn chơi được không?
 
-Phần lớn game Flash cũ không còn chạy trên trình duyệt hiện nay. Các game người que trên gamehotcc là game HTML5 mới, giữ kiểu nhân vật người que nhưng chạy được trên máy tính và điện thoại.
+Phần lớn game Flash cũ không còn chạy trên trình duyệt hiện nay. Các game người que trên Gamehot là game HTML5 mới, giữ kiểu nhân vật người que nhưng chạy được trên máy tính và điện thoại.
 
 ### Có game người que hai người chơi không?
 

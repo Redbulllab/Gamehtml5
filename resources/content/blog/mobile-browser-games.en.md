@@ -52,7 +52,7 @@ The icon is only a shortcut to the web page. It takes no real storage, and delet
 
 ## Hold the phone upright or sideways?
 
-Each game on gamehotcc is designed for one orientation. Most puzzle and one-tap games are portrait, which suits one hand. Some sports and racing games are wide-screen, so you turn the phone.
+Each game on Gamehot is designed for one orientation. Most puzzle and one-tap games are portrait, which suits one hand. Some sports and racing games are wide-screen, so you turn the phone.
 
 A quick way to tell: if a game opens with wide black bars on both sides and a small play area in the middle, it is a wide-screen game. Turn the phone sideways. If the picture doesn't rotate, check whether rotation lock is on in your quick settings.
 
@@ -65,7 +65,7 @@ Of the six games below, only Head Soccer 2022 is wide-screen. The other five are
 - Use Wi-Fi the first time you open a bigger game. The browser can keep some of the data cached afterwards.
 - Turn on Do Not Disturb. A notification sliding down mid-throw in Knife Throw Frenzy is enough to make you tap at the wrong moment.
 - If a game freezes, reload the page. It is the quickest fix for any browser game.
-- Avoid private or incognito tabs if you want to keep progress, since they clear data when you close them. Signing in to a gamehotcc account keeps your XP, levels and badges.
+- Avoid private or incognito tabs if you want to keep progress, since they clear data when you close them. Signing in to a Gamehot account keeps your XP, levels and badges.
 
 ## 6 games that work well on a phone
 
@@ -194,7 +194,7 @@ Yes. Bunny Rush 3D runs on phones and computers with no download. Turn off batte
 
 ### Is my progress saved when I play on a phone?
 
-If you sign in with a free gamehotcc account, your XP, levels and badges are kept. Bunny Rush 3D also saves its progress to your gamehot.cc account. Avoid private tabs if you want to keep your data.
+If you sign in with a free Gamehot account, your XP, levels and badges are kept. Bunny Rush 3D also saves its progress to your gamehot.cc account. Avoid private tabs if you want to keep your data.
 
 ### Why does the game look tiny in the middle of the screen?
 

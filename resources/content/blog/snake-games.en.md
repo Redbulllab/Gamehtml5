@@ -10,7 +10,7 @@ categories: casual, arcade
 ---
 The snake game tips and tricks that matter most come down to space: in classic snake, hug the walls and fill the board in neat rows so your own tail never traps you; in arena snake, grow slowly in quiet areas, boost only when you can afford the length, and never turn across another snake's body without room to escape. Everything else is a variation on those two ideas.
 
-Below I go through both styles in detail, then show where to practise them on gamehotcc. Neon Snake Arena is a proper snake game, with glowing worms that eat pellets and grow. Longcat is a grid puzzle where a cat's body stretches behind it like the old Nokia snake. Snowball Rush IO and Crowd Rush 3D borrow the "grow bigger to get stronger" idea. All four are free, run in the browser and are played in portrait, so they suit a phone as well as a laptop.
+Below I go through both styles in detail, then show where to practise them on Gamehot. Neon Snake Arena is a proper snake game, with glowing worms that eat pellets and grow. Longcat is a grid puzzle where a cat's body stretches behind it like the old Nokia snake. Snowball Rush IO and Crowd Rush 3D borrow the "grow bigger to get stronger" idea. All four are free, run in the browser and are played in portrait, so they suit a phone as well as a laptop.
 
 {{games:neon-snake-arena,longcat,snowball-rush-io,crowd-rush-3d}}
 
@@ -174,7 +174,7 @@ Hug the walls, sweep the board in parallel rows, and keep an escape route before
 
 Plan a few moves ahead and avoid the middle of the board once you are long. In classic snake the tail moves along behind you, so following your own tail in a loop is safe as long as you keep moving.
 
-### Is there a Nokia-style snake game on gamehotcc?
+### Is there a Nokia-style snake game on Gamehot?
 
 There is no direct copy. Longcat is the closest in feel, since the cat's body fills the board behind it and you must avoid trapping yourself. For a snake that eats and grows, play Neon Snake Arena.
 

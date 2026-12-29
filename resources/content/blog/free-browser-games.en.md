@@ -8,7 +8,7 @@ cover: me-cung-loi-sao
 games: saltline, tidewright, kazehane, zuma-marble-blast, block-blast, water-sort-puzzle, classic-sudoku-pro, me-cung-loi-sao, defense-battle-td, blade-spin-survivor, dan-tho-huc-xe, apex-drift-3d, head-soccer, chess-game, chinese-chess-solo, two-player-party, fire-water-duo, lines98, gold-miner, life-restart-sim
 categories: 3d, puzzle, strategy, shooter, racing, sports, co, casual, platformer, story
 ---
-Free browser games with no download run inside a tab in Chrome, Edge, Firefox or Safari. You click, the level loads, and you play, with no installer and no 20 GB patch. These are 20 of them from the gamehotcc library, grouped by the kind of game they are. For each one you get how it plays, the controls on a computer and on a phone, and a few tips taken from the game itself, so you can tell whether it suits you before you click.
+Free browser games with no download run inside a tab in Chrome, Edge, Firefox or Safari. You click, the level loads, and you play, with no installer and no 20 GB patch. These are 20 of them from the Gamehot library, grouped by the kind of game they are. For each one you get how it plays, the controls on a computer and on a phone, and a few tips taken from the game itself, so you can tell whether it suits you before you click.
 
 All 20 are free and all of them have touch controls for phones. You can play as a guest. A free account is only needed if you want to keep your progress, XP, levels and badges.
 
@@ -279,7 +279,7 @@ Most lag in browser games comes from the computer doing too many things at once.
 
 ## Do you need an account?
 
-No. Every game on gamehotcc can be played without logging in. A free account saves progress, XP, levels and badges, and puts your name on the [leaderboards](page:leaderboard) for games that have one, such as Starcore Maze and Bunny Rush 3D.
+No. Every game on Gamehot can be played without logging in. A free account saves progress, XP, levels and badges, and puts your name on the [leaderboards](page:leaderboard) for games that have one, such as Starcore Maze and Bunny Rush 3D.
 
 ## FAQ
 

@@ -8,7 +8,7 @@ cover: chibi-3kingdoms
 games: chibi-3kingdoms, peach-garden-brawl, three-kingdoms-cmd, stickman-3kingdoms, idle-kingdoms-rpg, stickman-kingdom-clash
 categories: strategy
 ---
-Three Kingdom game strategy comes down to the same few questions in every game of this kind: which heroes you bring, where you put them, and when you spend your big moves. gamehotcc has five free Three Kingdoms games that run in the browser, and each asks those questions in a different way. Two use chibi heroes and ultimates, one is a three-lane battle where troops counter each other, one is a side-scrolling stickman campaign with Zhao Yun, and one is an idle RPG where your generals fight on their own.
+Three Kingdom game strategy comes down to the same few questions in every game of this kind: which heroes you bring, where you put them, and when you spend your big moves. Gamehot has five free Three Kingdoms games that run in the browser, and each asks those questions in a different way. Two use chibi heroes and ultimates, one is a three-lane battle where troops counter each other, one is a side-scrolling stickman campaign with Zhao Yun, and one is an idle RPG where your generals fight on their own.
 
 This guide covers what kind of strategy each game is, what you actually control, which heroes and battles appear, and the tactics that work. If you know the Romance of the Three Kingdoms or older Three Kingdoms games on PC, many of the stage names will be familiar.
 
@@ -200,7 +200,7 @@ Strategy:
 
 On a phone, the three portrait games (Peach Garden Brawl, Three Kingdoms Commander and Idle Kingdoms RPG) work one-handed. Turn the phone sideways for Chibi Three Kingdoms and Stickman Three Kingdoms. Stickman Three Kingdoms uses on-screen buttons, so a keyboard feels better.
 
-For more games like these, browse [strategy games](category:strategy) on gamehotcc. For other genres, the list of [20 free browser games with no download](post:free-browser-games) covers the best of the site.
+For more games like these, browse [strategy games](category:strategy) on Gamehot. For other genres, the list of [20 free browser games with no download](post:free-browser-games) covers the best of the site.
 
 ## FAQ
 

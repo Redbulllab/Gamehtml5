@@ -1,5 +1,5 @@
 /*
- * Service worker tối giản của gamehotcc (gamehot.cc).
+ * Service worker tối giản của Gamehot (gamehot.cc).
  * - Giúp website "cài đặt được" như ứng dụng (Android/Chrome).
  * - CHỈ xử lý điều hướng trang (mở trang mới): mất mạng => hiện /offline.html.
  * - KHÔNG lưu đệm trang, API, quảng cáo hay file game => nội dung luôn mới, quảng cáo không bị ảnh hưởng.

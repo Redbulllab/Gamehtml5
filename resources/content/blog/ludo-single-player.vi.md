@@ -8,7 +8,7 @@ cover: ludo-aero-chess
 games: ludo-aero-chess, power-ludo-chess, gomoku-ai-pro, chess-game, chinese-chess-solo
 categories: co
 ---
-Game cờ cá ngựa 1 người là cờ cá ngựa chơi với máy: bạn cầm một đội quân, các đội còn lại do máy điều khiển, và bạn có thể chơi bất cứ lúc nào mà không cần rủ ai. Trên gamehotcc có hai game như vậy, chơi miễn phí trên trình duyệt: Aeroplane Chess Ludo (cờ cá ngựa kiểu máy bay, tối đa bốn đội) và Power-Up Ludo (đấu tay đôi với một đội máy, có thêm thẻ sức mạnh).
+Game cờ cá ngựa 1 người là cờ cá ngựa chơi với máy: bạn cầm một đội quân, các đội còn lại do máy điều khiển, và bạn có thể chơi bất cứ lúc nào mà không cần rủ ai. Trên Gamehot có hai game như vậy, chơi miễn phí trên trình duyệt: Aeroplane Chess Ludo (cờ cá ngựa kiểu máy bay, tối đa bốn đội) và Power-Up Ludo (đấu tay đôi với một đội máy, có thêm thẻ sức mạnh).
 
 Cả hai giữ luật quen thuộc của cờ cá ngựa: gieo xúc xắc để ra quân, chạy hết một vòng bàn cờ, đá quân đối thủ về chuồng và phải gieo đúng số mới vào đích. Quân ở đây là máy bay thay vì ngựa, nhưng cách đi gần như y hệt. Bài này giải thích luật của từng game, các màn chơi và những mẹo giúp mình thắng máy đều hơn hẳn so với lúc mới chơi.
 
@@ -18,7 +18,7 @@ Cả hai giữ luật quen thuộc của cờ cá ngựa: gieo xúc xắc để 
 
 Ngoài đời, cờ cá ngựa cần ít nhất hai người. Bản online chơi một mình thì máy đóng vai những người còn lại. Bạn gieo xúc xắc, chọn quân để đi, rồi máy tự gieo và tự đi cho các đội kia. Một ván không cần ai ngồi cùng, và không phải chờ ghép trận.
 
-Cách bắt đầu ở hai game trên gamehotcc:
+Cách bắt đầu ở hai game trên Gamehot:
 
 1. Mở game, chọn màn đầu tiên (cả hai game đều có màn đầu tên First Flight).
 2. Bấm vào xúc xắc (hoặc nút Roll dice) để gieo.
@@ -180,7 +180,7 @@ Cờ cá ngựa nhiều may rủi hơn ba game kia, nên hợp khi bạn muốn 
 
 ### Game chơi cờ cá ngựa 1 người miễn phí ở đâu?
 
-Trên gamehotcc có Aeroplane Chess Ludo và Power-Up Ludo, cả hai miễn phí, chơi ngay trên trình duyệt máy tính hoặc điện thoại, không cần tải và không cần tài khoản.
+Trên Gamehot có Aeroplane Chess Ludo và Power-Up Ludo, cả hai miễn phí, chơi ngay trên trình duyệt máy tính hoặc điện thoại, không cần tải và không cần tài khoản.
 
 ### Cờ cá ngựa máy bay khác cờ cá ngựa thường thế nào?
 
@@ -192,7 +192,7 @@ Cách chơi gần giống: gieo xúc xắc ra quân, đi một vòng, đá quân
 
 ### Có game cờ cá ngựa 2 người chơi chung một máy không?
 
-Hai game cờ cá ngựa trên gamehotcc chỉ có đối thủ máy. Muốn hơn thua với bạn bè, hai người có thể lần lượt chơi cùng một màn rồi so kết quả.
+Hai game cờ cá ngựa trên Gamehot chỉ có đối thủ máy. Muốn hơn thua với bạn bè, hai người có thể lần lượt chơi cùng một màn rồi so kết quả.
 
 ### Làm sao thắng máy ở màn cuối?
 

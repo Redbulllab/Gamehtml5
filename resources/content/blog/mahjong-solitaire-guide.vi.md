@@ -10,7 +10,7 @@ categories: puzzle
 ---
 Cách chơi game mahjong (bản một người, hay gọi là mahjong solitaire hoặc mạt chược xếp hình) rất ngắn gọn: trên bàn có một đống quân mạt chược xếp chồng nhiều tầng, bạn tìm hai quân giống hệt nhau mà cả hai đều đang "tự do", bấm vào để gỡ chúng ra, và cứ thế cho tới khi bàn trống. Một quân được coi là tự do khi không có quân nào đè lên trên và còn trống ít nhất một bên, trái hoặc phải. Bàn trống là thắng. Hết cặp để gỡ mà bàn vẫn còn quân là bị kẹt.
 
-Nắm được luật đó là bạn chơi được ngay. Phần còn lại của bài giải thích mahjong game là gì, bộ quân gồm những gì, chọn cặp nào trước để không bị kẹt, rồi giới thiệu 6 game mahjong miễn phí trên gamehotcc. Một game theo đúng luật cổ điển, còn năm game kia đổi luật theo những cách khác nhau: gom ba quân vào khay, trượt cả hàng, hay ghép bộ như mạt chược thật. Tất cả chạy ngay trên trình duyệt, chơi được với tư cách khách.
+Nắm được luật đó là bạn chơi được ngay. Phần còn lại của bài giải thích mahjong game là gì, bộ quân gồm những gì, chọn cặp nào trước để không bị kẹt, rồi giới thiệu 6 game mahjong miễn phí trên Gamehot. Một game theo đúng luật cổ điển, còn năm game kia đổi luật theo những cách khác nhau: gom ba quân vào khay, trượt cả hàng, hay ghép bộ như mạt chược thật. Tất cả chạy ngay trên trình duyệt, chơi được với tư cách khách.
 
 {{games:vita-mahjong-pairs,3d-mahjong,mahjong-chill-sort,mahjong-pairs,mahjong-slide-pairs,mahjong-kong-pop}}
 
@@ -20,7 +20,7 @@ Mạt chược (mahjong) gốc là một trò chơi bốn người của Trung Q
 
 Bản một người này chỉ mượn bộ quân của mạt chược, còn luật thì khác hẳn. Bạn không cần biết luật mạt chược bốn người, không cần biết "ăn", "phỗng" hay "ù". Trò xếp quân một người xuất hiện trên máy tính từ những năm 1980 và sau đó có mặt trên gần như mọi hệ máy, từ Windows tới điện thoại.
 
-Trên gamehotcc, chữ "mahjong" trong tên game có thể là ba kiểu chơi:
+Trên Gamehot, chữ "mahjong" trong tên game có thể là ba kiểu chơi:
 
 - Ghép cặp cổ điển: tìm hai quân giống nhau đang tự do và gỡ ra. Đây là mahjong solitaire đúng nghĩa.
 - Gom ba vào khay: chọn quân vào một khay bảy ô, đủ ba quân giống nhau thì biến mất. Kiểu này giống game xếp ô "triple tile" hơn là mahjong cổ điển, chỉ dùng hình quân mạt chược.
@@ -39,7 +39,7 @@ Bạn không cần thuộc tên quân để chơi, chỉ cần nhận ra hai qu�
 
 Trong bộ tiêu chuẩn, mỗi quân số, quân Gió và quân Rồng có bốn bản giống nhau. Nếu một ván dùng đủ bộ như vậy, mỗi hình xuất hiện bốn lần và bạn gỡ hai cặp của nó. Chi tiết này sẽ dùng tới ở phần mẹo bên dưới.
 
-Các game trên gamehotcc không dùng y nguyên bộ quân chuẩn. Ví dụ Vita Mahjong Pairs dùng Đồng, Điều, Vạn từ 1 tới 9 cộng Gió và Rồng. 3D Physics Mahjong có thêm quân Hoa. Mahjong Chill Sort dùng chín mặt quân vẽ tay như Plum blossom, Red dragon, East wind và Lotus. Mắt bạn chỉ cần so hình và màu, không phải đọc chữ Hán.
+Các game trên Gamehot không dùng y nguyên bộ quân chuẩn. Ví dụ Vita Mahjong Pairs dùng Đồng, Điều, Vạn từ 1 tới 9 cộng Gió và Rồng. 3D Physics Mahjong có thêm quân Hoa. Mahjong Chill Sort dùng chín mặt quân vẽ tay như Plum blossom, Red dragon, East wind và Lotus. Mắt bạn chỉ cần so hình và màu, không phải đọc chữ Hán.
 
 ## Luật cơ bản của mahjong solitaire
 
@@ -74,7 +74,7 @@ Người mới hay thua vì một lý do: thấy cặp nào là gỡ cặp đó.
 - Để dành Shuffle cho lúc kẹt thật. Xáo sớm chỉ làm phí một lượt cứu.
 - Dùng Undo để thử. Nếu một nước làm bàn tệ đi, đi lại và thử cặp khác.
 
-## Các game mahjong miễn phí trên gamehotcc
+## Các game mahjong miễn phí trên Gamehot
 
 ### Vita Mahjong Pairs: mahjong solitaire cổ điển
 

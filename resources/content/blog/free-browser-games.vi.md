@@ -8,7 +8,7 @@ cover: me-cung-loi-sao
 games: saltline, tidewright, kazehane, zuma-marble-blast, block-blast, water-sort-puzzle, classic-sudoku-pro, me-cung-loi-sao, defense-battle-td, blade-spin-survivor, dan-tho-huc-xe, apex-drift-3d, head-soccer, chess-game, chinese-chess-solo, two-player-party, fire-water-duo, lines98, gold-miner, life-restart-sim
 categories: 3d, puzzle, strategy, shooter, racing, sports, co, casual, platformer, story
 ---
-Game online chơi trên trình duyệt là game chạy thẳng trong một tab của Chrome, Cốc Cốc, Edge, Firefox hay Safari. Bạn bấm vào là màn chơi hiện ra, không có file cài đặt, không phải chờ tải bản cập nhật vài chục GB. Bài này gom 20 game như vậy trên gamehotcc, chia theo kiểu chơi. Mỗi game có phần giới thiệu cách chơi, điều khiển trên máy tính và điện thoại, kèm vài mẹo lấy từ chính màn chơi, để bạn chọn đúng game hợp với mình trước khi bấm vào.
+Game online chơi trên trình duyệt là game chạy thẳng trong một tab của Chrome, Cốc Cốc, Edge, Firefox hay Safari. Bạn bấm vào là màn chơi hiện ra, không có file cài đặt, không phải chờ tải bản cập nhật vài chục GB. Bài này gom 20 game như vậy trên Gamehot, chia theo kiểu chơi. Mỗi game có phần giới thiệu cách chơi, điều khiển trên máy tính và điện thoại, kèm vài mẹo lấy từ chính màn chơi, để bạn chọn đúng game hợp với mình trước khi bấm vào.
 
 Cả 20 game đều miễn phí và đều có điều khiển cảm ứng cho điện thoại. Bạn chơi được ngay với tư cách khách. Nếu muốn lưu tiến độ, XP, cấp độ và huy hiệu thì tạo một tài khoản miễn phí.
 
@@ -279,7 +279,7 @@ Phần lớn trường hợp giật lag trên game trình duyệt đến từ m�
 
 ## Có cần tạo tài khoản không?
 
-Không bắt buộc. Mọi game trên gamehotcc đều chơi được ngay mà không đăng nhập. Tài khoản miễn phí dùng để lưu tiến độ, XP, cấp độ và huy hiệu, và để tên bạn hiện trên [bảng xếp hạng](page:leaderboard) của những game có bảng điểm như Mê Cung Lõi Sao hay Đàn Thỏ Húc Xe.
+Không bắt buộc. Mọi game trên Gamehot đều chơi được ngay mà không đăng nhập. Tài khoản miễn phí dùng để lưu tiến độ, XP, cấp độ và huy hiệu, và để tên bạn hiện trên [bảng xếp hạng](page:leaderboard) của những game có bảng điểm như Mê Cung Lõi Sao hay Đàn Thỏ Húc Xe.
 
 ## Câu hỏi thường gặp
 

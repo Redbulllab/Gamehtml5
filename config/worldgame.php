@@ -2,7 +2,7 @@
 
 /*
 |--------------------------------------------------------------------------
-| Cấu hình riêng của gamehotcc (gamehot.cc)
+| Cấu hình riêng của Gamehot (gamehot.cc)
 |--------------------------------------------------------------------------
 | Mọi giá trị phụ thuộc môi trường (tên miền, bí mật) đều đọc từ .env để
 | có thể đổi tên miền / chuyển sang S3-CDN mà không sửa code.
@@ -10,7 +10,7 @@
 
 return [
     // Cách viết khác của tên website (schema.org alternateName) để máy tìm kiếm hiểu là một thương hiệu
-    'alternate_names' => ['Gamehot', 'gamehot.cc'],
+    'alternate_names' => ['gamehotcc', 'gamehot.cc'],
 
     // Ngôn ngữ hỗ trợ. Ngôn ngữ ĐẦU TIÊN là mặc định (URL không có tiền tố): / = tiếng Anh,
     // các ngôn ngữ khác có tiền tố: /vi/...

@@ -10,7 +10,7 @@ categories: casual, puzzle
 ---
 The block puzzle tips and tricks that matter most are simple: keep the surface of your stack flat, never cover an empty hole, check the next piece before you place the current one, and leave a single column open so a long bar can clear four lines at once. On 8x8 boards where pieces don't fall, the equivalent rule is to look at all three pieces in the tray before placing any of them, and always keep room for the biggest shape.
 
-Everything below expands on those habits, first for classic falling-block games and then for the drag-and-drop 8x8 kind. Each section points to a free game on gamehotcc where you can practise the tip straight away: three falling-block games and three 8x8 block puzzles, all playable in the browser on desktop or mobile with no download.
+Everything below expands on those habits, first for classic falling-block games and then for the drag-and-drop 8x8 kind. Each section points to a free game on Gamehot where you can practise the tip straight away: three falling-block games and three 8x8 block puzzles, all playable in the browser on desktop or mobile with no download.
 
 {{games:tetris-classic-pro,tetris-desktop-pro,sand-tetris,tetris-blast-boom,block-blast,block-blast-master}}
 

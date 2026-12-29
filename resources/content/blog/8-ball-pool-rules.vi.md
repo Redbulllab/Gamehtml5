@@ -8,7 +8,7 @@ cover: billiards-3d-pro
 games: billiards-3d-pro, pool-2pg, billiards-trick-shot
 categories: sports
 ---
-Game bida 8 bi trên gamehotcc là chế độ Classic 8-Ball (bản tiếng Việt ghi "Bóng 8 cổ điển") trong [3D Billiards Pro](game:billiards-3d-pro): bạn phá khung 15 bi, nhận nhóm bi trơn hoặc bi sọc, đánh hết nhóm của mình rồi mới được đưa bi số 8 màu đen vào lỗ. Game miễn phí, chạy ngay trên trình duyệt, dùng chuột hoặc chạm màn hình, không cần tải gì.
+Game bida 8 bi trên Gamehot là chế độ Classic 8-Ball (bản tiếng Việt ghi "Bóng 8 cổ điển") trong [3D Billiards Pro](game:billiards-3d-pro): bạn phá khung 15 bi, nhận nhóm bi trơn hoặc bi sọc, đánh hết nhóm của mình rồi mới được đưa bi số 8 màu đen vào lỗ. Game miễn phí, chạy ngay trên trình duyệt, dùng chuột hoặc chạm màn hình, không cần tải gì.
 
 Luật bida lỗ 8 bi gói gọn trong vài ý. Bàn có 6 lỗ, 15 bi màu và 1 bi cái trắng. Bi 1 đến 7 là bi trơn, bi 9 đến 15 là bi sọc, bi 8 đứng một mình. Người phá bi xong, ai đưa được bi vào lỗ trước thì nhận nhóm đó. Bạn phải dọn sạch nhóm của mình rồi mới đánh bi 8, và người đưa bi 8 vào lỗ hợp lệ là người thắng. Đánh bi 8 vào lỗ sớm, hoặc để bi cái rơi theo bi 8, là thua ván.
 
@@ -200,7 +200,7 @@ Nếu đã quen bida, bạn có thể đổi gió sang bóng đá: bài [game b�
 
 ### Game bida 8 bi nào chơi được trên trình duyệt mà không cần tải?
 
-3D Billiards Pro trên gamehotcc có chế độ Classic 8-Ball với khung 15 bi đầy đủ. Bạn mở trang game là chơi được, không cần tải, không cần tài khoản. Tài khoản miễn phí chỉ dùng để lưu XP, cấp độ và huy hiệu.
+3D Billiards Pro trên Gamehot có chế độ Classic 8-Ball với khung 15 bi đầy đủ. Bạn mở trang game là chơi được, không cần tải, không cần tài khoản. Tài khoản miễn phí chỉ dùng để lưu XP, cấp độ và huy hiệu.
 
 ### Luật bida lỗ 8 bi: ai được đánh bi số 8?
 
