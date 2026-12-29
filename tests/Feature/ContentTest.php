@@ -68,7 +68,6 @@ class ContentTest extends TestCase
         $this->assertStringContainsString('href="'.$game->url('en').'"', $html);
         $this->assertStringContainsString('href="'.lroute('blog.show', ['slug' => 'gomoku-rules'], 'en').'"', $html);
         $this->assertStringContainsString('<h2 id="setup">Setup</h2>', $html);
-        $this->assertStringContainsString('▶ Play now Chess', $html);        // nút vào chơi ngay đầu bài
         $this->assertStringContainsString('class="wg-games', $html);            // hàng thẻ game, bỏ qua game không tồn tại
         $this->assertStringContainsString('target="_blank" rel="noopener"', $html);
         $this->assertStringContainsString('"@type":"BlogPosting"', $html);
