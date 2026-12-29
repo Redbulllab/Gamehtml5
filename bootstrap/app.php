@@ -44,6 +44,8 @@ return Application::configure(basePath: dirname(__DIR__))
             \App\Http\Middleware\AwardDailyLogin::class,
             \App\Http\Middleware\NoStoreHtml::class,
         ]);
+        // Đổi mật khẩu => đăng xuất các thiết bị khác
+        $middleware->authenticateSessions();
         // Đứng sau proxy/CDN: đọc config lúc chạy (xem App\Http\Middleware\TrustProxies)
         $middleware->replace(\Illuminate\Http\Middleware\TrustProxies::class, \App\Http\Middleware\TrustProxies::class);
         // Cookie đồng ý: JS cần đọc/ghi trực tiếp => không mã hóa

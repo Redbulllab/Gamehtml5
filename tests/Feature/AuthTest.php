@@ -12,6 +12,8 @@ use Laravel\Socialite\Contracts\Provider;
 use Laravel\Socialite\Facades\Socialite;
 use Laravel\Socialite\Two\User as SocialiteUser;
 use Mockery;
+use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\Hash;
 use Tests\TestCase;
 
 class AuthTest extends TestCase
@@ -153,6 +155,25 @@ class AuthTest extends TestCase
         $this->get(route('auth.social.callback', 'google'));
         $this->assertAuthenticatedAs($existing);
         $this->assertSame('g-2', $existing->fresh()->google_id);
+    }
+
+    public function test_linking_unverified_account_removes_previous_password(): void
+    {
+        $squatter = User::factory()->create(['email' => 'victim@gmail.com', 'email_verified_at' => null, 'password' => 'matkhau123']);
+        $this->post(route('login'), ['email' => 'victim@gmail.com', 'password' => 'matkhau123']);
+        $this->get(route('account.edit'))->assertOk();
+        $oldSession = session()->all();
+        Auth::logoutCurrentDevice();
+        session()->flush();
+
+        $this->fakeSocial('google', 'g-9', 'victim@gmail.com', verified: true);
+        $this->get(route('auth.social.callback', 'google'));
+        $this->assertFalse(Hash::check('matkhau123', $squatter->fresh()->password));
+
+        // Phiên cũ của người đăng ký trước bị đăng xuất
+        Auth::forgetGuards();
+        $this->flushSession();
+        $this->withSession($oldSession)->get(route('account.edit'))->assertRedirect(route('login'));
     }
 
     public function test_facebook_login_creates_and_links_accounts(): void

@@ -7,6 +7,7 @@ use App\Models\User;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Str;
 use Laravel\Socialite\Contracts\User as SocialUser;
 use Laravel\Socialite\Facades\Socialite;
 use Symfony\Component\HttpFoundation\RedirectResponse as SymfonyRedirect;
@@ -62,6 +63,11 @@ class SocialLoginController extends Controller
                 // Chỉ liên kết vào tài khoản sẵn có khi nhà cung cấp xác nhận email => tránh chiếm tài khoản
                 if (! $emailVerified) {
                     return $this->fail(__('Email này đã có tài khoản. Hãy đăng nhập bằng mật khẩu.'));
+                }
+                // Chưa xác minh email => có thể người khác đăng ký trước: bỏ mật khẩu, phiên và liên kết cũ.
+                // Mật khẩu ngẫu nhiên (không để null) để AuthenticateSession đăng xuất phiên đang mở.
+                if (! $existing->hasVerifiedEmail()) {
+                    $existing->forceFill(['password' => Str::random(40), 'remember_token' => null, 'google_id' => null, 'facebook_id' => null]);
                 }
                 $existing->forceFill([$column => $social->getId()]);
                 $existing->email_verified_at ??= now();
