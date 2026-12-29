@@ -253,3 +253,6 @@ Theo mình là các thế cuối của Classic Sudoku Pro, vì chỉ được sa
 ### Có cần tài khoản để chơi không?
 
 Không. Bạn chơi được ngay với tư cách khách. Tài khoản miễn phí chỉ dùng để lưu XP, cấp độ và huy hiệu.
+
+Đọc tiếp: [Game trí nhớ và logic cho người lớn: 8 game chơi trên web](post:memory-brain-games).
+

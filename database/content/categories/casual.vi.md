@@ -35,7 +35,7 @@ Xem thêm gợi ý [game chơi nhanh giờ giải lao](post:quick-games-for-brea
 
 ## Khám phá thêm thể loại
 
-Thích động não? Vào [game giải đố](category:puzzle). Muốn thử phản xạ? Chơi [game arcade](category:arcade). Mê cờ? Ghé [game cờ & bài](category:board).
+Thích động não? Vào [game giải đố](category:puzzle). Muốn thử phản xạ? Chơi [game arcade](category:arcade). Mê cờ? Ghé [game cờ & bài](category:co).
 
 <!-- faq -->
 ### Game giải trí ở đây có miễn phí không?

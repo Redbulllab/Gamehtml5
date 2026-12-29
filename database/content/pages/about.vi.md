@@ -11,7 +11,7 @@ Gamehot ra đời vì chúng tôi mê cái cảm giác "thêm một ván nữa t
 
 ## Có những game gì
 
-Kho game gồm [hành động](category:action), [bắn súng](category:shooting), [game 3D](category:3d), [giải đố](category:puzzle), [đua xe](category:racing), [thể thao](category:sports), [chiến thuật](category:strategy) và các trò [cờ & bài](category:board) quen thuộc như cờ vua, cờ caro, cờ cá ngựa. Game mới được ra mắt đều đặn: xem mục [game mới](page:new) hoặc những trò mọi người đang mê ở mục [chơi nhiều](page:popular).
+Kho game gồm [hành động](category:action), [bắn súng](category:shooter), [game 3D](category:3d), [giải đố](category:puzzle), [đua xe](category:racing), [thể thao](category:sports), [chiến thuật](category:strategy) và các trò [cờ & bài](category:co) quen thuộc như cờ vua, cờ caro, cờ cá ngựa. Game mới được ra mắt đều đặn: xem mục [game mới](page:new) hoặc những trò mọi người đang mê ở mục [chơi nhiều](page:popular).
 
 {{games:dem-zombie,thung-lung-keo,co-vua,lan-bi-me-cung}}
 

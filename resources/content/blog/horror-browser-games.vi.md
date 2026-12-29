@@ -214,3 +214,8 @@ Theo những gì mình thấy khi chơi thử, không. Đồ họa đều theo k
 ### Game kinh dị nào chơi được lâu nhất?
 
 Necrofort, nhờ ba lớp nhân vật, mười khu, ba mức đe dọa, chế độ Endless, Daily run và nâng cấp vĩnh viễn trong Research. Dead Again cũng có chế độ Endless Night cho những ai muốn trụ càng lâu càng tốt.
+
+Đọc tiếp: [Hội Đèn Sinh Tồn: cách vượt 6 vòng thử thách](post:lantern-trials-guide).
+
+Đọc tiếp: [Game phiêu lưu nhỏ trên trình duyệt: khám phá và cốt truyện](post:adventure-games).
+

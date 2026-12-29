@@ -44,7 +44,7 @@ Standard rules apply: a foul gives your opponent ball in hand, and potting the 8
 
 ## Related categories
 
-Big Head Kickoff is also one of our [arcade games](category:arcade), and Spin Rally Arena sits with the [3D games](category:3d). If you enjoy competitive thinking, try the [board and card games](category:board) or the [strategy games](category:strategy).
+Big Head Kickoff is also one of our [arcade games](category:arcade), and Spin Rally Arena sits with the [3D games](category:3d). If you enjoy competitive thinking, try the [board and card games](category:co) or the [strategy games](category:strategy).
 
 <!-- faq -->
 ### Are these sports games free?

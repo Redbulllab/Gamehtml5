@@ -1,50 +1,57 @@
 ---
-intro: Free strategy games online you can play in your browser, no download: real-time card battles, a bite-sized RTS and a merge auto battler. Outthink the AI on PC or mobile.
+intro: Free strategy games online in your browser, with tower defense, lane battles, castle capture and turn-based tactics. Play on computer or phone.
 ---
-## Free strategy games online: play in your browser, no download
+## Free strategy games online: pick your kind of planning
 
-Strategy games reward the player who thinks one step ahead. Instead of fast fingers, you win with good decisions: which troop to send, when to spend gold, where to place your heroes. Every strategy game on Gamehot is free, runs right in your browser on PC and mobile, and needs no download or install.
+If you like to think at your own pace, go turn-based. Tower defense suits people who enjoy setting a trap and watching it work. Real-time games keep you giving orders. All of them run in the browser with nothing to download.
 
-Each game is designed to fit a short session. A card battle lasts three minutes, an auto battler run takes about 10 to 15 minutes, and a real-time strategy level can be finished on a lunch break. Create a free account to keep your progress and compare scores on the [leaderboards](page:leaderboard).
+Every game here is split into separate stages or battles, so you can finish one and stop. Whichever you pick, watch what the enemy does before you commit. A rushed tower, lane or unit is the usual way to lose, and a retry with a different setup often fixes it.
 
-## Our strategy games
+{{games:tower-defense-heroes,village-guard-td,war-master,heroes-tactics-war}}
 
-### Castle Clash Cards
-[Castle Clash Cards](game:dai-chien-lau-dai) is a real-time card strategy game. Drag troops, spells and buildings onto the field, spend energy that refills over time, and topple the enemy watchtowers in three minutes. There are 30 cards, including 4 legendary heroes, 6 arenas to climb and 6 AI rivals with their own decks. The final minute gives double energy, so matches are often decided at the very end.
+## Strategy games to try
 
-### Tiny Empires
-[Tiny Empires](game:de-che-ti-hon) is a bite-sized real-time strategy game. Send villagers to chop wood, mine gold and farm rice, build houses to support a bigger army, then train 8 unit types that counter each other. Advance through 3 ages, defend with walls and watchtowers, and play a 10-level campaign or skirmish against 1 to 3 AI rivals under fog of war.
+### Hero tower defense
+[Tower Defense Heroes](game:tower-defense-heroes) has you place heroes on marked sites and train them along different paths. Put your first hero at a bend, and specialise it before spreading gold across weak upgrades.
 
-### Merge Battle Tactics
-[Merge Battle Tactics](game:ghep-quan-tu-dau) is an auto battler. Buy heroes from the shop, merge three identical ones into a stronger ★★ hero, set your formation and watch the team fight on its own. With 40 heroes across 8 traits, a boss every 5 rounds and gold interest to manage, the goal is to survive all 20 rounds.
+### Village defense
+[Village Guard TD](game:village-guard-td) gives you a fast arrow tower and a slower stone tower with splash damage, plus barricades and reinforcements. Use stone against crowds and arrows against armoured raiders.
 
-## How to play on PC and mobile
+### Three Kingdoms lanes
+In [Three Kingdoms Commander](game:three-kingdoms-cmd) you choose one of three lanes and spend command to send troops at the enemy gate. See what arrives before you answer it, and keep some command back.
 
-All three games are built for both mouse and touch. In Castle Clash Cards you drag a card onto your half of the field, or press 1 to 4 and click. Tiny Empires uses classic RTS controls on PC: click to select, drag to box-select, right-click to command, and Ctrl plus a number to save a group. On mobile you tap to select and tap a target to give orders, with pinch to zoom. In Merge Battle Tactics you tap shop cards and drag heroes onto the board.
+### Castle capture
+[War Master](game:war-master) runs in real time: tap your castle, then a connected one to send soldiers. Take neutral Outposts early for faster growth. Bastions are armoured and need a large force.
 
-## Strategy tips that work
+### Hex tactics
+[Heroes Tactics War](game:heroes-tactics-war) is turn-based, with paladins, griffins and spellcasters over ten battles. Ward tiles cut incoming damage, so claim them. Send griffins after isolated enemy casters.
 
-1. **Counter, don't copy.** In Castle Clash Cards, ground troops cannot hit flyers and an Arrow Shower wipes out swarms. In Tiny Empires, spears beat riders, riders beat archers and archers beat swords.
-2. **Economy first.** In Tiny Empires, keep villagers busy and build houses before you run out of room. An idle villager is wasted resources.
-3. **Save gold for interest.** In Merge Battle Tactics, holding gold earns interest, so do not spend every coin every round unless you need to stabilise.
-4. **Defend before you attack.** Letting the AI overcommit and then counter-pushing is often stronger than an early all-in.
+### Island squad
+[Tiny War Commander](game:tiny-war-commander) lets you drag your commander while the squad follows and fights. Collect the gold crates before attacking a flag, and keep the commander behind the line near tanks.
 
-## Related categories
+### Backyard artillery
+[Cats vs Dogs Siege](game:cats-vs-dogs-td) is an aiming duel. Hold to charge, release to throw, and read the wind arrow every time. About two thirds power is a good first guess.
 
-Thinking games live in our [puzzle games](category:puzzle) too, and chess, gomoku and ludo players will feel at home in [board games](category:board). For a lesson in reading the board, see our [gomoku strategy guide](post:gomoku-strategy) or learn [how to play chess](post:how-to-play-chess).
+## Controls on computer and phone
+
+Most of these need only clicks or taps. Tiny War Commander uses mouse drag or movement keys on a computer and touch drag on a phone. Village Guard TD adds B or S to build and Esc to pause. War Master also works with arrow keys and Enter.
+
+## Related categories and reading
+
+For more head work, see [chess and board games](category:co) or [puzzle games](category:puzzle). You can also read about [tower defense games](post:tower-defense-games), [tower defense tips](post:tower-defense-tips) and [chibi Three Kingdoms games](post:three-kingdoms-chibi).
 
 <!-- faq -->
 ### Are these strategy games free?
-Yes. All our strategy games are free to play in the browser and supported by ads. Chests in Castle Clash Cards open as you battle, with no countdown timers to wait for.
+Yes. They are free to play and the site is supported by ads.
 
-### Do I need to download or install anything?
-No. Each game runs in a modern browser on PC, laptop, tablet or phone.
+### Which one is easiest to learn?
+Try Cats vs Dogs Siege, where you charge a throw, read the wind and release. For tower defense, start with Village Guard TD, which has only two tower types.
 
-### Can I play strategy games on mobile?
-Yes. All three games support touch: drag and drop cards, tap to command units and pinch to zoom the map.
+### Is there one without time pressure?
+Heroes Tactics War is turn-based, so you can take as long as you like on each move.
 
-### Can I play against friends?
-These strategy games are played against AI opponents. You can compare your results with other players through the leaderboards.
+### Can I play on my phone?
+Yes, all seven games above have touch controls.
 
-### Which strategy game is best for beginners?
-Merge Battle Tactics is the gentlest start, because battles play out automatically and you focus only on buying, merging and positioning heroes.
+### Is my progress saved?
+A free account keeps your progress, XP, levels and badges. You can also play as a guest.

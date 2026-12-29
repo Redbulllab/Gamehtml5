@@ -248,3 +248,6 @@ Dream Kitchen Chef lưu tiến độ trong trình duyệt, nên các ca đã m�
 ### Chơi game nấu ăn trên điện thoại có khó không?
 
 Không khó. Các game đều hỗ trợ cảm ứng: chạm nguyên liệu, chạm khách, kéo khay hoặc kéo bánh. My Burger Bistro dùng cần điều khiển ảo, kéo ở đâu trên màn hình cũng được. Các game màn hình dọc như Master Chef Bistro, Kitty Snack Shop và Merge Bakery cầm một tay khá vừa.
+
+Đọc tiếp: [Game kinh doanh trên trình duyệt: 8 game quản lý cửa hàng](post:tycoon-games).
+

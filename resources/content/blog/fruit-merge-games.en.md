@@ -205,3 +205,8 @@ Yes. All eight are portrait games with tap and drag controls, and they run in a 
 ### Do I need an account?
 
 No. You can play as a guest. A free account only keeps your XP, levels and badges.
+
+Read next: [Merge vs match-3 vs block puzzle: which one suits you?](post:merge-match-block).
+
+Read next: [Gentle games for kids: 7 browser picks for parents](post:kids-friendly-games).
+

@@ -221,3 +221,6 @@ Lọt bi cái là lỗi. Bạn mất lượt và đối thủ thường được
 ### Bi trơn và bi sọc, nhóm nào dễ hơn?
 
 Hai nhóm ngang nhau về luật. Nhóm dễ hơn là nhóm có nhiều bi nằm thoáng, ít bi dính cụm hoặc sát băng sau cú phá. Vì vậy nếu được chọn, hãy nhìn cả bàn trước khi quyết định.
+
+Đọc tiếp: [Cách ngắm cú bật băng bida: góc tới, lực và xoáy](post:billiards-bank-shots).
+

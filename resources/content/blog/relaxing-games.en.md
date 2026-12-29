@@ -247,3 +247,8 @@ Kitty Fishing Bay and Blossom Garden Sim have cute art, simple rules and no viol
 ### Do I need an account?
 
 No. A free account only saves your XP, levels and badges.
+
+Read next: [Five minute games for a short break at work or school](post:five-minute-games).
+
+Read next: [Gentle games for kids: 7 browser picks for parents](post:kids-friendly-games).
+

@@ -306,3 +306,8 @@ Start with the 2D games: Lines 98, Gold Miner Classic, Classic Sudoku Pro, Block
 ### Will I lose my progress when I close the tab?
 
 If you want to keep XP, levels and badges when you switch devices or clear your browser data, sign in with a free account. Your progress is then tied to the account rather than to one browser.
+
+Read next: [Are free browser games safe? Data use and fake buttons](post:browser-games-safety).
+
+Read next: [3D games for an old laptop or phone, plus lag fixes](post:low-spec-3d-games).
+

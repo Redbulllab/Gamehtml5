@@ -170,3 +170,6 @@ Tạo nước đôi: một nước đi tạo hai mối đe dọa cùng lúc, nh�
 ### Chơi trên điện thoại được không?
 
 Được. Chạm vào giao điểm trống để đặt quân. Game miễn phí và chơi ngay trên trình duyệt.
+
+Đọc tiếp: [Chơi cờ với máy: cờ vua, cờ tướng, caro, cờ cá ngựa](post:board-games-vs-ai).
+

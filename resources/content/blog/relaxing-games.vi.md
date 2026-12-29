@@ -247,3 +247,8 @@ Kitty Fishing Bay và Blossom Garden Sim có hình ảnh dễ thương và luậ
 ### Có phải tạo tài khoản để chơi không?
 
 Không. Tài khoản miễn phí chỉ để lưu XP, cấp độ và huy hiệu.
+
+Đọc tiếp: [Game chơi 5 phút giờ nghỉ: ván ngắn, dễ dừng giữa chừng](post:five-minute-games).
+
+Đọc tiếp: [Game nhẹ nhàng cho bé: 7 game bố mẹ chọn được, không cần cài](post:kids-friendly-games).
+

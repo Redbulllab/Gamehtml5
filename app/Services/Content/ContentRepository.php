@@ -157,6 +157,8 @@ class ContentRepository
             $html = preg_replace_callback('#<a href="'.$blog.'/([a-z0-9-]+)">(.*?)</a>#s',
                 fn ($m) => $this->post($m[1]) ? $m[0] : $m[2], $html);
         }
+        // Dòng "Đọc tiếp" trỏ tới bài chưa đăng => ẩn cả dòng, tới ngày tự hiện
+        $html = preg_replace('#<p>(?:Đọc tiếp|Read next): (?:(?!<a |</p>).)*</p>\s*#su', '', $html);
 
         if (! preg_match_all('/<!--wg-games:([a-z0-9,-]+)-->/', $html, $m)) {
             return $html;

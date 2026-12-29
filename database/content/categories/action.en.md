@@ -35,7 +35,7 @@ Sign in with a free account to save progress, earn XP and badges, and compare sc
 
 ## Explore more
 
-Love aiming? Head to our [shooting games](category:shooting). Want big 3D worlds? Browse the [3D games](category:3d). For short, score-chasing sessions, try the [arcade games](category:arcade). And if you want a guided tour of our shooters, read our [guide to free shooting games online](post:shooting-games-online) or check which titles run best in our [3D browser games roundup](post:3d-browser-games).
+Love aiming? Head to our [shooting games](category:shooter). Want big 3D worlds? Browse the [3D games](category:3d). For short, score-chasing sessions, try the [arcade games](category:arcade). And if you want a guided tour of our shooters, read our [guide to free shooting games online](post:shooting-games-online) or check which titles run best in our [3D browser games roundup](post:3d-browser-games).
 
 <!-- faq -->
 ### Are these action games really free?

@@ -200,3 +200,6 @@ Hồ tím xuất hiện từ màn 4 (Violet Fault) và làm hại cả hai nhân
 ### Có cần tài khoản để chơi không?
 
 Không. Bấm vào game là chơi được ngay với tư cách khách. Tài khoản miễn phí chỉ cần khi bạn muốn lưu XP, cấp độ và huy hiệu.
+
+Đọc tiếp: [Game đi cảnh 2D online: từ dễ tới khó, chơi trên web](post:platformer-games).
+

@@ -227,3 +227,6 @@ Yes. All five have touch controls and run in a mobile browser. Portrait games ar
 ### Do I need an account?
 
 No. You can play as a guest right away. A free account only keeps your XP, levels and badges.
+
+Read next: [Tower defense games online with no download: 8 to try](post:tower-defense-games).
+

@@ -173,7 +173,7 @@ Người mới hoàn toàn: Vita Mahjong Pairs. Muốn thư giãn không áp l�
 
 ## Thêm game giải đố để luyện mắt
 
-Nếu thích kiểu tìm hai quân giống nhau, bạn sẽ hợp với [game nối thú cổ điển](post:onet-connect-classic), nơi hai ô giống nhau phải nối được bằng một đường gấp khúc không quá hai lần. Muốn luyện mắt theo hướng khác, thử [game tìm điểm khác nhau giữa 2 bức tranh khó](post:spot-the-difference-hard). Còn danh sách đầy đủ các thể loại trí tuệ nằm trong bài [game giải đố online miễn phí](post:puzzle-games) và mục [game giải đố](category:puzzle).
+Nếu thích kiểu tìm hai quân giống nhau, bạn sẽ hợp với [game nối thú cổ điển](post:onet-connect-classic), nơi hai ô giống nhau phải nối được bằng một đường gấp khúc không quá hai lần. Muốn luyện mắt theo hướng khác, thử [game tìm điểm khác nhau giữa 2 bức tranh khó](game:spot-diff-92). Còn danh sách đầy đủ các thể loại trí tuệ nằm trong bài [game giải đố online miễn phí](post:puzzle-games) và mục [game giải đố](category:puzzle).
 
 ## Câu hỏi thường gặp
 

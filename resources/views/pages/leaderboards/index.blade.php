@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', __('Bảng xếp hạng'))
-@section('description', __('Bảng xếp hạng người chơi và kỷ lục từng game trên :site.', ['site' => config('app.name')]))
+@section('description', __('Bảng xếp hạng tuần và kỷ lục từng game trên :site. Đăng ký tài khoản miễn phí, chơi game có tính điểm để ghi tên mình lên bảng.', ['site' => config('app.name')]))
 
 @section('content')
     <header class="mb-6 flex flex-wrap items-center justify-between gap-x-5 gap-y-2">
@@ -11,6 +11,7 @@
             {{ $week->format('d/m') }} – {{ $week->addDays(6)->format('d/m/Y') }}
         </span>
     </header>
+    <p class="mb-6 text-sm text-slate-400">{{ __('Bảng xếp hạng tuần và kỷ lục từng game trên :site. Đăng ký tài khoản miễn phí, chơi game có tính điểm để ghi tên mình lên bảng.', ['site' => config('app.name')]) }}</p>
     <section>
         <h2 class="mb-3 text-lg font-bold">{{ __('Chơi nhiều nhất tuần này') }}</h2>
         <ol class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,16rem),1fr))] gap-4">

@@ -271,3 +271,8 @@ Happy Village Life và Grandma's Bay Tycoon. Cả hai xoay quanh việc trồng 
 ### Game nào hợp với người thích làm giàu?
 
 Earn 100 Million nếu bạn thích buôn bán và đầu tư theo giá thị trường, CEO Comeback Sim nếu bạn thích leo chức với mục tiêu tài sản một tỷ đô.
+
+Đọc tiếp: [Game kinh doanh trên trình duyệt: 8 game quản lý cửa hàng](post:tycoon-games).
+
+Đọc tiếp: [Game phiêu lưu nhỏ trên trình duyệt: khám phá và cốt truyện](post:adventure-games).
+

@@ -197,3 +197,6 @@ Hai game cờ cá ngựa trên Gamehot chỉ có đối thủ máy. Muốn hơn 
 ### Làm sao thắng máy ở màn cuối?
 
 Ở Grand Finale của Aeroplane Chess Ludo, đội máy đã gần nhà từ đầu, nên hãy ưu tiên đá quân thay vì chạy nhanh, và đỗ ở ô an toàn khi bị bám đuôi. Ở Ace Squadron của Power-Up Ludo, giữ Shield cho quân đã đi xa nhất và đếm số chính xác khi gần ô H.
+
+Đọc tiếp: [Chơi cờ với máy: cờ vua, cờ tướng, caro, cờ cá ngựa](post:board-games-vs-ai).
+

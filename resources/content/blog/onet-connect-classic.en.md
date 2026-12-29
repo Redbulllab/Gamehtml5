@@ -202,7 +202,7 @@ On the big boards, such as Golden Harvest in Fruit Link Match with eight columns
 - Planning a few moves ahead: Mahjong Slide & Pair.
 - Traditional layered mahjong: Vita Mahjong Pairs.
 
-If you enjoy puzzles that train your eyes, the roundup of [puzzle games](post:puzzle-games) has more. For something lighter with fruit, see the [fruit merge games](post:fruit-merge-games) guide, and for a harder test of observation, try the [hard spot the difference games](post:spot-the-difference-hard). You can also browse the full [puzzle category](category:puzzle).
+If you enjoy puzzles that train your eyes, the roundup of [puzzle games](post:puzzle-games) has more. For something lighter with fruit, see the [fruit merge games](post:fruit-merge-games) guide, and for a harder test of observation, try the [hard spot the difference games](game:spot-diff-92). You can also browse the full [puzzle category](category:puzzle).
 
 ## FAQ
 

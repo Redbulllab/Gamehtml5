@@ -51,6 +51,17 @@
             · <span>{{ __(':n phút đọc', ['n' => $post->readingMinutes()]) }}</span>
         </div>
 
+        {{-- Vào chơi luôn, không bắt đọc hết bài --}}
+        @php $play = $games->whereIn('slug', $post->list('games'))->take(5); @endphp
+        @if ($play->isNotEmpty())
+            <div class="mt-4 flex flex-wrap items-center gap-2">
+                <a href="{{ $play->first()->url() }}" class="rounded-full bg-brand-500 px-5 py-2.5 font-bold hover:bg-brand-600">▶ {{ __('Chơi ngay') }} {{ $play->first()->name }}</a>
+                @foreach ($play->skip(1) as $game)
+                    <a href="{{ $game->url() }}" class="rounded-full bg-ink-800 px-3 py-1.5 text-sm text-slate-300 ring-1 ring-white/10 hover:text-brand-400">{{ $game->name }}</a>
+                @endforeach
+            </div>
+        @endif
+
         @if ($cover)
             <img src="{{ $cover }}" alt="{{ $post->title() }}" class="mt-6 aspect-video w-full rounded-2xl object-cover shadow-lg ring-1 ring-white/5">
         @endif

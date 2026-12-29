@@ -44,7 +44,7 @@ Luật quen thuộc: phạm lỗi thì đối thủ được bi tự do, bi 8 r�
 
 ## Danh mục liên quan
 
-Bóng Đá Đầu To cũng thuộc [game arcade](category:arcade), còn Bóng Bàn Tốc Độ nằm trong [game 3D](category:3d). Thích đấu trí thì thử [game cờ & bài](category:board) hoặc [game chiến thuật](category:strategy).
+Bóng Đá Đầu To cũng thuộc [game arcade](category:arcade), còn Bóng Bàn Tốc Độ nằm trong [game 3D](category:3d). Thích đấu trí thì thử [game cờ & bài](category:co) hoặc [game chiến thuật](category:strategy).
 
 <!-- faq -->
 ### Game thể thao ở đây có miễn phí không?

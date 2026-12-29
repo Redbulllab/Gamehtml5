@@ -199,3 +199,6 @@ In Head Soccer 2022 the match goes to overtime. In Soccer Blitz 2D overtime is a
 ### Do I need an account?
 
 No. Click a game and play right away as a guest. A free account is only needed to keep your XP, levels and badges.
+
+Read next: [Quick sports games online: soccer, billiards, golf and more](post:quick-sports-games).
+

@@ -266,3 +266,8 @@ Earn 100 Million if you like trading against market prices, or CEO Comeback Sim 
 ### Which ones are the most relaxing?
 
 Happy Village Life and Grandma's Bay Tycoon. Both are about growing food, cooking and delivering orders to friendly neighbours.
+
+Read next: [Browser tycoon games: 8 shop and business games to run](post:tycoon-games).
+
+Read next: [Small adventure games with exploration and story to play](post:adventure-games).
+

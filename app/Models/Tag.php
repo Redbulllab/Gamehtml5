@@ -15,6 +15,9 @@ class Tag extends Model
     /** Tag có ít game hơn số này: trang mỏng => noindex, không đưa vào sitemap */
     public const MIN_INDEXABLE_GAMES = 3;
 
+    /** Tag gắn cho gần như mọi game: trang trùng lặp, không giúp người tìm => noindex */
+    public const NOINDEX_SLUGS = ['high-score', 'touch', 'single-player'];
+
     protected $fillable = ['slug', 'name'];
 
     protected static function booted(): void

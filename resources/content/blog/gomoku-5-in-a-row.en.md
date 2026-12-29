@@ -161,3 +161,6 @@ Block every open three and every four immediately, and when you block, choose th
 ### Can I play gomoku against the computer for free?
 
 Yes. Gomoku AI Pro is free, runs in the browser with an offline AI, and works with a mouse or touch.
+
+Read next: [Board games vs computer: chess, xiangqi, gomoku and ludo](post:board-games-vs-ai).
+

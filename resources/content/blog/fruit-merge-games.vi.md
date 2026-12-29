@@ -208,3 +208,8 @@ Number Stack Merge có chế độ Endless Garden không có mục tiêu. Các g
 ### Có cần tài khoản không?
 
 Không. Bạn chơi ngay với tư cách khách. Tài khoản miễn phí chỉ dùng để lưu XP, cấp độ và huy hiệu.
+
+Đọc tiếp: [Game ghép đồ, xếp 3 hay xếp khối: kiểu nào hợp với anh em?](post:merge-match-block).
+
+Đọc tiếp: [Game nhẹ nhàng cho bé: 7 game bố mẹ chọn được, không cần cài](post:kids-friendly-games).
+

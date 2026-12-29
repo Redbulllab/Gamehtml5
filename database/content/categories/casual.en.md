@@ -35,7 +35,7 @@ For more ideas, read our guide to [quick games for a short break](post:quick-gam
 
 ## Explore more categories
 
-Like brain teasers? Head to [puzzle games](category:puzzle). Want quick reflex challenges? Try our [arcade games](category:arcade). Love the feel of a classic table game? Our [board games](category:board) are waiting too.
+Like brain teasers? Head to [puzzle games](category:puzzle). Want quick reflex challenges? Try our [arcade games](category:arcade). Love the feel of a classic table game? Our [board games](category:co) are waiting too.
 
 <!-- faq -->
 ### Are these casual games really free?

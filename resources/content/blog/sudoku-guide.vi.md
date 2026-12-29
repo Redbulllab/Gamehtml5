@@ -198,3 +198,6 @@ Không. Mở game là chơi được ngay với tư cách khách, trên máy tí
 ### Dùng gợi ý có bị trừ điểm không?
 
 Khi mình dùng một lượt gợi ý, điểm giữ nguyên, không cộng không trừ, và số lượt gợi ý giảm từ 3 xuống 2. Bạn chỉ mất cơ hội nhận điểm cho ô đó.
+
+Đọc tiếp: [Game trí nhớ và logic cho người lớn: 8 game chơi trên web](post:memory-brain-games).
+

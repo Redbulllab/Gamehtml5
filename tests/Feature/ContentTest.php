@@ -68,6 +68,7 @@ class ContentTest extends TestCase
         $this->assertStringContainsString('href="'.$game->url('en').'"', $html);
         $this->assertStringContainsString('href="'.lroute('blog.show', ['slug' => 'gomoku-rules'], 'en').'"', $html);
         $this->assertStringContainsString('<h2 id="setup">Setup</h2>', $html);
+        $this->assertStringContainsString('▶ Play now Chess', $html);        // nút vào chơi ngay đầu bài
         $this->assertStringContainsString('class="wg-games', $html);            // hàng thẻ game, bỏ qua game không tồn tại
         $this->assertStringContainsString('target="_blank" rel="noopener"', $html);
         $this->assertStringContainsString('"@type":"BlogPosting"', $html);
@@ -156,6 +157,9 @@ class ContentTest extends TestCase
         $content = app(ContentRepository::class);
         $html = $content->markdown('categories', 'sports', '[Rules](post:future)')->html;
         $this->assertSame('<p>Rules</p>', $content->expand($html));
+
+        $next = $content->markdown('categories', 'sports', "Read next: [Later](post:future).\n\nEnd.")->html;
+        $this->assertSame('<p>End.</p>', trim($content->expand($next)));
 
         $this->travelTo(now()->setDate(2099, 1, 2));
         $this->assertStringContainsString('href="'.url('/blog/future-post').'"', $content->expand($html));

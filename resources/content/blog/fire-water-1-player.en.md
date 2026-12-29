@@ -193,3 +193,6 @@ Violet pools appear from room 4, Violet Fault, and hurt both heroes. Fire and Wa
 ### Do I need an account to play?
 
 No. Click the game and play straight away as a guest. A free account is only needed if you want to keep your XP, levels and badges.
+
+Read next: [2D platformer games online: easy ones to precise ones](post:platformer-games).
+

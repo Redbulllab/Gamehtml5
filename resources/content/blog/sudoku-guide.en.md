@@ -187,3 +187,6 @@ Three hints per puzzle, and three mistakes end the puzzle. When I used a hint th
 ### Do I need an account to play?
 
 No. Classic Sudoku Pro runs in the browser on desktop and mobile and you can play as a guest. A free account saves XP, levels and badges.
+
+Read next: [Memory and logic games for adults: 8 to play in your browser](post:memory-brain-games).
+

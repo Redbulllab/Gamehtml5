@@ -232,3 +232,6 @@ Yes. Dream Kitchen Chef uses 1 to 3 to cook, Q or W to plate and A, S or D to se
 ### Do these games save progress?
 
 Dream Kitchen Chef saves progress in your browser, so unlocked shifts and upgrades are still there when you come back on the same browser. The other games don't say, so avoid clearing browser data in the middle of a run.
+
+Read next: [Browser tycoon games: 8 shop and business games to run](post:tycoon-games).
+

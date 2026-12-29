@@ -245,3 +245,6 @@ The expert puzzles in Classic Sudoku Pro, because three mistakes end the puzzle,
 ### Can I play these puzzle games on my phone?
 
 Yes. All nine support touch. In Sudoku you tap a cell and then a digit, 2048 uses swipes, and the rest only need taps or drags.
+
+Read next: [Memory and logic games for adults: 8 to play in your browser](post:memory-brain-games).
+

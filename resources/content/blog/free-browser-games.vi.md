@@ -306,3 +306,8 @@ Nên bắt đầu với game 2D như Lines 98, Gold Miner Classic, Classic Sudok
 ### Tiến độ chơi có bị mất khi đóng tab không?
 
 Muốn giữ XP, cấp độ và huy hiệu khi đổi máy hoặc sau khi xóa dữ liệu trình duyệt thì nên đăng nhập tài khoản miễn phí. Tiến độ khi đó gắn với tài khoản chứ không gắn với một trình duyệt.
+
+Đọc tiếp: [Chơi game trên web có an toàn không? Tốn data, nút tải giả](post:browser-games-safety).
+
+Đọc tiếp: [Game 3D cho máy yếu: 8 game chơi chậm rãi và cách đỡ giật](post:low-spec-3d-games).
+

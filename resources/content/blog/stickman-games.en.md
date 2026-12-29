@@ -218,3 +218,8 @@ All six are single player. Stick Soccer Duel has "duel" in its name, but your op
 ### Do I need an account?
 
 No. You can play as a guest right away. A free account only keeps your XP, levels and badges.
+
+Read next: [Motorbike racing games: 6 lane and trail picks to play free](post:motorbike-racing-games).
+
+Read next: [Survival boss games online: 6 wave fighters to play in your browser](post:survival-boss-games).
+

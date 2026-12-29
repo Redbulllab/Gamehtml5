@@ -5,7 +5,7 @@ description: Game mới tháng 1 2027 trên Gamehot: 10 game online mới ra, mi
 date: 2027-01-01
 updated: 2027-01-01
 cover: tidewright
-games: tidewright, saltline, yarnglen, stacking, hanging-net, zombie-siege-3d, yarn-sort-color, xiangqi-endgame-pro, neon-snake-arena, ws-e4eb4c78-1943-46e2-8b66-e83458e1d2ca-sv
+games: tidewright, saltline, yarnglen, stacking, hanging-net, zombie-siege-3d, yarn-sort-color, xiangqi-endgame-pro, neon-snake-arena, critter-clash
 categories: 3d, casual
 ---
 Game mới tháng 1 2027 trên Gamehot gồm 10 game online mới ra mà bạn chơi được ngay trên trình duyệt, miễn phí và không cần tải: hai game 3D lớn là Tidewright (lái thuyền buồm thắp lại hải đăng) và Saltline (bắn súng góc nhìn thứ nhất ở bến cảng), cùng tám game nhỏ hơn từ giải đố len, xếp tháp, cắt dây, thủ thành zombie tới cờ tướng tàn cuộc.
@@ -134,7 +134,7 @@ Mười màn từ First Light, Pink Current, Heat Trace tới Afterglow và Neon
 
 ### Critter Clash: thú cưng đấm nhau 60 giây
 
-[Critter Clash](game:ws-e4eb4c78-1943-46e2-8b66-e83458e1d2ca-sv) là game đối kháng một đấu một, nhìn ngang. Chọn một trong năm võ sĩ: Fox, Panda, Frog, Bunny hoặc Otter, rồi đấu với máy trong hiệp 60 giây. Bunny và Frog nhanh nhưng đánh nhẹ, Panda chậm mà đấm mạnh nhất, Fox và Otter ở giữa. Hết giờ mà chưa ai bị hạ thì ai còn nhiều máu hơn (tính theo phần trăm) thắng.
+[Critter Clash](game:critter-clash) là game đối kháng một đấu một, nhìn ngang. Chọn một trong năm võ sĩ: Fox, Panda, Frog, Bunny hoặc Otter, rồi đấu với máy trong hiệp 60 giây. Bunny và Frog nhanh nhưng đánh nhẹ, Panda chậm mà đấm mạnh nhất, Fox và Otter ở giữa. Hết giờ mà chưa ai bị hạ thì ai còn nhiều máu hơn (tính theo phần trăm) thắng.
 
 Mười đấu trường từ Ember Gate, Clover Court tới Crown Pinnacle, máy nhanh hơn, khỏe hơn và biết đỡ, nhảy, lùi ở các màn sau. Điều khiển: A và D đi, W nhảy, J đánh nhẹ, K đánh mạnh, L đỡ. Trên điện thoại có nút cảm ứng. Mẹo: đỡ khi đối thủ lấy đà đánh mạnh, rồi phản đòn lúc nó đang hồi.
 

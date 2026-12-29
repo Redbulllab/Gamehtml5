@@ -200,7 +200,7 @@ Một lưu ý khi chơi trên màn hình nhỏ: ở các màn bàn rộng như G
 - Thích tính trước vài nước: Mahjong Slide & Pair, vì số lần trượt có hạn.
 - Thích mạt chược cổ điển nhiều tầng: Vita Mahjong Pairs.
 
-Nếu thích kiểu game luyện mắt này, bạn sẽ hợp với bài [game giải đố](post:puzzle-games) tổng hợp các game đố trên site. Muốn game nhẹ hơn về trái cây thì có bài [game ghép trái cây](post:fruit-merge-games), còn nếu muốn thử thách khả năng quan sát ở mức khó hơn, đọc bài [game tìm điểm khác nhau khó](post:spot-the-difference-hard). Bạn cũng có thể vào thẳng mục [game giải đố](category:puzzle) để xem toàn bộ.
+Nếu thích kiểu game luyện mắt này, bạn sẽ hợp với bài [game giải đố](post:puzzle-games) tổng hợp các game đố trên site. Muốn game nhẹ hơn về trái cây thì có bài [game ghép trái cây](post:fruit-merge-games), còn nếu muốn thử thách khả năng quan sát ở mức khó hơn, đọc bài [game tìm điểm khác nhau khó](game:spot-diff-92). Bạn cũng có thể vào thẳng mục [game giải đố](category:puzzle) để xem toàn bộ.
 
 ## Câu hỏi thường gặp
 

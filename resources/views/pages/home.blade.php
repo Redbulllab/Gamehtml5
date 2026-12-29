@@ -50,6 +50,22 @@
         </nav>
     @endif
 
+    {{-- Chọn nhanh theo nhu cầu: chỉ hiện bài tổng hợp đã đăng --}}
+    @php
+        $pickLabels = ['five-minute-games' => __('Chơi 5 phút'), 'one-hand-mobile-games' => __('Chơi một tay'), 'two-player-games' => __('Chơi 2 người'),
+            'tower-defense-games' => __('Thủ thành'), 'tycoon-games' => __('Làm chủ tiệm'), 'stress-smash-games' => __('Đập phá xả stress')];
+        $picks = collect(app(\App\Services\Content\ContentRepository::class)->posts())->keyBy('key');
+        $picks = collect($pickLabels)->intersectByKeys($picks)->map(fn ($label, $key) => [$label, $picks[$key]->url()]);
+    @endphp
+    @if ($picks->isNotEmpty())
+        <nav class="mt-5 flex flex-wrap items-center gap-2 text-sm" aria-label="{{ __('Chọn game theo nhu cầu') }}">
+            <span class="font-semibold text-slate-400">{{ __('Chọn game theo nhu cầu') }}:</span>
+            @foreach ($picks as [$label, $url])
+                <a href="{{ $url }}" class="rounded-full bg-ink-800 px-3 py-1.5 ring-1 ring-white/10 hover:text-brand-400">{{ $label }}</a>
+            @endforeach
+        </nav>
+    @endif
+
     <x-game-grid :games="$popular" icon="🔥" :title="__('Đang được chơi nhiều')" :more-url="lroute('games.popular')" :eager="5" featured />
 
     <x-ad-slot name="home_top" class="mt-8" :min-height="90" />

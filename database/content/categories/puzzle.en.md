@@ -32,7 +32,7 @@ New to the classics? Read [how to play chess](post:how-to-play-chess) for the fu
 
 ## Related categories
 
-Puzzle fans often enjoy our [strategy games](category:strategy), where planning wins battles, and the [board and card games](category:board), which includes Gomoku Five and a 3D ludo. For relaxed sessions, the [casual games](category:casual) are a good next stop.
+Puzzle fans often enjoy our [strategy games](category:strategy), where planning wins battles, and the [board and card games](category:co), which includes Gomoku Five and a 3D ludo. For relaxed sessions, the [casual games](category:casual) are a good next stop.
 
 <!-- faq -->
 ### Are these puzzle games free to play?

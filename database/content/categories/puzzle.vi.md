@@ -32,7 +32,7 @@ Mới làm quen cờ? Đọc [hướng dẫn cách chơi cờ vua](post:how-to-p
 
 ## Danh mục liên quan
 
-Thích giải đố thì thử thêm [game chiến thuật](category:strategy), [game cờ & bài](category:board) hoặc [game giải trí nhẹ](category:casual) để thư giãn.
+Thích giải đố thì thử thêm [game chiến thuật](category:strategy), [game cờ & bài](category:co) hoặc [game giải trí nhẹ](category:casual) để thư giãn.
 
 <!-- faq -->
 ### Game giải đố ở đây có mất phí không?

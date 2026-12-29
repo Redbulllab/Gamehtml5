@@ -51,9 +51,12 @@ class SeoController extends Controller
                 }
             }
             foreach (Category::active()->whereHas('games', fn ($q) => $q->published())->get() as $category) {
+                if ($category->slug === 'horror' && $category->games()->published()->count() < Tag::MIN_INDEXABLE_GAMES) {
+                    continue;
+                }
                 $add('categories.show', $category, $latestOf($games->filter(fn ($g) => $g->categories->contains('id', $category->id))), '0.7', 'weekly');
             }
-            foreach (Tag::whereHas('games', fn ($q) => $q->published(), '>=', Tag::MIN_INDEXABLE_GAMES)->get() as $tag) {
+            foreach (Tag::whereNotIn('slug', Tag::NOINDEX_SLUGS)->whereHas('games', fn ($q) => $q->published(), '>=', Tag::MIN_INDEXABLE_GAMES)->get() as $tag) {
                 $add('tags.show', $tag, $latestOf($games->filter(fn ($g) => $g->tags->contains('id', $tag->id))), '0.5', 'weekly');
             }
             $add('sitemap.page', [], $latest, '0.3', 'weekly');

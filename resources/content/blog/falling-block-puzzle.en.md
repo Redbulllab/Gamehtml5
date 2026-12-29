@@ -174,3 +174,6 @@ Yes. The falling-block games have on-screen buttons for left, right, rotate and 
 ### Do I need to download or sign up?
 
 No. All six run in the browser and you can play as a guest. A free account only saves your XP, levels and badges.
+
+Read next: [Merge vs match-3 vs block puzzle: which one suits you?](post:merge-match-block).
+

@@ -205,3 +205,10 @@ Nếu bạn đăng nhập tài khoản Gamehot miễn phí, XP, cấp độ và 
 ### Có cần tài khoản để chơi không?
 
 Không. Bạn chạm vào game là chơi được với tư cách khách.
+
+Đọc tiếp: [Game chơi một tay trên điện thoại: 7 game chỉ cần ngón cái](post:one-hand-mobile-games).
+
+Đọc tiếp: [Chơi game trên web có an toàn không? Tốn data, nút tải giả](post:browser-games-safety).
+
+Đọc tiếp: [Game đua xe máy online: 6 game né xe, vượt hẻm núi](post:motorbike-racing-games).
+

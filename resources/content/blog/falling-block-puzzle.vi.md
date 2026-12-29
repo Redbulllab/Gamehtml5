@@ -190,3 +190,6 @@ Xây đều chín cột, chừa trống một cột sát mép bàn. Khi bốn h�
 ### Vì sao game xếp gạch trên bàn 8x8 không xoay được khối?
 
 Đó là luật của kiểu game đặt khối: khối nào ra thì đặt đúng hình đó. Vì không xoay được, bạn phải nhìn trước cả ba khối trong khay và giữ chỗ trống cho những hình khó đặt.
+
+Đọc tiếp: [Game ghép đồ, xếp 3 hay xếp khối: kiểu nào hợp với anh em?](post:merge-match-block).
+

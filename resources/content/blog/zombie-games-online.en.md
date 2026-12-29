@@ -204,3 +204,6 @@ Merge Plants vs Zombies and Garden vs Zombies. You plant and merge defenders ins
 ### Do I need an account?
 
 No. Play as a guest. A free account only saves XP, levels and badges.
+
+Read next: [Survival boss games online: 6 wave fighters to play in your browser](post:survival-boss-games).
+

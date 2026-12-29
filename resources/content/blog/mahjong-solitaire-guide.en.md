@@ -155,7 +155,7 @@ Complete beginner: Vita Mahjong Pairs. Pure relaxation: 3D Physics Mahjong in Ze
 
 ## More matching puzzles
 
-If you like hunting for identical tiles, the [tile matching game online free](post:onet-connect-classic) guide covers Onet-style games, where two matching tiles must connect with a path of no more than two turns. For a different kind of eye training, try the [spot the difference games for adults](post:spot-the-difference-hard). The full list of brain games is in [free puzzle games online](post:puzzle-games), or browse the [puzzle games](category:puzzle) category.
+If you like hunting for identical tiles, the [tile matching game online free](post:onet-connect-classic) guide covers Onet-style games, where two matching tiles must connect with a path of no more than two turns. For a different kind of eye training, try the [spot the difference games for adults](game:spot-diff-92). The full list of brain games is in [free puzzle games online](post:puzzle-games), or browse the [puzzle games](category:puzzle) category.
 
 ## FAQ
 

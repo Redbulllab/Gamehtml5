@@ -219,3 +219,6 @@ Of these three games, only Pool 2pg has a same-device two player mode, and it is
 ### Do these pool games work on a phone?
 
 Yes. All three support touch: drag to aim, drag the power slider or pull back for power, then lift your finger. Turn the phone sideways for a bigger table.
+
+Read next: [How to aim bank shots: angles, speed and spin in pool](post:billiards-bank-shots).
+

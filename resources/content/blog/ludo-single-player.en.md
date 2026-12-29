@@ -184,3 +184,6 @@ In Aeroplane Chess Ludo you need a 6. In Power-Up Ludo each stage sets a minimum
 ### Can I play ludo online free without downloading?
 
 Yes. Aeroplane Chess Ludo and Power-Up Ludo both run in the browser on desktop and mobile, free, with nothing to install. You can play as a guest; a free account only keeps your XP, levels and badges.
+
+Read next: [Board games vs computer: chess, xiangqi, gomoku and ludo](post:board-games-vs-ai).
+

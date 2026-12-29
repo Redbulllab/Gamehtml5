@@ -34,7 +34,7 @@ Tạo tài khoản miễn phí để lưu tiến trình, nhận XP, huy hiệu v
 
 ## Khám phá thêm
 
-Thích ngắm bắn? Ghé ngay [game bắn súng](category:shooting). Muốn thế giới 3D hoành tráng? Xem các [game 3D](category:3d). Cần ván nhanh để phá kỷ lục thì có [game arcade](category:arcade). Bạn cũng có thể đọc bài [tổng hợp game bắn súng online miễn phí](post:shooting-games-online) và [danh sách game 3D chơi trên trình duyệt](post:3d-browser-games).
+Thích ngắm bắn? Ghé ngay [game bắn súng](category:shooter). Muốn thế giới 3D hoành tráng? Xem các [game 3D](category:3d). Cần ván nhanh để phá kỷ lục thì có [game arcade](category:arcade). Bạn cũng có thể đọc bài [tổng hợp game bắn súng online miễn phí](post:shooting-games-online) và [danh sách game 3D chơi trên trình duyệt](post:3d-browser-games).
 
 <!-- faq -->
 ### Game hành động trên Gamehot có thật sự miễn phí không?

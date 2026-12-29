@@ -194,3 +194,8 @@ Grandmaster Court, màn 10. Ván bắt đầu từ thế khai cuộc đủ quân
 ### Người mới nên bắt đầu từ đâu?
 
 Từ màn First Strike của Chinese Chess Solo. Thế cờ chỉ có vài quân, có gợi ý cách chiếu hết, và bạn sẽ thấy ngay cách game đánh dấu nước đi hợp lệ.
+
+Đọc tiếp: [Khai cuộc cờ tướng cho người mới: đi nước đầu thế nào?](post:xiangqi-openings).
+
+Đọc tiếp: [Chơi cờ với máy: cờ vua, cờ tướng, caro, cờ cá ngựa](post:board-games-vs-ai).
+

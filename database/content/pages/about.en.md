@@ -11,7 +11,7 @@ We started Gamehot because we love the feeling of "just one more round". Good ga
 
 ## What you can play
 
-Our catalogue covers [action](category:action), [shooting](category:shooting), [3D games](category:3d), [puzzle](category:puzzle), [racing](category:racing), [sports](category:sports), [strategy](category:strategy) and classic [board games](category:board) such as chess, gomoku and ludo. New titles arrive regularly: see the [newest games](page:new) or what everyone is playing on the [most played](page:popular) page.
+Our catalogue covers [action](category:action), [shooting](category:shooter), [3D games](category:3d), [puzzle](category:puzzle), [racing](category:racing), [sports](category:sports), [strategy](category:strategy) and classic [board games](category:co) such as chess, gomoku and ludo. New titles arrive regularly: see the [newest games](page:new) or what everyone is playing on the [most played](page:popular) page.
 
 {{games:dem-zombie,thung-lung-keo,co-vua,lan-bi-me-cung}}
 

@@ -5,7 +5,7 @@ description: New browser games for January 2027 on Gamehot: a 3D sailing adventu
 date: 2027-01-01
 updated: 2027-01-01
 cover: tidewright
-games: tidewright, saltline, yarnglen, stacking, hanging-net, zombie-siege-3d, yarn-sort-color, xiangqi-endgame-pro, neon-snake-arena, ws-e4eb4c78-1943-46e2-8b66-e83458e1d2ca-sv
+games: tidewright, saltline, yarnglen, stacking, hanging-net, zombie-siege-3d, yarn-sort-color, xiangqi-endgame-pro, neon-snake-arena, critter-clash
 categories: 3d, casual
 ---
 The new browser games on Gamehot for January 2027 are ten free games you can play straight away in a browser tab: two larger 3D games, Tidewright (sail a small boat and relight lighthouses in a storm) and Saltline (a first-person shooter on a rainy harbour), plus eight shorter games ranging from yarn puzzles and tower stacking to rope cutting, zombie defence and xiangqi endgames.
@@ -134,7 +134,7 @@ Ten stages run from First Light, Pink Current and Heat Trace to Afterglow and Ne
 
 ### Critter Clash: cute animals, 60-second fights
 
-[Critter Clash](game:ws-e4eb4c78-1943-46e2-8b66-e83458e1d2ca-sv) is a one-on-one brawler in a side-view arena. Pick Fox, Panda, Frog, Bunny or Otter and fight a computer opponent in a 60-second round. Bunny and Frog are quick but hit lighter, Panda is slow with the hardest punch, and Fox and Otter sit in between. If time runs out, the higher health percentage wins.
+[Critter Clash](game:critter-clash) is a one-on-one brawler in a side-view arena. Pick Fox, Panda, Frog, Bunny or Otter and fight a computer opponent in a 60-second round. Bunny and Frog are quick but hit lighter, Panda is slow with the hardest punch, and Fox and Otter sit in between. If time runs out, the higher health percentage wins.
 
 Ten arenas run from Ember Gate and Clover Court to the Crown Pinnacle, and the AI gets faster and stronger and learns to block, leap and retreat. Controls: A and D move, W jumps, J is a light attack, K heavy and L blocks; on a phone there are touch buttons. Block when the rival winds up a heavy hit, then punish the recovery.
 

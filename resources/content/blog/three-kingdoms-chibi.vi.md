@@ -231,3 +231,6 @@ Có. Red Cliffs (Xích Bích) xuất hiện trong Chibi Three Kingdoms, Three Ki
 ### Có cần đăng ký tài khoản không?
 
 Không. Bạn chơi ngay với tư cách khách. Tài khoản miễn phí chỉ để lưu XP, cấp độ và huy hiệu.
+
+Đọc tiếp: [Game thủ thành online không cần tải: 8 game đáng chơi](post:tower-defense-games).
+

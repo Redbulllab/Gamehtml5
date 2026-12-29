@@ -48,6 +48,8 @@ class GameListController extends Controller
             'description' => $category->description ?: __('Chơi game :name miễn phí trên trình duyệt: không cần tải, chơi ngay trên máy tính và điện thoại. Cập nhật game mới liên tục.', ['name' => mb_strtolower($name)]),
             'routeName' => 'categories.show',
             'routeParams' => $category,
+            // Kinh dị mới có 1–2 game => chưa đáng index; đủ game thì tự index lại
+            'minGames' => $category->slug === 'horror' ? Tag::MIN_INDEXABLE_GAMES : 1,
             'article' => $article,
             'articleHtml' => $article ? $content->expand($article->html) : null,
             'faq' => array_map(fn ($f) => ['q' => $f['q'], 'a' => $content->expand($f['a'])], $article->faq ?? []),
@@ -70,6 +72,7 @@ class GameListController extends Controller
             'minGames' => Tag::MIN_INDEXABLE_GAMES,
             'routeName' => 'tags.show',
             'routeParams' => $tag,
+            'noindex' => in_array($tag->slug, Tag::NOINDEX_SLUGS, true),
         ]);
     }
 
@@ -78,7 +81,7 @@ class GameListController extends Controller
         return $this->render($request, Game::query(), [
             'title' => __('Game mới'),
             'heading' => '✨ '.__('Game mới'),
-            'description' => __('Những game vừa ra mắt trên :site.', ['site' => config('app.name')]),
+            'description' => __('Game mới trên :site, cập nhật liên tục. Chơi ngay trên trình duyệt máy tính và điện thoại, không cần tải, không cần đăng ký.', ['site' => config('app.name')]),
             'defaultSort' => 'new',
             'sortable' => false,
             'routeName' => 'games.new',
@@ -90,7 +93,7 @@ class GameListController extends Controller
         return $this->render($request, Game::query(), [
             'title' => __('Game chơi nhiều'),
             'heading' => '🔥 '.__('Game chơi nhiều'),
-            'description' => __('Những game được chơi nhiều nhất.'),
+            'description' => __('Những game được chơi nhiều nhất trên :site. Bấm vào là chơi ngay trên trình duyệt máy tính hoặc điện thoại, không cần tải.', ['site' => config('app.name')]),
             'sortable' => false,
             'routeName' => 'games.popular',
         ]);

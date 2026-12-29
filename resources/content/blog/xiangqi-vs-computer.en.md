@@ -187,3 +187,8 @@ Only to load the page. After that the game and the computer opponent run offline
 ### Which stage should a beginner start with?
 
 First Strike, stage 1 of Chinese Chess Solo. It has a handful of pieces, a tip that tells you the idea, and a one-move mate that shows how the game marks legal moves.
+
+Read next: [Xiangqi openings for beginners: what to play first](post:xiangqi-openings).
+
+Read next: [Board games vs computer: chess, xiangqi, gomoku and ludo](post:board-games-vs-ai).
+

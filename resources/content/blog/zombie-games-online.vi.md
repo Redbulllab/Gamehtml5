@@ -210,3 +210,6 @@ Merge Plants vs Zombies và Garden vs Zombies. Bạn không cầm súng mà tr�
 ### Chơi game zombie trên Gamehot có cần tài khoản không?
 
 Không. Bạn chơi ngay với tư cách khách. Tài khoản miễn phí chỉ dùng để lưu XP, cấp độ và huy hiệu.
+
+Đọc tiếp: [Game sinh tồn đánh boss online: 6 game chơi ngay trên web](post:survival-boss-games).
+

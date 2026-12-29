@@ -212,3 +212,7 @@ Not from what I saw. The art is cartoon-like or minimal, with small monsters see
 
 Necrofort, thanks to three classes, ten zones, three threat levels, Endless and Daily modes and permanent upgrades in Research. Dead Again also has Endless Night if you want to see how long you can last.
 
+Read next: [Lantern Trials guide: how to clear all 6 rounds](post:lantern-trials-guide).
+
+Read next: [Small adventure games with exploration and story to play](post:adventure-games).
+
