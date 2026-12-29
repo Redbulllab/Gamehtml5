@@ -55,7 +55,7 @@
         @php $play = $games->whereIn('slug', $post->list('games'))->take(5); @endphp
         @if ($play->isNotEmpty())
             <div class="mt-4 flex flex-wrap items-center gap-2">
-                <a href="{{ $play->first()->url() }}" class="rounded-full bg-brand-500 px-5 py-2.5 font-bold hover:bg-brand-600">▶ {{ __('Chơi ngay') }} {{ $play->first()->name }}</a>
+                <a href="{{ $play->first()->url() }}" class="rounded-full bg-brand-400 px-5 py-2.5 font-bold text-ink-900 transition hover:brightness-110">▶ {{ __('Chơi ngay') }} {{ $play->first()->name }}</a>
                 @foreach ($play->skip(1) as $game)
                     <a href="{{ $game->url() }}" class="rounded-full bg-ink-800 px-3 py-1.5 text-sm text-slate-300 ring-1 ring-white/10 hover:text-brand-400">{{ $game->name }}</a>
                 @endforeach
