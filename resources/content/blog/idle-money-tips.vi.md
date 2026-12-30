@@ -6,6 +6,7 @@ date: 2027-02-05T08:00:00+07:00
 updated: 2027-02-05
 cover: idle-big-boss
 games: idle-big-boss, plinko-idle-aku, livestream-tycoon, idle-kingdoms-rpg
+blog_category: tips
 categories: story, casual
 ---
 

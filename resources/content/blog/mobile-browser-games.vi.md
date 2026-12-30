@@ -6,6 +6,7 @@ date: 2027-01-10
 updated: 2027-01-10
 cover: dan-tho-huc-xe
 games: dan-tho-huc-xe, block-blast, water-sort-puzzle, knife-throw-frenzy, head-soccer, zen-tile-triple
+blog_category: guides
 categories: casual, puzzle
 ---
 Trình duyệt chơi game trên điện thoại tốt nhất thường chính là trình duyệt đã có sẵn trong máy: Chrome trên Android, Safari trên iPhone, hoặc Cốc Cốc, Edge, Firefox nếu bạn quen dùng. Bạn mở trình duyệt, vào gamehot.cc, chạm vào một game là chơi ngay, không cần tải app, không tốn dung lượng cài đặt và không phải chờ cập nhật.

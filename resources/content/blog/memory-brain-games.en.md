@@ -6,6 +6,7 @@ date: 2027-01-25T08:00:00+07:00
 updated: 2027-01-25
 cover: memory-journey-card
 games: memory-journey-card, memory-cards-2pg, hide-ball-brain-teaser, classic-sudoku-pro, vita-mahjong-pairs, onet-fish, number-link-2248, circle-word
+blog_category: top-games
 categories: puzzle
 ---
 Sometimes you want a game that makes you pay attention, and what you find is a candy matcher aimed at kids or a trivia app with a clock shouting at you. Grown-up players tend to want short rules, a rising challenge and some say over time pressure.

@@ -6,6 +6,7 @@ date: 2027-01-05T08:00:00+07:00
 updated: 2027-01-05
 cover: village-guard-td
 games: village-guard-td, invincible-tower-td, defense-battle-td, me-cung-loi-sao, merge-tower-defense, goofy-crazy-td, base-defense-battle, plants-vs-zombies
+blog_category: tips
 categories: strategy
 ---
 Anh em nào chơi thủ thành cũng từng gặp cảnh này: trụ xây kín hai bên đường, vàng tiêu sạch, vậy mà đợt thứ tư vẫn có con lọt qua. Lỗi thường nằm ở vị trí đặt trụ và thứ tự mua, chứ số lượng trụ ít khi là vấn đề.

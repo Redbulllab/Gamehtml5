@@ -6,6 +6,7 @@ date: 2026-12-20
 updated: 2026-12-20
 cover: water-sort-puzzle
 games: water-sort-puzzle, water-pour-bottles, yarn-sort-color, coin-sort-chill, sort-stack
+blog_category: tips
 categories: puzzle, casual
 ---
 Cách chơi game sắp xếp màu nước rất ngắn gọn: mỗi lọ chứa vài lớp nước màu, bạn đổ lớp trên cùng từ lọ này sang lọ khác, và chỉ đổ được khi lọ đích còn trống hoặc lớp trên cùng của nó cùng màu. Đổ qua đổ lại cho tới khi mỗi lọ chỉ còn một màu là thắng. Mẹo quan trọng nhất là giữ lọ rỗng càng lâu càng tốt, vì lọ rỗng là chỗ duy nhất bạn đặt được bất kỳ màu nào.

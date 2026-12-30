@@ -6,6 +6,7 @@ date: 2027-02-10T08:00:00+07:00
 updated: 2027-02-10
 cover: drift-king-rush
 games: drift-king-rush, apex-drift-3d, drift-speed-circuit, drift-dash
+blog_category: tips
 categories: racing, arcade
 ---
 Cua trái hiện ra, anh em đè tay xuống màn hình, đuôi xe văng ra rất sướng mắt. Sướng được đúng một giây. Tay vẫn chưa nhấc, xe quay quá đà, cạ một đường dài vào rào, thanh độ bền tụt, chuỗi điểm về số không. Lượt sau rút kinh nghiệm bấm trễ hơn thì xe lại đâm thẳng ra ngoài.

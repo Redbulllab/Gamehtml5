@@ -6,6 +6,7 @@ date: 2027-02-24T20:00:00+07:00
 updated: 2027-02-24
 cover: wild-brain-meme
 games: wild-brain-meme, meme-spotter-king, hide-ball-brain-teaser, draw-to-smash-logic-puzzle
+blog_category: top-games
 categories: puzzle, casual
 ---
 "Một trong mấy thứ này ồn hơn đồng hồ báo thức. Đánh thức nó đi." Trên bàn có cái đồng hồ, chiếc tất và chậu xương rồng. Phản xạ đầu tiên của đa số anh em là chọc vào đồng hồ, vì đề nhắc tới nó. Và đó đúng là cái bẫy.

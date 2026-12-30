@@ -6,6 +6,7 @@ date: 2027-01-23T08:00:00+07:00
 updated: 2027-01-23
 cover: saltline
 games: saltline, bao-cat-bien-thuy, assault-duel-combat, battle-royale-squad, plane-fight-arcade, phantom-shooter, all-star-gunner, gun-duel
+blog_category: reviews
 categories: shooter
 ---
 "Shooting game" covers very different things. You want to creep around in 3D with a rifle, you click something, and it turns out to be a finger-drag bullet dodger. Knowing which style you like saves a lot of closed tabs.

@@ -6,6 +6,7 @@ date: 2026-12-12
 updated: 2026-12-12
 cover: me-cung-loi-sao
 games: saltline, tidewright, kazehane, zuma-marble-blast, block-blast, water-sort-puzzle, classic-sudoku-pro, me-cung-loi-sao, defense-battle-td, blade-spin-survivor, dan-tho-huc-xe, apex-drift-3d, head-soccer, chess-game, chinese-chess-solo, two-player-party, fire-water-duo, lines98, gold-miner, life-restart-sim
+blog_category: top-games
 categories: 3d, puzzle, strategy, shooter, racing, sports, co, casual, platformer, story
 ---
 Free browser games with no download run inside a tab in Chrome, Edge, Firefox or Safari. You click, the level loads, and you play, with no installer and no 20 GB patch. These are 20 of them from the Gamehot library, grouped by the kind of game they are. For each one you get how it plays, the controls on a computer and on a phone, and a few tips taken from the game itself, so you can tell whether it suits you before you click.

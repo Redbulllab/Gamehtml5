@@ -6,6 +6,7 @@ date: 2027-02-13T20:00:00+07:00
 updated: 2027-02-13
 cover: bubble-hex-dragon
 games: bubble-hex-dragon, panda-bubble-pop, fruit-bubble-pop, bubble-bath-pop
+blog_category: top-games
 categories: puzzle, casual
 ---
 Anh em gõ tìm trò bắn bóng, trong đầu là hình ảnh quen: một mảng bóng treo trên đầu, khẩu bắn nằm dưới đáy, ngắm cho kỹ rồi thả một viên cho cả chùm rớt xuống. Bấm vào thì hiện ra một chuỗi bi đang bò ngoằn ngoèo, lăn gần tới lỗ, tay chưa kịp ngắm đã cuống.

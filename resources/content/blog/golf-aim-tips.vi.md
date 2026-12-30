@@ -6,6 +6,7 @@ date: 2027-02-25T08:00:00+07:00
 updated: 2027-02-25
 cover: golf
 games: golf, golfing, vice-beach-golf-club
+blog_category: tips
 categories: sports
 ---
 Bóng cách lỗ đúng một gang tay trên màn hình. Anh em kéo lùi thêm một chút cho chắc ăn, thả ra, và bóng vọt qua miệng lỗ, đập thành chắn, lăn ngược về tận chỗ còn xa hơn lúc đầu. Một gậy mất toi, gậy sau lại run tay đánh nhẹ quá, bóng dừng lưng chừng.

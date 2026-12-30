@@ -6,6 +6,7 @@ date: 2027-01-11
 updated: 2027-01-11
 cover: last-light
 games: last-light, haunted-dorm-clash, your-nightmare-hunt, dead-again-dtq, necrofort, doomsday-survivor, dreamy-backroom, night-train
+blog_category: top-games
 categories: horror, casual, story
 ---
 Game kinh dị web là những game có không khí rùng rợn mà bạn mở ngay trong trình duyệt, không cần tải hay cài đặt, và trên Gamehot mình tìm được 6 game như vậy: một trường học bỏ hoang lúc 2 giờ 17 phút sáng, một ký túc xá có con ma neon phá cửa, một khu rừng đêm đầy linh hồn ẩn nấp và ba game sống sót giữa bầy xác sống. Tất cả đều miễn phí và chơi được trên cả máy tính lẫn điện thoại.

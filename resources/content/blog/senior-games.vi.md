@@ -6,6 +6,7 @@ date: 2027-02-18T20:00:00+07:00
 updated: 2027-02-18
 cover: lines98
 games: lines98, classic-sudoku-pro, vita-mahjong-pairs, classic-jigsaw, onet-fish
+blog_category: top-games
 categories: puzzle, casual
 ---
 Ông ngồi nheo mắt trước cái điện thoại con cháu cài cho, ngón tay còn đang tìm chỗ bấm thì thanh thời gian đã đỏ lòm. Màn hình nhảy chữ thua, rồi một cái quảng cáo bung ra che kín. Ông đặt máy xuống, bảo thôi để xem ti vi. Nhiều nhà có cảnh này: con cháu muốn ông bà động não cho vui, mà game đưa cho lại làm cho tay chân và mắt của người trẻ.

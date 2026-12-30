@@ -16,6 +16,7 @@
             array_filter([
                 '@type' => 'BlogPosting',
                 'headline' => $post->title(),
+                'articleSection' => $blogCategory,
                 'description' => $post->get('description'),
                 'image' => $cover,
                 'datePublished' => $post->date()?->toAtomString(),
@@ -43,6 +44,9 @@
         <nav class="text-sm text-slate-500" aria-label="{{ __('Đường dẫn') }}">
             <a href="{{ lroute('home') }}" class="hover:text-brand-400">{{ __('Trang chủ') }}</a> ›
             <a href="{{ lroute('blog.index') }}" class="hover:text-brand-400">Blog</a>
+            @if ($blogCategory)
+                › <a href="{{ lroute('blog.index', ['category' => $post->get('blog_category')]) }}" class="text-brand-400 hover:underline">{{ $blogCategory }}</a>
+            @endif
         </nav>
         <h1 class="mt-3 text-3xl leading-tight font-black tracking-tight sm:text-4xl">{{ $post->title() }}</h1>
         <div class="mt-3 flex flex-wrap items-center gap-x-2 text-sm text-slate-500">

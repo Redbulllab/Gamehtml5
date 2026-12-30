@@ -6,6 +6,7 @@ date: 2027-01-06T08:00:00+07:00
 updated: 2027-01-06
 cover: fruit-fusion-dai-chien-trai-cay
 games: fruit-fusion-dai-chien-trai-cay, mouse-snack-raid, grab-a-baozi, ws-e4eb4c78-1943-46e2-8b66-e83458e1d2ca-sv, skyline-courier, blossom-bloom-match, barehand-fish-catch, rooftop-roast
+blog_category: top-games
 categories: casual, arcade
 ---
 Giờ nghỉ chỉ có vài phút, mở trúng game có đoạn mở đầu dài lê thê thì chưa kịp chơi đã phải quay lại làm. Tệ hơn là đang dở ván thì có người gọi, không dừng được.

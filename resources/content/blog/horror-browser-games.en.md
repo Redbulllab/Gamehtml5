@@ -6,6 +6,7 @@ date: 2027-01-11
 updated: 2027-01-11
 cover: last-light
 games: last-light, haunted-dorm-clash, your-nightmare-hunt, dead-again-dtq, necrofort, doomsday-survivor, dreamy-backroom, night-train
+blog_category: top-games
 categories: horror, casual, story
 ---
 Horror games online free are creepy games you can open in a browser tab and play in seconds, and the Gamehot catalog has six worth your time: an abandoned school at 2:17 in the morning, a dorm where a neon ghost is trying to break your door down, a night jungle full of hiding spirits, and three games about surviving undead hordes until the clock runs out. All six are free, run on a laptop or a phone, and need nothing installed.

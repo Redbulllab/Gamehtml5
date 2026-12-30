@@ -6,6 +6,7 @@ date: 2026-12-22
 updated: 2026-12-22
 cover: zuma-marble-blast
 games: zuma-marble-blast, classic-sudoku-pro, classic-2048-zen, 3d-mahjong, water-sort-puzzle, screw-puzzle, zen-tile-triple, classic-jigsaw, onet-fish
+blog_category: top-games
 categories: puzzle, casual
 ---
 Game giải đố online miễn phí là những game bắt bạn suy nghĩ trước khi bấm: điền số, xếp màu, ghép ô giống nhau hay tính thứ tự tháo từng con ốc. Trên Gamehot bạn mở game là chơi được ngay trong trình duyệt, không tải, không cài, không cần tài khoản. Bài này chọn ra 9 game giải đố mình thấy đáng chơi nhất trong kho, mỗi game một kiểu đố khác nhau, kèm cách chơi, phím bấm, tên màn và vài mẹo để qua màn khó.

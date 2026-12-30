@@ -6,6 +6,7 @@ date: 2027-01-29T08:00:00+07:00
 updated: 2027-01-29
 cover: chinese-chess-solo
 games: chinese-chess-solo, xiangqi-endgame-pro, chess-game, gomoku-ai-pro, ludo-aero-chess
+blog_category: guides
 categories: co
 ---
 You know how the pieces move, then you face a full Chinese chess board and freeze. What goes first? A lot of beginners push random soldiers, and ten moves later their chariots are still parked in the corners while the opponent has crossed the river.

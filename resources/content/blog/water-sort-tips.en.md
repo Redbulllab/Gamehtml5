@@ -6,6 +6,7 @@ date: 2026-12-20
 updated: 2026-12-20
 cover: water-sort-puzzle
 games: water-sort-puzzle, water-pour-bottles, yarn-sort-color, coin-sort-chill, sort-stack
+blog_category: tips
 categories: puzzle, casual
 ---
 To solve a water sort puzzle, pour only onto an empty vial or onto a matching top colour, keep at least one vial empty for as long as you can, and prefer pours that finish a vial or empty one out. Before each pour, look at the layer underneath the one you are moving, because that is the colour the vial will show next. Those habits clear most levels; the rest is planning two or three pours ahead and using undo to test ideas.

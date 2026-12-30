@@ -6,6 +6,7 @@ date: 2027-01-27T08:00:00+07:00
 updated: 2027-01-27
 cover: block-blast
 games: block-blast, candy-match3-engine, watermelon-merge-3d, hexa-clear-puzzle, gem-voyage-match3, merge-bakery, merge-dream-home
+blog_category: reviews
 categories: puzzle
 ---
 Search for "puzzle games" and you get a wall of lookalikes: bright candy, coloured blocks, fruit rolling in a bowl. Only after a few minutes do you find out that one counts your moves, another runs a clock, and neither is what you wanted.

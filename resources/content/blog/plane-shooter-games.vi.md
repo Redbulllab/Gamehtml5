@@ -6,6 +6,7 @@ date: 2027-01-12T19:00:00+07:00
 updated: 2027-01-12T19:00:00+07:00
 cover: plane-fight-arcade
 games: plane-fight-arcade, pixel-air-strike, star-fleet-war, star-frontier-war, comet-guard, virus-buster-blast, big-hero-squad
+blog_category: top-games
 categories: shooter, arcade
 ---
 Game bắn máy bay trên điện thoại hợp nhất là loại bạn chỉ cần một ngón tay: kéo máy bay né đạn, còn súng tự bắn. Trên Gamehot có 7 game như vậy, chạy ngay trong trình duyệt điện thoại, không cần cài app. Có máy bay chiến đấu đối đầu những hạm đội có trùm cuối màn, có phi thuyền đi qua tám vùng không gian, có tàu nano bắn vi khuẩn, và có một game bảo vệ trạm vũ trụ khỏi sao chổi.

@@ -6,6 +6,7 @@ date: 2027-01-13T08:00:00+07:00
 updated: 2027-01-13T08:00:00+07:00
 cover: screw-puzzle
 games: screw-puzzle, unbolt-screw-51, unscrew-bolts-3d, hammer-screw-jam, unbolt-escape-jam, nuts-and-bolts-2
+blog_category: guides
 categories: puzzle, casual
 ---
 Game vặn ốc vít 3D là dạng giải đố cơ khí: trên bàn có nhiều tấm kim loại, gỗ hoặc nhựa chồng lên nhau, bị ghim bằng ốc vít, và bạn tháo từng con ốc cho tới khi mọi tấm rơi hết. Một tấm chỉ rơi khi không còn con ốc nào giữ nó. Cái khó nằm ở chỗ ốc không thể vứt đi tùy ý: bạn phải đặt nó vào một lỗ trống, một ô chờ hoặc một hộp cùng màu, mà số chỗ và số lượt thì có hạn.

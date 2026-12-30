@@ -6,6 +6,7 @@ date: 2026-12-28
 updated: 2026-12-28
 cover: stickman-race
 games: stickman-race, stickman-bike, stickman-sniper-pro, stick-soccer-duel, stickman-3kingdoms, stickman-kingdom-clash
+blog_category: top-games
 categories: casual, action
 ---
 Stickman games online free on Gamehot come in six flavours, all starring the same simple hero: a round head and a body made of a few straight lines. You can run across rooftops, ride a bike over hills, snipe from a city roof, play one-on-one soccer, fight through a Three Kingdoms campaign or command an army across three roads. Every one of them runs in the browser with nothing to install.

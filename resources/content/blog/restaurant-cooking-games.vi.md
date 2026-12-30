@@ -6,6 +6,7 @@ date: 2026-12-30
 updated: 2026-12-30
 cover: dream-kitchen-chef
 games: dream-kitchen-chef, master-chef-bistro, my-burger-bistro, boba-tea-adventure, kitty-snack-shop, merge-bakery, gourmet-piggy-feast, bistro-match-pop
+blog_category: top-games
 categories: casual, puzzle
 ---
 Game nấu ăn nhà hàng online là kiểu game bạn đứng sau quầy một quán ăn, nhận order của khách, nấu cho kịp và mang ra trước khi khách hết kiên nhẫn. Trên Gamehot có 7 game như vậy, chơi miễn phí ngay trên trình duyệt: từ bếp nướng ba món Ý, Nhật, Mexico, quán burger 3D, quán trà sữa trân châu cho tới tiệm bánh ghép bánh kiếm xu trong 90 giây.

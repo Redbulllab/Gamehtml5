@@ -6,6 +6,7 @@ date: 2026-12-19
 updated: 2026-12-19
 cover: yarnglen
 games: yarnglen, water-sort-puzzle, blossom-garden-sim, kitty-fishing-bay, chill-puzzle-300, coin-sort-chill, cyber-wooden-fish, zen-tile-triple, gold-miner
+blog_category: top-games
 categories: casual, puzzle
 ---
 Game nhẹ nhàng thư giãn là những game không bắt bạn chạy đua với đồng hồ, không có kẻ địch lao vào, thua cũng không mất gì nhiều: bạn chơi theo nhịp của mình, vài phút là xong một màn, rồi đóng lại với cái đầu nhẹ hơn lúc mở. Trên Gamehot mình chọn ra 8 game đúng kiểu đó, từ gõ mõ công đức, câu cá với chú mèo, đến xếp màu nước và trồng hoa.

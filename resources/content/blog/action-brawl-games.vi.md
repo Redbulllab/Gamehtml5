@@ -6,6 +6,7 @@ date: 2027-02-11T20:00:00+07:00
 updated: 2027-02-11
 cover: blade-clash-arena
 games: blade-clash-arena, sword-action, ultimate-skill-brawl, bear-boxing-champ, hero-duel-rpg
+blog_category: top-games
 categories: action
 ---
 Giờ nghỉ trưa còn một lúc, tay đang ngứa muốn chém vài nhát, mà điện thoại thì vừa báo đầy bộ nhớ. Tải một game đánh nhau về lúc này nghĩa là phải xóa bớt ảnh, chờ cài, rồi ngồi qua một màn hướng dẫn dài. Nhiều anh em chịu thua ngay ở bước đó và quay lại lướt mạng.

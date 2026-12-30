@@ -6,6 +6,7 @@ date: 2027-01-20T08:00:00+07:00
 updated: 2027-01-20
 cover: moto-trap
 games: moto-trap, motorcycle-road-2, motorcycle-road, car-crash, motorcycle-road-3, stickman-bike, motorcycle-road-4, motorcycle-road-5
+blog_category: top-games
 categories: racing, arcade, casual
 ---
 Search for motorbike games and you get a pile of near identical titles. You open one, a truck fills the screen, and you have no idea which swipe gets you past it. Three crashes later the tab is closed.

@@ -6,6 +6,7 @@ date: 2027-01-23T08:00:00+07:00
 updated: 2027-01-23
 cover: saltline
 games: saltline, bao-cat-bien-thuy, assault-duel-combat, battle-royale-squad, plane-fight-arcade, phantom-shooter, all-star-gunner, gun-duel
+blog_category: reviews
 categories: shooter
 ---
 Gõ "game bắn súng" là ra một đống thứ chẳng giống nhau. Anh em muốn đi nấp bắn kiểu 3D mà bấm vào lại gặp game kéo ngón tay né đạn, chơi hai phút là thoát. Đỡ mất công hơn nếu biết trước mình thích kiểu nào.

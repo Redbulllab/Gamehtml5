@@ -6,6 +6,7 @@ date: 2026-12-13
 updated: 2026-12-13
 cover: two-player-party
 games: two-player-party, spin-wars-2pg, ping-pong-2pg, knife-hit-2pg, pool-2pg, memory-cards-2pg, chess-game, air-hockey-2pg, head-soccer, gomoku-ai-pro, ludo-aero-chess, power-ludo-chess, chinese-chess-solo
+blog_category: top-games
 categories: casual, co, sports
 ---
 2 player games on one computer are games where two people sit side by side and play against each other on the same keyboard or the same screen. There is no second account, no matchmaking queue and no lag between you, because every key press goes straight into one browser tab. One player takes the left side of the keyboard, the other takes the right, and that is the whole setup.

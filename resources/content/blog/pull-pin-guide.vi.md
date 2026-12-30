@@ -6,6 +6,7 @@ date: 2027-02-11T08:00:00+07:00
 updated: 2027-02-11
 cover: pull-pin-rescue
 games: pull-pin-rescue, pin-rescue, mermaid-pin-rescue
+blog_category: guides
 categories: puzzle, casual
 ---
 Vài chốt vàng, một cô gái đứng chờ, một rương kho báu và một đống lửa. Trông dễ đến mức anh em rút ngay cái chốt gần tay nhất. Lỡ lửa đổ đúng chỗ rương rơi xuống là màn báo thất bại, còn anh em ngồi nhìn không hiểu sai ở đâu vì mới chạm đúng một lần.

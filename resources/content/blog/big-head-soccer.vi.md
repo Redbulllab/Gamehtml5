@@ -6,6 +6,7 @@ date: 2026-12-15
 updated: 2026-12-15
 cover: head-soccer
 games: head-soccer, soccer-blitz-2d, beach-soccer-pro, stick-soccer-duel, dual-hand-soccer
+blog_category: top-games
 categories: sports
 ---
 Game bóng đá đầu to trên Gamehot là [Head Soccer 2022](game:head-soccer): hai cầu thủ đầu to, mỗi người đứng trước một khung thành trên sân cát, nhảy lên đánh đầu và sút bóng cho tới khi hết giờ. Bạn đá một đấu một với máy qua 10 trận của giải Coastal Cup. Game miễn phí, chơi ngay trên trình duyệt, có nút cảm ứng cho điện thoại.

@@ -6,6 +6,7 @@ date: 2027-01-14T19:00:00+07:00
 updated: 2027-01-14T19:00:00+07:00
 cover: doomsday-zombie-rush
 games: doomsday-zombie-rush, zombie-siege-3d, doomsday-survivor, doomsday-escape-run, dead-again-dtq, merge-plants-zombies, plants-vs-zombies, necrofort
+blog_category: top-games
 categories: shooter, strategy
 ---
 Game zombie online free trên Gamehot có bảy game chơi được ngay trong trình duyệt, không cần tải, không cần tài khoản: hai game 3D giữ căn cứ trước làn sóng zombie, hai game bắn tự động trên phố, một game chạy thoát theo làn đường, và hai game trồng cây chặn zombie theo kiểu thủ thành. Game nào cũng có điều khiển cảm ứng, nên bạn chơi trên điện thoại được như trên máy tính.

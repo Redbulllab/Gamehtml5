@@ -6,6 +6,7 @@ date: 2027-02-02T20:00:00+07:00
 updated: 2027-02-02
 cover: battle-cats-clash
 games: battle-cats-clash, cats-vs-dogs-td, village-guard-td, hero-guard-td
+blog_category: top-games
 categories: strategy, casual
 ---
 Tối muộn, muốn chơi một ván thủ thành cho tỉnh đầu, mà mở game nào cũng gặp bộ xương, quỷ sừng với màn hình đỏ lòm. Có anh em ngại kiểu đó, nhất là khi trong nhà còn đứa nhỏ đứng sau lưng nhìn vào. Lúc ấy một đàn mèo mặt tròn đội nón ninja dễ chịu hơn hẳn.

@@ -6,6 +6,7 @@ date: 2026-12-25
 updated: 2026-12-25
 cover: chess-game
 games: chess-game, chinese-chess-solo, xiangqi-endgame-pro, gomoku-ai-pro
+blog_category: guides
 categories: co
 ---
 Cách nhập thành trong game cờ vua rất đơn giản: bạn bấm vào quân Vua, rồi bấm vào ô cách Vua hai ô về phía quân Xe. Game sẽ tự đưa Xe nhảy qua Vua và đứng ngay cạnh nó. Bên trắng nhập thành gần thì Vua từ e1 sang g1, Xe từ h1 sang f1. Nhập thành xa thì Vua từ e1 sang c1, Xe từ a1 sang d1. Bên đen làm y hệt ở hàng 8.

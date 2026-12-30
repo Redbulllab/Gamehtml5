@@ -6,6 +6,7 @@ date: 2026-12-18
 updated: 2026-12-18
 cover: chinese-chess-solo
 games: chinese-chess-solo, xiangqi-endgame-pro, chess-game, gomoku-ai-pro
+blog_category: guides
 categories: co
 ---
 Game cờ tướng với máy trên Gamehot là [Chinese Chess Solo](game:chinese-chess-solo): bạn cầm quân đỏ, đánh với một đối thủ máy tên là Jade General (Ngọc Tướng), ngay trong trình duyệt, không cần tải và không cần đăng nhập. Game có 10 màn, đi từ thế cờ tàn chỉ còn vài quân lên tới ván cờ đủ 32 quân ở màn cuối Grandmaster Court, nơi máy tính toán sâu nhất.

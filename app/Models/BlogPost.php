@@ -47,7 +47,7 @@ class BlogPost extends Model
         return array_filter([$this->slug, ...explode(',', $this->meta['aliases'] ?? '')]);
     }
 
-    public function categories(): array
+    public function gameCategories(): array
     {
         return array_values(array_filter(array_map('trim', explode(',', $this->meta['categories'] ?? ''))));
     }

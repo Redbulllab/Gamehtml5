@@ -6,6 +6,7 @@ date: 2027-01-14T08:00:00+07:00
 updated: 2027-01-14T08:00:00+07:00
 cover: classic-sudoku-pro
 games: classic-sudoku-pro, classic-2048-zen, 3d-mahjong, screw-puzzle
+blog_category: guides
 categories: puzzle
 ---
 Cách giải game sudoku gồm hai thao tác lặp đi lặp lại: tìm ô chỉ còn đúng một số có thể điền, và tìm số chỉ còn đúng một chỗ trong một hàng, một cột hay một khối 3x3. Khi hai cách đó hết tác dụng, bạn ghi chú các số còn khả năng vào từng ô rồi tìm cặp số khóa nhau để loại bớt ứng viên. Không cần đoán, cũng không cần giỏi toán: sudoku chỉ dùng chữ số như ký hiệu, không có phép cộng trừ nào.

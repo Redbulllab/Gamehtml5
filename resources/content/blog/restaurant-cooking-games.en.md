@@ -6,6 +6,7 @@ date: 2026-12-30
 updated: 2026-12-30
 cover: dream-kitchen-chef
 games: dream-kitchen-chef, master-chef-bistro, my-burger-bistro, boba-tea-adventure, kitty-snack-shop, merge-bakery, gourmet-piggy-feast, bistro-match-pop
+blog_category: top-games
 categories: casual, puzzle
 ---
 These cooking games online are free for adults and anyone else who likes running a busy kitchen for a few minutes: you take orders, cook against a timer and serve before the customer gives up and walks out. There are seven of them on Gamehot, and all run in the browser with nothing to install. The list goes from a grill that cooks Italian, Japanese and Mexican food to a 3D burger joint, a bubble tea counter and a bakery where you merge pastries for 90 seconds.

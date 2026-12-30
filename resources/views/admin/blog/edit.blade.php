@@ -5,7 +5,7 @@
     $params = [$key, $locale];
     $status = $post?->status() ?? 'draft';
     $time = $post?->publishedAt()?->timezone(\App\Models\Game::PUBLICATION_TIMEZONE);
-    $selected = session()->hasOldInput() ? old('categories', []) : ($source?->categories() ?? []);
+    $selected = session()->hasOldInput() ? old('categories', []) : ($source?->gameCategories() ?? []);
 @endphp
 
 @section('title', $title)
@@ -94,21 +94,31 @@
                 @endif
             </section>
             <section class="wg-card">
-                <div class="mb-4 flex items-center justify-between">
-                    <h2 class="font-bold">Danh mục</h2>
+                <div class="mb-3 flex items-center justify-between">
+                    <label for="blog-category" class="font-bold">Danh mục blog</label>
+                    <a class="text-xs text-brand-400 hover:underline" href="{{ route('admin.blog-categories.index') }}" target="_blank" rel="noopener">Quản lý ↗</a>
+                </div>
+                <select id="blog-category" name="blog_category" class="wg-input">
+                    <option value="">Chưa phân loại</option>
+                    @foreach ($blogCategories as $slug => $name)
+                        <option value="{{ $slug }}" @selected(old('blog_category', $source?->meta['blog_category'] ?? '') === (string) $slug)>{{ $name }}</option>
+                    @endforeach
+                </select>
+            </section>
+            <section class="wg-card space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h2 class="font-bold">Thể loại game liên quan</h2>
                     <a class="text-xs text-brand-400 hover:underline" href="{{ route('admin.catalog.index') }}" target="_blank" rel="noopener">Quản lý ↗</a>
                 </div>
-                <div class="max-h-64 space-y-2 overflow-y-auto">
-                    @foreach ($categories as $slug => $name)
-                        <label class="flex items-center gap-2 text-sm text-slate-300">
-                            <input class="size-4 accent-brand-400" type="checkbox" name="categories[]" value="{{ $slug }}" @checked(in_array($slug, $selected, true))>
+                <div class="flex max-h-48 flex-wrap gap-2 overflow-y-auto">
+                    @foreach ($gameCategories as $slug => $name)
+                        <label class="flex cursor-pointer items-center gap-1.5 rounded-lg border border-white/10 px-2 py-1.5 text-xs text-slate-300 has-checked:border-brand-400/50 has-checked:bg-brand-400/10 has-checked:text-brand-400">
+                            <input class="accent-brand-400" type="checkbox" name="categories[]" value="{{ $slug }}" @checked(in_array((string) $slug, $selected, true))>
                             {{ $name }}
                         </label>
                     @endforeach
                 </div>
-            </section>
-            <section class="wg-card space-y-4">
-                <h2 class="font-bold">Game liên quan</h2>
+                <h2 class="border-t border-white/10 pt-4 font-bold">Game liên quan</h2>
                 <label class="block">
                     <span class="wg-label">Dùng ảnh bìa của game</span>
                     <input class="wg-input" name="cover" list="game-slugs" maxlength="160" value="{{ old('cover', $source?->meta['cover'] ?? '') }}" placeholder="Slug game">

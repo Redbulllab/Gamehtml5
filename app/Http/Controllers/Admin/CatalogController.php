@@ -4,8 +4,10 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Admin\Concerns\LogsAdminActions;
 use App\Http\Controllers\Controller;
+use App\Models\BlogCategory;
 use App\Models\Category;
 use App\Models\Tag;
+use App\Services\Content\ContentRepository;
 use App\Services\Media\ImageProcessor;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -17,7 +19,7 @@ use Illuminate\Validation\ValidationException;
 use Illuminate\View\View;
 use RuntimeException;
 
-/** Danh mục & tag (cùng một trang) */
+/** Danh mục game, tag và danh mục blog. */
 class CatalogController extends Controller
 {
     use LogsAdminActions;
@@ -28,7 +30,7 @@ class CatalogController extends Controller
     {
         return view('admin.catalog.index', [
             'categories' => Category::withCount('games')->with('article')->orderBy('sort_order')->get(),
-            'tags' => Tag::withCount('games')->orderBy('slug')->get(),
+            'tags' => Tag::withCount('games as usage_count')->orderBy('slug')->get(),
         ]);
     }
 
@@ -57,9 +59,49 @@ class CatalogController extends Controller
         return back()->with('success', 'Đã xóa danh mục.');
     }
 
+    public function blogCategories(ContentRepository $content): View
+    {
+        $counts = $content->blogSources()->countBy('meta.blog_category');
+        $categories = BlogCategory::orderBy('id')->get();
+        foreach ($categories as $category) {
+            $category->usage_count = $counts->get($category->slug, 0);
+        }
+
+        return view('admin.blog.categories', compact('categories'));
+    }
+
+    public function saveBlogCategory(Request $request, BlogCategory $blogCategory): RedirectResponse
+    {
+        $data = $this->labelData($request, $blogCategory);
+        if ($blogCategory->exists && $data['slug'] !== $blogCategory->slug) {
+            $this->ensureUnused($blogCategory);
+        }
+        $blogCategory->fill($data)->save();
+        $this->logAction($request, $blogCategory->wasRecentlyCreated ? 'blog_category.create' : 'blog_category.update', $blogCategory);
+
+        return back()->with('success', 'Đã lưu danh mục blog.');
+    }
+
+    public function destroyBlogCategory(Request $request, BlogCategory $blogCategory): RedirectResponse
+    {
+        $this->ensureUnused($blogCategory);
+        $this->logAction($request, 'blog_category.delete', $blogCategory, ['slug' => $blogCategory->slug]);
+        $blogCategory->delete();
+
+        return back()->with('success', 'Đã xóa danh mục blog.');
+    }
+
+    private function ensureUnused(BlogCategory $category): void
+    {
+        // Tính cả bài từ file, bản nháp, bài hẹn giờ và bài có thể khôi phục.
+        if (app(ContentRepository::class)->blogSources()->contains('meta.blog_category', $category->slug)) {
+            throw ValidationException::withMessages(['slug' => 'Hãy chuyển các bài sang danh mục khác trước khi đổi slug hoặc xóa.']);
+        }
+    }
+
     public function storeTag(Request $request): RedirectResponse
     {
-        $tag = Tag::create($this->tagData($request));
+        $tag = Tag::create($this->labelData($request, new Tag));
         $this->logAction($request, 'tag.create', $tag);
 
         return back()->with('success', 'Đã thêm tag.');
@@ -67,7 +109,7 @@ class CatalogController extends Controller
 
     public function updateTag(Request $request, Tag $tag): RedirectResponse
     {
-        $tag->update($this->tagData($request, $tag));
+        $tag->update($this->labelData($request, $tag));
         $this->logAction($request, 'tag.update', $tag);
 
         return back()->with('success', 'Đã lưu tag.');
@@ -149,13 +191,14 @@ class CatalogController extends Controller
         ];
     }
 
-    private function tagData(Request $request, ?Tag $tag = null): array
+    private function labelData(Request $request, Tag|BlogCategory $label): array
     {
-        $request->merge(['slug' => Str::slug($request->input('slug') ?: $request->input('name_vi'))]);
+        $slug = $request->input('slug') ?: $request->input('name_vi');
+        $request->merge(['slug' => is_string($slug) ? Str::slug($slug) : null]);
         $data = $request->validate([
             'name_vi' => ['required', 'string', 'max:40'],
-            'name_en' => ['nullable', 'string', 'max:40'],
-            'slug' => ['required', 'regex:/^[a-z0-9-]+$/', 'max:80', Rule::unique('tags', 'slug')->ignore($tag?->id)],
+            'name_en' => [$label instanceof BlogCategory ? 'required' : 'nullable', 'string', 'max:40'],
+            'slug' => ['required', 'regex:/^[a-z0-9-]+$/', 'max:80', Rule::unique($label->getTable(), 'slug')->ignore($label->id)],
         ]);
 
         return ['slug' => $data['slug'], 'name' => array_filter(['vi' => $data['name_vi'], 'en' => $data['name_en'] ?? null])];

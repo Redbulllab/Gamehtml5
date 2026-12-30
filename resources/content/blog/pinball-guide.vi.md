@@ -6,6 +6,7 @@ date: 2027-02-24T08:00:00+07:00
 updated: 2027-02-24
 cover: pinball-rush
 games: pinball-rush, space-pinball-neon, deluxe-arcade-pinball, thumb-pinball-pop
+blog_category: guides
 categories: arcade
 ---
 Bi bật lò xo, nảy tưng tưng trên mấy cái nấm, điểm chạy lách cách nghe sướng tai. Rồi nó lững thững rơi thẳng xuống giữa hai cần gạt. Anh em bấm cả hai bên lia lịa, hai cần vung lên đúng lúc bi vừa lọt qua. Quả thứ hai y hệt. Quả thứ ba chưa kịp hiểu chuyện gì thì đã hết ván, mục tiêu điểm còn xa lắc.

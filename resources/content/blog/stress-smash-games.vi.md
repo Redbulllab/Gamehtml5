@@ -6,6 +6,7 @@ date: 2026-12-26
 updated: 2026-12-26
 cover: super-stress-box
 games: smash-room, draw-to-smash-logic-puzzle, arkanoid-blocks, journey-brick-breaker, super-stress-box, ultimate-stress-box, cyber-wooden-fish, bubble-bath-pop, car-crash
+blog_category: top-games
 categories: casual, puzzle
 ---
 Game xả stress đập phá là kiểu game cho bạn đập vỡ đồ vật, bắn nổ bong bóng hay phá tan gạch trên màn hình, chơi vài phút cho nhẹ đầu rồi thoát ra. Trên Gamehot có một game đúng nghĩa đập phá là Smash Room, nơi bạn cầm búa tạ đập bình gốm, ti vi ống và cả két sắt. Quanh nó có thêm vài game cùng tinh thần: vẽ hình rơi xuống đập trứng, đánh bóng phá gạch có cục TNT nổ dây chuyền, và mấy game nhẹ hơn như gõ mõ, ghép đồ, bắn bong bóng bồn tắm.

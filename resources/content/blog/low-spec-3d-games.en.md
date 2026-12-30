@@ -6,6 +6,7 @@ date: 2027-01-16T08:00:00+07:00
 updated: 2027-01-16
 cover: arrow-out-3d
 games: arrow-out-3d, car-klotski-3d, cube-match-3d, model-jigsaw-3d, unscrew-bolts-3d, block-jigsaw-3d, billiards-3d-pro, parking-jam-hero
+blog_category: top-games
 categories: 3d, puzzle
 ---
 Open a 3D game on an aging laptop and the fan spins up, the picture hitches and your tap lands a moment late. You want to play something 3D without losing because of the hardware.

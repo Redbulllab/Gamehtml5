@@ -6,6 +6,7 @@ date: 2027-02-26T08:00:00+07:00
 updated: 2027-02-26
 cover: bao-cat-bien-thuy
 games: bao-cat-bien-thuy, voxel-space-3d, sieu-cup-3d, me-cung-loi-sao
+blog_category: tips
 categories: 3d
 ---
 Trận đang hay, anh em vừa rê tâm ngắm tới đầu tên lính gác thì hình khựng lại, tiếng kéo rè rè, vài giây sau nhân vật đã nằm xuống. Hoặc tệ hơn: bấm vào game, khung chơi đen thui, chờ mãi không có gì nhúc nhích. Cảm giác khó chịu nhất là không biết lỗi do máy, do mạng hay do trình duyệt, nên bấm tải lại liên tục và cầu may.

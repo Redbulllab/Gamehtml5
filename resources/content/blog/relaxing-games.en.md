@@ -6,6 +6,7 @@ date: 2026-12-19
 updated: 2026-12-19
 cover: yarnglen
 games: yarnglen, water-sort-puzzle, blossom-garden-sim, kitty-fishing-bay, chill-puzzle-300, coin-sort-chill, cyber-wooden-fish, zen-tile-triple, gold-miner
+blog_category: top-games
 categories: casual, puzzle
 ---
 Stress relief games online, free for adults, are short browser games with no timer chasing you, no enemies and little or nothing to lose: you play at your own pace, finish a level in a few minutes and close the tab feeling a bit lighter than when you opened it. These are eight of them from Gamehot, from a digital temple wooden fish you tap for "merit" to a cat captain fishing in a sunny bay.

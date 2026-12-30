@@ -197,6 +197,13 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'admin'])->group(fun
     Route::put('tags/{tag:id}', [Admin\CatalogController::class, 'updateTag'])->name('tags.update');
     Route::delete('tags/{tag:id}', [Admin\CatalogController::class, 'destroyTag'])->name('tags.destroy');
 
+    Route::prefix('blog/categories')->name('blog-categories.')->controller(Admin\CatalogController::class)->group(function () {
+        Route::get('/', 'blogCategories')->name('index');
+        Route::post('/', 'saveBlogCategory')->name('store');
+        Route::put('{blogCategory}', 'saveBlogCategory')->name('update');
+        Route::delete('{blogCategory}', 'destroyBlogCategory')->name('destroy');
+    });
+
     Route::prefix('blog')->name('blog.')->controller(Admin\BlogController::class)->group(function () {
         Route::get('/', 'index')->name('index');
         Route::get('create', 'edit')->name('create');

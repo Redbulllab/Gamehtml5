@@ -6,6 +6,7 @@ date: 2027-01-13T19:00:00+07:00
 updated: 2027-01-13T19:00:00+07:00
 cover: billiards-3d-pro
 games: billiards-3d-pro, pool-2pg, billiards-trick-shot
+blog_category: guides
 categories: sports
 ---
 Game bida 8 bi trên Gamehot là chế độ Classic 8-Ball (bản tiếng Việt ghi "Bóng 8 cổ điển") trong [3D Billiards Pro](game:billiards-3d-pro): bạn phá khung 15 bi, nhận nhóm bi trơn hoặc bi sọc, đánh hết nhóm của mình rồi mới được đưa bi số 8 màu đen vào lỗ. Game miễn phí, chạy ngay trên trình duyệt, dùng chuột hoặc chạm màn hình, không cần tải gì.

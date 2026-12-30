@@ -6,6 +6,7 @@ date: 2027-02-07T08:00:00+07:00
 updated: 2027-02-07
 cover: xiangqi-endgame-pro
 games: xiangqi-endgame-pro, chinese-chess-solo, chess-game
+blog_category: guides
 categories: co, puzzle
 ---
 Trên bàn chỉ còn bốn quân. Bên đỏ có xe, mã và tướng, bên đen trơ trọi một ông tướng trong cung, đề bài bảo đi một nước là xong. Vậy mà anh em nhìn mãi: xe lao lên thì sợ bị ăn, mã nhảy vào thì không chiếu, đi thử một nước thì tướng đen lách sang bên. Cái khó của cờ thế nằm ở chỗ đó. Quân ít nên tưởng dễ, nhưng vì ít nên sai một nước là không còn gì để gỡ.

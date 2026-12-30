@@ -1,13 +1,13 @@
 @extends('layouts.app')
 
-@section('title', __('Blog game: hướng dẫn, mẹo chơi & top game hay'))
+@section('title', $selected !== null ? $categories[$selected].' · Blog' : __('Blog game: hướng dẫn, mẹo chơi & top game hay'))
 @section('description', __('Hướng dẫn luật chơi, mẹo qua màn khó và danh sách game hay chơi ngay trên trình duyệt – cập nhật thường xuyên từ đội ngũ :site.', ['site' => config('app.name')]))
 
 @push('jsonld')
     {!! jsonld([
         '@type' => 'Blog',
         'name' => config('app.name').' Blog',
-        'url' => lroute('blog.index'),
+        'url' => lroute('blog.index', ['category' => $selected]),
         'inLanguage' => app()->getLocale(),
         'blogPost' => array_map(fn ($p) => ['@type' => 'BlogPosting', 'headline' => $p->title(), 'url' => $p->url(), 'datePublished' => $p->date()?->toDateString()], $posts),
     ]) !!}
@@ -21,6 +21,17 @@
         <h1 class="text-3xl font-extrabold tracking-tight">{{ __('Blog game') }}</h1>
         <p class="text-sm leading-relaxed text-slate-400">{{ __('Luật chơi, mẹo hay và những danh sách game đáng thử – viết bởi chính đội ngũ làm game của :site.', ['site' => config('app.name')]) }}</p>
     </header>
+
+    @if ($categories)
+        <nav aria-label="{{ __('Danh mục blog') }}" class="mb-6 flex flex-wrap gap-2">
+            @foreach (['' => __('Tất cả bài viết')] + $categories as $slug => $name)
+                @php $active = (string) $selected === (string) $slug; @endphp
+                <a href="{{ lroute('blog.index', ['category' => $slug === '' ? null : $slug]) }}"
+                   @if ($active) aria-current="page" @endif
+                   @class(['wg-chip min-h-9 h-auto max-w-full py-2 text-center wrap-anywhere', 'bg-brand-400 text-black hover:bg-orange-300' => $active])>{{ $name }}</a>
+            @endforeach
+        </nav>
+    @endif
 
     <div class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         @forelse ($posts as $post)
@@ -40,6 +51,9 @@
                 @endif
                 <div @class(['mt-10 max-w-xl' => $featured])>
                     <div class="mb-2 text-xs {{ $featured ? 'text-slate-200' : 'text-slate-400' }}">
+                        @if ($topic = $categories[$post->get('blog_category')] ?? null)
+                            <span class="mb-1 block font-semibold text-brand-400">{{ $topic }}</span>
+                        @endif
                         @if ($date = $post->date())<time datetime="{{ $date->toDateString() }}">{{ $date->translatedFormat(app()->getLocale() === 'vi' ? 'd/m/Y' : 'M j, Y') }}</time> · @endif
                         {{ __(':n phút đọc', ['n' => $post->readingMinutes()]) }}
                     </div>

@@ -6,6 +6,7 @@ date: 2027-01-15T08:00:00+07:00
 updated: 2027-01-15T08:00:00+07:00
 cover: arkanoid-blocks
 games: arkanoid-blocks, classic-hit-brick, journey-brick-breaker, king-brick-breaker, pinball-bricks-2999, ball-laser-bounce
+blog_category: top-games
 categories: casual, arcade
 ---
 To win brick breaker, control the angle instead of chasing the ball: hit it with the edge of the paddle to send it where you want, dig a tunnel through one side of the wall so the ball gets behind the bricks and bounces around up there on its own, and grab the wider paddle power-up when a stage gets crowded. In the newer ball-volley style, where you aim and fire a stream of balls at numbered bricks, you win by aiming tight along a side wall and clearing the lowest row first.

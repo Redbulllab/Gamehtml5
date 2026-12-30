@@ -14,6 +14,7 @@
         ['admin.catalog.index', 'Danh mục & tag', null, 'admin.catalog.*'],
         ['admin.scores.index', 'Điểm số', $todo['scores'], 'admin.scores.*'],
         ['admin.blog.index', 'Bài viết blog', null, 'admin.blog.*'],
+        ['admin.blog-categories.index', 'Danh mục blog', null, 'admin.blog-categories.*'],
         ['admin.navigation.index', 'Danh mục website', null, 'admin.navigation.*'],
         ['admin.pages.index', 'Trang nội dung', null, 'admin.pages.*'],
         ['admin.users.index', 'Người dùng', null, 'admin.users.*'],

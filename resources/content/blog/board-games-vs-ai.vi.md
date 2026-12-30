@@ -6,6 +6,7 @@ date: 2027-01-26T08:00:00+07:00
 updated: 2027-01-26
 cover: chess-game
 games: chess-game, chinese-chess-solo, gomoku-ai-pro, ca-ngua-ngan-ha, ludo-aero-chess, xiangqi-endgame-pro
+blog_category: reviews
 categories: co
 ---
 Muốn đánh cờ mà không có ai rảnh, vào phòng đấu online thì ngại bị người lạ hạ trong chục nước. Đánh với máy là cách dễ chịu nhất để làm quen: nghĩ bao lâu tùy mình, thua cũng chẳng ai thấy.

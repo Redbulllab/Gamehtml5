@@ -6,6 +6,7 @@ date: 2027-02-09T08:00:00+07:00
 updated: 2027-02-09
 cover: zombie-siege-3d
 games: zombie-siege-3d, doomsday-zombie-rush, merge-plants-zombies
+blog_category: tips
 categories: shooter, strategy
 ---
 Đợt một trôi qua nhẹ nhàng, anh em còn dư tiền nên mua đại cái đang nằm gần chân nhất. Đợt hai vẫn ổn. Tới đợt đông, zombie ùa từ mấy hướng cùng lúc, cái vừa mua lại nằm lệch một bên, còn món cần thì không đủ tiền. Rào sập, thanh máu căn cứ tụt như nước chảy, màn hình báo thua khi chỉ còn vài con nữa là xong.

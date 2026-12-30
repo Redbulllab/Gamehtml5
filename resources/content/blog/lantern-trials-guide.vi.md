@@ -6,6 +6,7 @@ date: 2027-01-28T08:00:00+07:00
 updated: 2027-01-28
 cover: hoi-den-sinh-ton
 games: hoi-den-sinh-ton, red-dot-clash, music-ball-3d, lantern-hop, snowball-rush-io
+blog_category: guides
 categories: action, casual, 3d
 ---
 [Hội Đèn Sinh Tồn](game:hoi-den-sinh-ton) bắt anh em vượt sáu vòng liên tiếp, mà mỗi vòng lại chơi một kiểu khác hẳn: lúc phải thả tay đúng lúc, lúc phải bấm thật nhanh. Vào sân không biết trước thì dễ rớt chỉ vì chưa hiểu vòng đó muốn gì.

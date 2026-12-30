@@ -6,6 +6,7 @@ date: 2027-01-06T08:00:00+07:00
 updated: 2027-01-06
 cover: fruit-fusion-dai-chien-trai-cay
 games: fruit-fusion-dai-chien-trai-cay, mouse-snack-raid, grab-a-baozi, ws-e4eb4c78-1943-46e2-8b66-e83458e1d2ca-sv, skyline-courier, blossom-bloom-match, barehand-fish-catch, rooftop-roast
+blog_category: top-games
 categories: casual, arcade
 ---
 A short break disappears fast if the game spends it on an intro. It's worse when someone calls your name mid-round and there's no way to stop.

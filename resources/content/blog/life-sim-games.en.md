@@ -6,6 +6,7 @@ date: 2027-01-09
 updated: 2027-01-09
 cover: life-restart-sim
 games: life-restart-sim, ceo-comeback-sim, comeback-life-quest, earn-100-million, marry-billionaire-sim, happy-village-life, grandma-bay-tycoon
+blog_category: top-games
 categories: story, casual
 ---
 Life simulator games online free to play let you try out a different life in a browser tab: roll talents at birth and watch the years go by, climb the corporate ladder, trade your way to a fortune, run a market stall or tend a small farm. Gamehot has seven of them. They need no download, and all seven are built for a portrait screen, so they work just as well on a phone as on a laptop.

@@ -6,6 +6,7 @@ date: 2027-02-14T20:00:00+07:00
 updated: 2027-02-14
 cover: billiards-3d-pro
 games: billiards-3d-pro, pool-2pg, bi-a-pho-dem, billiards-trick-shot
+blog_category: reviews
 categories: sports
 ---
 Cả đám ngồi quán nước, một đứa bảo làm ván bida cho đỡ buồn, mà quán bida gần nhất thì đã tắt đèn. Anh em mở điện thoại tìm game, ra một loạt cái tên: cái ghi 3D, cái vẽ phẳng, cái đòi góp xu, cái cho chơi hai người. Bấm thử từng cái thì hết nửa buổi.

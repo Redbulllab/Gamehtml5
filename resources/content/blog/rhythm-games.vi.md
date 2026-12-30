@@ -6,6 +6,7 @@ date: 2027-02-16T20:00:00+07:00
 updated: 2027-02-16
 cover: music-rhythm-beat
 games: music-rhythm-beat, music-ball-3d, cube-rhythm-dash, dual-lane-racer
+blog_category: top-games
 categories: arcade
 ---
 Một bài nhạc đang kẹt trong đầu, ngón tay tự gõ xuống mặt bàn theo phách, và anh em muốn có chỗ nào đó để mấy cú gõ ấy được tính điểm. Kẹt cái là máy không cho cài: điện thoại hết dung lượng, máy tính chung thì không có quyền, máy mượn thì ngại để lại cả đống app. Vậy là chỉ còn trình duyệt.

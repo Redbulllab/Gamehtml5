@@ -6,6 +6,7 @@ date: 2026-12-27
 updated: 2026-12-27
 cover: chibi-3kingdoms
 games: chibi-3kingdoms, peach-garden-brawl, three-kingdoms-cmd, stickman-3kingdoms, idle-kingdoms-rpg, stickman-kingdom-clash
+blog_category: top-games
 categories: strategy
 ---
 Three Kingdom game strategy comes down to the same few questions in every game of this kind: which heroes you bring, where you put them, and when you spend your big moves. Gamehot has five free Three Kingdoms games that run in the browser, and each asks those questions in a different way. Two use chibi heroes and ultimates, one is a three-lane battle where troops counter each other, one is a side-scrolling stickman campaign with Zhao Yun, and one is an idle RPG where your generals fight on their own.

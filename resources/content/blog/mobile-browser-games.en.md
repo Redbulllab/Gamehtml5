@@ -6,6 +6,7 @@ date: 2027-01-10
 updated: 2027-01-10
 cover: dan-tho-huc-xe
 games: dan-tho-huc-xe, block-blast, water-sort-puzzle, knife-throw-frenzy, head-soccer, zen-tile-triple
+blog_category: guides
 categories: casual, puzzle
 ---
 To play games on your phone without downloading anything, open the browser you already have (Chrome on Android, Safari on iPhone), go to a site of HTML5 games such as gamehot.cc, and tap a game. It loads in the tab and you play straight away. Nothing is installed, nothing takes up storage and there are no updates to wait for.

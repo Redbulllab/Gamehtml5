@@ -6,6 +6,7 @@ date: 2027-03-01T08:00:00+07:00
 updated: 2027-03-01
 cover: immortal-cultivation-rpg
 games: immortal-cultivation-rpg, hero-duel-rpg, monster-boss-rpg
+blog_category: guides
 categories: story, action
 ---
 Ba cái nút nằm cạnh nhau: Thiền, Lò rèn, Đột phá. Qi trong túi vừa đủ để bấm một trong hai cái sau, mà bấm cái này thì lát nữa thiếu cho cái kia. Lính mới vào game tu tiên hay đứng hình đúng chỗ đó, vì sợ tiêu sai một lần là hỏng cả đường tu.

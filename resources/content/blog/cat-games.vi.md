@@ -6,6 +6,7 @@ date: 2027-02-10T20:00:00+07:00
 updated: 2027-02-10
 cover: longcat
 games: longcat, kitty-snack-shop, kitty-match-3d, lazy-cat-runner, catch-kitty-3d, kitty-fishing-bay
+blog_category: top-games
 categories: casual, puzzle
 ---
 Giờ nghỉ trưa, anh em lướt hết một lượt video mèo lăn lộn, mèo đẩy cốc, mèo ngủ trong hộp giấy, mà tay vẫn ngứa. Nhà chưa nuôi được boss, hoặc boss thật đang quay lưng ngủ không thèm chơi cùng. Cài thêm một app nuôi thú thì máy đã chật, lại ngại mấy cái game bắt vào điểm danh mỗi ngày. Lúc này thứ cần tìm là vài game mèo dễ thương online, mở bằng trình duyệt, chơi một lúc rồi tắt không tiếc.

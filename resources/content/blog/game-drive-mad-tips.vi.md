@@ -6,6 +6,7 @@ date: 2027-02-01T08:00:00+07:00
 updated: 2027-02-01
 cover: drive-mad
 games: drive-mad, moto-trap, truck-slam
+blog_category: tips
 categories: racing, arcade
 ---
 Đoạn đầu phẳng lì, anh em đè ga một mạch, chiếc xe cam phóng lên dốc rất hăng. Tới đỉnh thì ngón tay vẫn chưa nhấc. Xe rời mặt đường, đầu ngóc lên trời, quay thêm chút nữa rồi đáp bằng nóc. Bấm Retry, chạy lại, tới đúng cái đỉnh ấy, ngửa đúng kiểu ấy.

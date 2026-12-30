@@ -6,6 +6,7 @@ date: 2027-02-19T20:00:00+07:00
 updated: 2027-02-19
 cover: lines98
 games: lines98, gold-miner, tetris-classic-pro, zuma-marble-blast, classic-hit-brick
+blog_category: top-games
 categories: arcade, puzzle
 ---
 Cái máy mới mua mỏng dính, không ổ đĩa, hệ điều hành đời mới. Anh em lục được cái đĩa game ngày xưa trong ngăn tủ, hoặc tải một file cài cũ từ đâu đó, rồi máy báo không chạy được. Cố nữa thì dính phần mềm lạ. Trong khi thứ anh em nhớ chỉ là bàn đá màu bật lên lúc bố mẹ đi vắng, cái móc đung đưa kéo vàng, mấy khối gạch rơi lộp bộp.

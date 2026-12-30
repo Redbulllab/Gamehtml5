@@ -6,6 +6,7 @@ date: 2027-01-14T08:00:00+07:00
 updated: 2027-01-14T08:00:00+07:00
 cover: classic-sudoku-pro
 games: classic-sudoku-pro, classic-2048-zen, 3d-mahjong, screw-puzzle
+blog_category: guides
 categories: puzzle
 ---
 The best sudoku tips when stuck are boring but they work: rescan the grid one digit at a time for a number that has only one possible home, then check that your pencil notes are up to date, then look for two cells in the same row, column or box that share the same two candidates. Most "impossible" positions open up at the first step, because the move you missed was a simple one.

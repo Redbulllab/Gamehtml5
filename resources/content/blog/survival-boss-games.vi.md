@@ -6,6 +6,7 @@ date: 2027-01-22T08:00:00+07:00
 updated: 2027-01-22
 cover: rogue-horde-vanguard
 games: rogue-horde-vanguard, ace-archer-3d, bullet-storm-horde, doomsday-survivor, blade-spin-survivor, crazy-barbarian-rogue
+blog_category: top-games
 categories: shooter, action
 ---
 Anh em nào chơi game sinh tồn chắc cũng quen cảnh này: mấy đợt đầu dễ như đi dạo, đến lúc quái kín màn hình thì không còn chỗ lách, máu tụt sạch trước khi kịp thấy trùm. Phần lớn là do đứng sai chỗ hoặc chọn nâng cấp theo cảm hứng.

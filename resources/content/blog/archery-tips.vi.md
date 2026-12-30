@@ -6,6 +6,7 @@ date: 2027-02-23T08:00:00+07:00
 updated: 2027-02-23
 cover: ace-archer-3d
 games: ace-archer-3d, cats-vs-dogs-td, master-hunter-3d, archero-bow-legend
+blog_category: tips
 categories: shooter
 ---
 Phát đầu rơi ngay trước mặt đích. Phát sau anh em bù thêm lực, thế là nó bay tuốt qua đầu. Phát thứ ba canh vào giữa hai lần trước, tưởng ăn chắc, ai dè gió đổi nhãn và cú ném lại hụt. Ai từng chơi trò bắn hay ném theo đường cong đều biết cái bực này.

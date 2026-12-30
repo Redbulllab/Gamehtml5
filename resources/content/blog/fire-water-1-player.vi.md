@@ -6,6 +6,7 @@ date: 2026-12-14
 updated: 2026-12-14
 cover: fire-water-duo
 games: fire-water-duo, tiny-hero-quest, duke-duck-quest, color-jump-arcade, pudding-boy-hop
+blog_category: guides
 categories: platformer, puzzle
 ---
 Game lửa và nước 1 người chơi trên Gamehot là [Fire & Water Duo](game:fire-water-duo): bạn một mình điều khiển cả hai nhân vật, Lửa và Nước, bấm Shift hoặc Q để đổi qua lại, rồi đưa từng người về đúng cửa của mình. Không cần người thứ hai ngồi cạnh, không cần chia bàn phím. Game miễn phí, chạy ngay trên trình duyệt, và có nút cảm ứng nên chơi được cả trên điện thoại.

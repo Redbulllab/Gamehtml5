@@ -6,6 +6,7 @@ date: 2027-01-19T08:00:00+07:00
 updated: 2027-01-19
 cover: classic-jigsaw
 games: classic-jigsaw, find-the-cow, water-sort-puzzle, tower-stack-3d, mono-pixel-bird
+blog_category: guides
 categories: casual, puzzle
 ---
 Anh em tìm một game miễn phí, bấm vào trang lạ, chưa kịp chơi đã thấy ba cái nút Tải ngay to đùng, thêm cái bảng báo máy nhiễm virus. Đến đoạn đó ai cũng chột dạ: chơi tiếp được không, có mất data không, có mất gì không.

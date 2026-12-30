@@ -6,6 +6,7 @@ date: 2027-02-15T08:00:00+07:00
 updated: 2027-02-15
 cover: rope-untangle-3d
 games: rope-untangle-3d, knit-yarn-unravel, ring-unlock-puzzle
+blog_category: guides
 categories: puzzle, casual
 ---
 Ba sợi dây bắt chéo nhau trên tấm bảng đinh. Anh em kéo sợi đỏ sang một bên, nó vắt qua sợi vàng. Kéo sợi vàng tránh ra, nó quàng luôn sợi xanh. Nhìn lại bộ đếm thì số lượt đã cạn mà mớ dây còn rối hơn lúc mới vào.

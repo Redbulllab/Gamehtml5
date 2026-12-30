@@ -6,6 +6,7 @@ date: 2027-02-21T20:00:00+07:00
 updated: 2027-02-21
 cover: classic-jigsaw
 games: classic-jigsaw, model-jigsaw-3d, block-jigsaw-3d, shader-jigsaw-art, video-jigsaw
+blog_category: top-games
 categories: puzzle, casual
 ---
 Hộp tranh ghép cũ trong tủ thường có chung một số phận. Đổ ra bàn thì hăm hở, ghép xong viền thì trời đã khuya, phải dọn để lấy chỗ ăn cơm. Vài hôm sau mở lại, thiếu đúng một mảnh ở giữa bầu trời. Nó nằm dưới gầm ghế, trong máy hút bụi, hay đâu đó không ai biết.

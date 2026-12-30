@@ -6,6 +6,7 @@ date: 2027-02-05T20:00:00+07:00
 updated: 2027-02-05
 cover: drift-dash
 games: drift-dash, drift-king-rush, daily-drift-3d, apex-drift-3d, vice-beach-motor-club
+blog_category: reviews
 categories: racing, arcade
 ---
 Anh em đang ngồi chờ xe, lôi điện thoại ra tìm game drift xe online miễn phí và thấy một loạt cái tên na ná nhau. Trôi dạt, Vua trôi dạt, Trôi dạt hàng ngày 3D, Apex Drift. Bấm đại vào một cái thì ra game đổi làn né xe, bấm cái khác lại ra game cần bàn phím, trong khi trên tay chỉ có mỗi cái màn hình cảm ứng.

@@ -6,6 +6,7 @@ date: 2027-02-01T20:00:00+07:00
 updated: 2027-02-01
 cover: neon-drift
 games: neon-drift, dual-lane-racer, apex-drift-3d, drive-mad, battle-cars-arena
+blog_category: top-games
 categories: racing, arcade
 ---
 Ăn tối xong, anh em ngồi vào máy tính, muốn cầm lái chừng mươi phút cho giãn đầu. Mở kho game ra thì bản đua nào tử tế cũng đòi cài vài chục gigabyte, cập nhật thêm một đống, chờ xong thì hứng cũng bay. Máy văn phòng hay laptop cũ còn chẳng có chỗ mà chứa.

@@ -6,6 +6,7 @@ date: 2027-01-31T08:00:00+07:00
 updated: 2027-01-31
 cover: tidewright
 games: tidewright, ben-bo-sua, kazehane, magic-tower-rpg, lighthouse-log, night-train
+blog_category: top-games
 categories: adventure, story
 ---
 Muốn một chuyến đi có chỗ để khám phá, có chuyện để theo, mà không phải cài cái game vài chục GB rồi cày cả tháng. Tìm trên mạng thì toàn ra game nặng hoặc game đặt tên "phiêu lưu" nhưng chỉ chạy né chướng ngại.

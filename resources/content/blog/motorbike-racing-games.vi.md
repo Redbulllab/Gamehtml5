@@ -6,6 +6,7 @@ date: 2027-01-20T08:00:00+07:00
 updated: 2027-01-20
 cover: moto-trap
 games: moto-trap, motorcycle-road-2, motorcycle-road, car-crash, motorcycle-road-3, stickman-bike, motorcycle-road-4, motorcycle-road-5
+blog_category: top-games
 categories: racing, arcade, casual
 ---
 Anh em gõ tìm game đua xe máy, ra một đống game tên na ná nhau, mở cái đầu tiên thì không biết bấm gì để né chiếc xe tải đang lù lù trước mặt. Chết ba lần liền là muốn tắt máy.

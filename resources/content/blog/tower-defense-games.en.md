@@ -6,6 +6,7 @@ date: 2027-01-03T08:00:00+07:00
 updated: 2027-01-03
 cover: me-cung-loi-sao
 games: me-cung-loi-sao, village-guard-td, invincible-tower-td, defense-battle-td, merge-tower-defense, plants-vs-zombies, haunted-dorm-clash, word-tower-defense
+blog_category: top-games
 categories: strategy
 ---
 Search for tower defense games online and you get a wall of similar names. Some want an install, and you often can't tell what kind of game it is until you're already in it. That matters, because building a maze plays very differently from planting a garden to hold five lanes.

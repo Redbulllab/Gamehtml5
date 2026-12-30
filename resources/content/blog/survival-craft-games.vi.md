@@ -6,6 +6,7 @@ date: 2027-02-26T20:00:00+07:00
 updated: 2027-02-26
 cover: beardie-craft-survival
 games: beardie-craft-survival, dig-deeper, dirtnap-sandbox, sandbox-particle-world
+blog_category: top-games
 categories: adventure, casual
 ---
 Có một kiểu thèm rất khó tả: muốn cầm cuốc bổ xuống đất, muốn gom vài khúc gỗ, muốn dựng cái gì đó che đầu trước khi trời sập tối. Nhưng cứ nghĩ tới việc tải một game thế giới mở nặng cả đống, tạo nhân vật, học bảng chế đồ dài dằng dặc là hết muốn.

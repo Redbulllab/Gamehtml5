@@ -6,6 +6,7 @@ date: 2026-12-13
 updated: 2026-12-13
 cover: two-player-party
 games: two-player-party, spin-wars-2pg, ping-pong-2pg, knife-hit-2pg, pool-2pg, memory-cards-2pg, chess-game, air-hockey-2pg, head-soccer, gomoku-ai-pro, ludo-aero-chess, power-ludo-chess, chinese-chess-solo
+blog_category: top-games
 categories: casual, co, sports
 ---
 Game 2 người chơi trên máy tính là kiểu game hai người ngồi cạnh nhau, dùng chung một bàn phím hoặc chung một màn hình, đấu trực tiếp với nhau thay vì đấu với máy. Không cần hai tài khoản, không cần mạng nhanh, cũng không phải chờ ghép trận. Một người giữ nửa trái bàn phím, người kia giữ nửa phải, vậy là đủ.

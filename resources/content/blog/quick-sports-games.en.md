@@ -6,6 +6,7 @@ date: 2027-01-24T08:00:00+07:00
 updated: 2027-01-24
 cover: soccer-blitz-2d
 games: soccer-blitz-2d, stick-soccer-duel, billiards-trick-shot, golf, golfing, ping-pong-2pg, air-hockey-2pg
+blog_category: top-games
 categories: sports
 ---
 You have five minutes and you feel like a match or a few pool shots. The big sports games take too long to load and longer to get into. What you need is something that starts at once and ends before your break does.

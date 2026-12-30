@@ -6,6 +6,7 @@ date: 2026-12-29
 updated: 2026-12-29
 cover: watermelon-merge-3d
 games: watermelon-merge-3d, merge-to-ten, number-stack-drop, merge-cards-vintage, merge-dream-home, imperial-palace-merge, merge-bakery, dino-merge-evo
+blog_category: top-games
 categories: puzzle
 ---
 Game hợp nhất trái cây là kiểu game bạn thả từng quả xuống một cái chậu, hai quả giống nhau chạm vào nhau thì hợp lại thành quả to hơn, cứ thế cho tới quả dưa hấu. Trên Gamehot, game đúng kiểu này là Mega Melon 3D: mười loại quả từ quả anh đào tới dưa hấu, vẽ 3D và lăn, nảy như quả bóng thật.

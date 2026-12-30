@@ -6,6 +6,7 @@ date: 2027-02-15T20:00:00+07:00
 updated: 2027-02-15
 cover: chess-game
 games: chess-game, gomoku-ai-pro, ludo-aero-chess, ca-ngua-ngan-ha
+blog_category: guides
 categories: co, casual
 ---
 Con thấy bố mẹ kê bộ cờ vua ra bàn, hào hứng được đúng ba phút. Đến lúc nghe quân mã đi hình chữ L, quân tốt đi thẳng mà ăn chéo, thì con đã quay sang xếp mấy quân thành đoàn tàu. Anh em nào từng dạy con chơi cờ chắc thấy cảnh này quen. Lỗi không nằm ở đứa nhỏ: cờ vua bắt nhớ sáu kiểu đi quân cùng lúc, trong khi con còn chưa quen chuyện chơi theo lượt và chấp nhận thua.

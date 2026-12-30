@@ -6,6 +6,7 @@ date: 2027-02-09T20:00:00+07:00
 updated: 2027-02-09
 cover: battlefield-formation
 games: battlefield-formation, legion-chronicles-td, tiny-war-commander, war-master, idle-kingdoms-rpg
+blog_category: guides
 categories: strategy
 ---
 Đặt trụ, chờ quái, nâng trụ, chờ quái. Thủ thành chơi lâu sinh ra cảm giác mình chỉ là người gác cổng, địch đến thì đỡ, địch không đến thì ngồi. Có lúc anh em muốn được làm bên tấn công: tự chọn lính, tự xếp ai đứng trước, rồi tự chịu trách nhiệm khi cả đội ngã rạp.

@@ -6,6 +6,7 @@ date: 2027-02-18T08:00:00+07:00
 updated: 2027-02-18
 cover: chess-game
 games: chess-game, chinese-chess-solo, xiangqi-endgame-pro
+blog_category: tips
 categories: co
 ---
 Hơn đối thủ cả một con hậu, trong bụng đã nghĩ đến ván sau, anh em đẩy hậu sát vào góc cho chắc ăn. Màn hình báo hòa. Vua đối phương không bị chiếu, nhưng cũng không còn ô nào để đi, thế là công cả ván đổ sông. Cái cảm giác ấy còn khó chịu hơn thua, vì rõ ràng mình nắm phần thắng trong tay.

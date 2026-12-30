@@ -6,6 +6,7 @@ date: 2027-02-13T08:00:00+07:00
 updated: 2027-02-13
 cover: classic-sokoban-box
 games: classic-sokoban-box, paper-maze-klotski, car-klotski-3d
+blog_category: guides
 categories: puzzle, casual
 ---
 Cái thùng cuối cùng rồi. Ô đích sáng ngay gần đó, anh em hăm hở đẩy thêm một cú cho nhanh. Thùng trôi tuột vào góc tường. Đi vòng lên, đi vòng xuống, không có phía nào đứng được để đẩy nó ra, mà game thì không cho kéo.

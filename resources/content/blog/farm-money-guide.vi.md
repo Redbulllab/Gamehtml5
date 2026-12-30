@@ -6,6 +6,7 @@ date: 2027-02-12T08:00:00+07:00
 updated: 2027-02-12
 cover: grandma-bay-tycoon
 games: grandma-bay-tycoon, happy-village-life, sheep-farm-tycoon, farm-match-harvest
+blog_category: guides
 categories: story, casual
 ---
 

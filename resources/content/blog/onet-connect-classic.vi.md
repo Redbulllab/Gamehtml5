@@ -6,6 +6,7 @@ date: 2027-01-08
 updated: 2027-01-08
 cover: onet-fish
 games: onet-fish, fruit-link-match, joy-tile-connect, mahjong-pairs, vita-mahjong-pairs
+blog_category: guides
 categories: puzzle, casual
 ---
 Game nối thú cổ điển online là kiểu game Pikachu quen thuộc: bạn chọn hai ô có hình giống nhau, và nếu nối được chúng bằng một đường gấp khúc tối đa 2 lần, không cắt qua ô nào khác, thì cả hai ô biến mất. Dọn sạch bàn là qua màn. Trên Gamehot, bạn chơi được kiểu này miễn phí ngay trên trình duyệt với Onet Fish (nối cá dưới biển) và Fruit Link Match (nối trái cây), không cần tải gì.

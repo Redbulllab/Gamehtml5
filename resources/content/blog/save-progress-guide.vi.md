@@ -6,6 +6,7 @@ date: 2027-03-02T08:00:00+07:00
 updated: 2027-03-02
 cover: water-sort-puzzle
 games: water-sort-puzzle, idle-big-boss, gold-miner, classic-2048-zen
+blog_category: guides
 categories: casual, puzzle
 ---
 Điện thoại báo sắp hết bộ nhớ. Anh em vào trình duyệt, tích hết mọi ô, bấm xóa cho nhẹ máy. Tối mở lại game xếp màu đang chơi dở, nó chào từ màn một như chưa từng quen biết. Mấy lọ khó nhằn ngồi gỡ cả tuần coi như chưa xảy ra, mà cũng chẳng có nút nào để gọi về.

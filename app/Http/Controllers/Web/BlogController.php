@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\Web;
 
 use App\Http\Controllers\Controller;
+use App\Models\BlogCategory;
 use App\Models\Game;
 use App\Services\Content\ContentDoc;
 use App\Services\Content\ContentRepository;
@@ -20,11 +21,21 @@ class BlogController extends Controller
 
     public function __construct(private ContentRepository $content) {}
 
-    public function index(): View
+    public function index(): View|RedirectResponse
     {
         $posts = $this->content->posts();
+        $counts = collect($posts)->countBy(fn (ContentDoc $post) => $post->get('blog_category'));
+        $categories = array_intersect_key(BlogCategory::names(app()->getLocale()), $counts->all());
+        $selected = request()->query('category');
+        if ($selected !== null) {
+            if (! is_string($selected) || ! isset($categories[$selected])) {
+                return redirect(lroute('blog.index'));
+            }
+            $posts = array_values(array_filter($posts, fn (ContentDoc $post) => $post->get('blog_category') === $selected));
+        }
 
         return view('pages.blog.index', [
+            'categories' => $categories, 'selected' => $selected,
             'posts' => $posts,
             'covers' => $this->content->covers($posts),
         ]);
@@ -67,6 +78,7 @@ class BlogController extends Controller
 
         return view('pages.blog.show', [
             'post' => $post,
+            'blogCategory' => BlogCategory::names($post->locale)[$post->get('blog_category')] ?? null,
             'body' => $this->content->expand($post->html),
             'faq' => array_map(fn ($f) => ['q' => $f['q'], 'a' => $this->content->expand($f['a'])], $post->faq),
             'cover' => $this->content->covers([$post])[$post->key] ?? null,

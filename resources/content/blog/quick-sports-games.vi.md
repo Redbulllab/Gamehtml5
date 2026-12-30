@@ -6,6 +6,7 @@ date: 2027-01-24T08:00:00+07:00
 updated: 2027-01-24
 cover: soccer-blitz-2d
 games: soccer-blitz-2d, stick-soccer-duel, billiards-trick-shot, golf, golfing, ping-pong-2pg, air-hockey-2pg
+blog_category: top-games
 categories: sports
 ---
 Giờ nghỉ trưa còn năm phút, anh em muốn đá một trận hay chọc vài cơ, mà game thể thao lớn thì tải lâu, vào trận cũng lâu. Cái cần là game mở lên đánh được ngay, hết ván lúc nào nghỉ lúc đó.

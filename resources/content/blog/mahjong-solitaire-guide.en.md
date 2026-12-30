@@ -6,6 +6,7 @@ date: 2027-01-12T08:00:00+07:00
 updated: 2027-01-12T08:00:00+07:00
 cover: 3d-mahjong
 games: 3d-mahjong, vita-mahjong-pairs, mahjong-chill-sort, mahjong-pairs, mahjong-slide-pairs, mahjong-kong-pop
+blog_category: guides
 categories: puzzle
 ---
 How to play mahjong solitaire for beginners comes down to one rule: find two identical tiles that are both free, click them to remove the pair, and keep going until the board is empty. A tile is free when nothing is stacked on top of it and at least one of its long sides, left or right, is open. Clear every tile and you win. Run out of free pairs while tiles remain and you are stuck.

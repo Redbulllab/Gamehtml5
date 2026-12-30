@@ -6,6 +6,7 @@ date: 2027-01-31T08:00:00+07:00
 updated: 2027-01-31
 cover: tidewright
 games: tidewright, ben-bo-sua, kazehane, magic-tower-rpg, lighthouse-log, night-train
+blog_category: top-games
 categories: adventure, story
 ---
 Sometimes you want somewhere to wander and a story to follow, without installing a huge game and giving it a month. Searching tends to turn up heavy downloads, or runners that call themselves adventures.

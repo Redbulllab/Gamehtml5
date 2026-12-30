@@ -6,6 +6,7 @@ date: 2027-02-23T20:00:00+07:00
 updated: 2027-02-23
 cover: apex-food-chain
 games: apex-food-chain, neon-snake-arena, snowball-rush-io, slime-swell
+blog_category: top-games
 categories: arcade, casual
 ---
 Cái sướng của game io online lớn dần thì ai chơi rồi đều hiểu: vào với thân bé tí, ăn vài hạt, to lên, rồi quay sang nhìn những kẻ vừa dọa mình bằng ánh mắt khác. Cái bực cũng quen: chờ phòng, mạng giật đúng lúc áp sát, hay vừa vào đã bị một con khổng lồ nuốt chửng trước khi kịp hiểu nút nào là nút tăng tốc.

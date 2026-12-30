@@ -6,6 +6,7 @@ date: 2027-02-06T08:00:00+07:00
 updated: 2027-02-06
 cover: dreadhead-parkour
 games: dreadhead-parkour, parkour-heroes, parkour-runner, ninja-parkour-run
+blog_category: tips
 categories: platformer, arcade
 ---
 Mái nhà trước mặt sắp hết, bên kia là một khoảng hở rộng gấp mấy lần chỗ vừa qua. Ngón cái của anh em giật xuống sớm một nhịp vì sợ. Nhân vật bay lên đẹp lắm, rồi hạ xuống đúng giữa khoảng không. Chơi lại, lần này đợi lâu quá, chạy tuột luôn khỏi mép.

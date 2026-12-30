@@ -6,6 +6,7 @@ date: 2027-01-04T08:00:00+07:00
 updated: 2027-01-04
 cover: tiem-banh-may
 games: tiem-banh-may, supermarket-tycoon, sheep-farm-tycoon, five-star-clinic, monkey-mart-idle, idle-big-boss, grandma-bay-tycoon, happy-village-life
+blog_category: top-games
 categories: casual, story
 ---
 Tycoon games look relaxed until the queue backs up, a shelf sits empty and the timer runs out with you a few coins short. Slow tapping is rarely the whole problem. Often the money went to the wrong thing in the first minute.

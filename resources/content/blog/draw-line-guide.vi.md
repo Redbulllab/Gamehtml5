@@ -6,6 +6,7 @@ date: 2027-02-17T08:00:00+07:00
 updated: 2027-02-17
 cover: save-the-dog
 games: save-the-dog, save-girl-draw, happy-glass-draw, one-stroke-dots
+blog_category: guides
 categories: puzzle, casual
 ---
 Chú chó ngồi giữa bãi cỏ, tổ ong treo trên cành, thanh mực còn đầy. Anh em kéo một đường vòng qua đầu nó, thả tay, lũ ong lao tới và tìm ngay ra một khe hở sát mặt đất. Vẽ lại to hơn thì hết mực giữa chừng. Vẽ nhỏ lại thì ong chui được từ bên hông. Sau vài lượt như thế, câu hỏi còn lại chỉ là rốt cuộc phải vẽ hình gì.

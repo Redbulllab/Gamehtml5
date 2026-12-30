@@ -6,6 +6,7 @@ date: 2027-02-08T20:00:00+07:00
 updated: 2027-02-08
 cover: eagle-eye-spotter
 games: eagle-eye-spotter, spot-diff-92, meme-spot-diff, meme-spotter-king, find-the-cow-puzzle
+blog_category: top-games
 categories: puzzle, casual
 ---
 Tối muộn, đầu đã mỏi vì công việc, anh em chỉ muốn ngó một bức tranh rồi tìm xem cái gì lạc chỗ. Mở đại một game, chưa kịp nhìn hết góc trái thì đồng hồ đỏ lên, chạm trượt hai cái là thua. Đang định thư giãn thành ra tim đập nhanh hơn lúc đầu.

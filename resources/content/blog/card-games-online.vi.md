@@ -6,6 +6,7 @@ date: 2027-03-01T20:00:00+07:00
 updated: 2027-03-01
 cover: merge-cards-vintage
 games: merge-cards-vintage, memory-journey-card, memory-cards-2pg, word-card-sort
+blog_category: top-games
 categories: casual, puzzle
 ---
 Tối cuối tuần, cả nhà ngồi ở phòng khách, anh em muốn mở một ván bài cho vui. Vừa nhắc chữ "bài" là có người nhíu mày, vì nghĩ ngay tới ăn thua, nạp tiền, chip ảo. Cũng khó trách, gõ tìm game bài thì thứ hiện ra phần nhiều là kiểu đó.

@@ -6,6 +6,7 @@ date: 2027-01-22T08:00:00+07:00
 updated: 2027-01-22
 cover: rogue-horde-vanguard
 games: rogue-horde-vanguard, ace-archer-3d, bullet-storm-horde, doomsday-survivor, blade-spin-survivor, crazy-barbarian-rogue
+blog_category: top-games
 categories: shooter, action
 ---
 The first few waves of a survival game feel easy. Then the screen fills up, there is no gap left to squeeze through, and your health is gone before the boss even shows. It usually comes down to where you were standing or which upgrades you grabbed without thinking.

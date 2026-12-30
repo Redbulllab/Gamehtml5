@@ -6,6 +6,7 @@ date: 2026-12-28
 updated: 2026-12-28
 cover: stickman-race
 games: stickman-race, stickman-bike, stickman-sniper-pro, stick-soccer-duel, stickman-3kingdoms, stickman-kingdom-clash
+blog_category: top-games
 categories: casual, action
 ---
 Game người que online là những game mà nhân vật chỉ là một hình người vẽ bằng vài nét: cái đầu tròn, thân và tay chân là những đường thẳng. Trên Gamehot có 6 game người que chơi miễn phí ngay trên trình duyệt, mỗi game một kiểu: chạy parkour trên mái nhà, đạp xe qua đồi, bắn tỉa trên sân thượng, đá bóng một chọi một, chém trận Tam Quốc và chỉ huy quân trên ba con đường.

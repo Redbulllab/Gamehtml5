@@ -6,6 +6,7 @@ date: 2027-01-17T08:00:00+07:00
 updated: 2027-01-17
 cover: kids-doodle-studio
 games: kids-doodle-studio, classic-jigsaw, find-the-cow, river-pals-sail, milk-for-cat, ocean-fish-match, rill-bloom
+blog_category: top-games
 categories: puzzle, casual
 ---
 Your child asks for the phone, you open a game site, and the first thing on screen is a zombie horde. Sorting through it while a small person tugs at your sleeve is no fun, and neither is installing a random app to keep the peace.

@@ -6,6 +6,7 @@ date: 2027-02-22T08:00:00+07:00
 updated: 2027-02-22
 cover: goods-sort-master
 games: goods-sort-master, bus-queue-sort, coin-sort-chill, sort-stack
+blog_category: guides
 categories: puzzle, casual
 ---
 Kệ số một có hai gói bim bim, anh em thuận tay nhét con gấu vào ô còn lại cho gọn. Kéo thêm lon nước sang ô trống cuối cùng. Rồi nhìn lại: kệ nào cũng kín, gói bim bim thứ ba nằm sờ sờ bên kia mà không có đường về. Đồng hồ vẫn chạy.

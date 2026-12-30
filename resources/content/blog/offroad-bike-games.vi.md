@@ -6,6 +6,7 @@ date: 2027-02-25T20:00:00+07:00
 updated: 2027-02-25
 cover: drive-mad
 games: drive-mad, stickman-bike, moto-trap, truck-slam
+blog_category: top-games
 categories: racing, arcade
 ---
 Chiếc xe nhỏ bò tới đỉnh dốc, ngón tay anh em vẫn đè nút ga vì đang trớn. Xe bay khỏi mép, mũi chổng lên trời, bánh sau chạm đất trước rồi lật ngửa. Đồng hồ tiến trình mới đi được một đoạn, và phải làm lại từ đầu. Lần sau đi rón rén quá thì không đủ đà qua khoảng trống.

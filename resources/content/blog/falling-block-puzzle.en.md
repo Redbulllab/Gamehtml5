@@ -6,6 +6,7 @@ date: 2026-12-23
 updated: 2026-12-23
 cover: tetris-classic-pro
 games: tetris-classic-pro, tetris-desktop-pro, sand-tetris, tetris-blast-boom, block-blast, block-blast-master
+blog_category: guides
 categories: casual, puzzle
 ---
 The block puzzle tips and tricks that matter most are simple: keep the surface of your stack flat, never cover an empty hole, check the next piece before you place the current one, and leave a single column open so a long bar can clear four lines at once. On 8x8 boards where pieces don't fall, the equivalent rule is to look at all three pieces in the tray before placing any of them, and always keep room for the biggest shape.

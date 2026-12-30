@@ -6,6 +6,7 @@ date: 2027-01-02
 updated: 2027-01-02
 cover: neon-snake-arena
 games: neon-snake-arena, longcat, snowball-rush-io, crowd-rush-3d
+blog_category: top-games
 categories: casual, arcade
 ---
 Game rắn săn mồi online trên điện thoại là kiểu game bạn lái một con rắn đi ăn mồi cho dài ra, tránh đâm vào thân rắn khác hoặc vào chính mình, và chơi ngay trên trình duyệt mà không cần cài ứng dụng. Trên Gamehot, game đúng chất rắn săn mồi nhất là Neon Snake Arena: rắn phát sáng neon, ăn hạt để lớn, tránh thân của những con rắn đối thủ. Bên cạnh đó có ba game mượn những ý tưởng quen thuộc của game rắn: Longcat (con mèo dài ra sau mỗi bước, giống rắn Nokia ngày xưa), Snowball Rush IO (lăn quả cầu tuyết to dần kiểu game io) và Crowd Rush 3D (gom đám đông cho dài hàng).

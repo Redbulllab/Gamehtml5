@@ -6,6 +6,7 @@ date: 2027-02-04T08:00:00+07:00
 updated: 2027-02-04
 cover: target-range-shot
 games: target-range-shot, mr-shoot, phantom-shooter, ace-archer-3d
+blog_category: tips
 categories: shooter
 ---
 Mục tiêu nhỏ bằng đầu ngón út, anh em đặt ngón cái lên để ngắm, thế là nó biến mất dưới ngón tay. Nhích một chút cho thấy lại thì đường ngắm đã lệch. Đến lúc thả ra, viên đạn sượt qua cách mục tiêu cả gang, mà trong băng còn có vài viên. Chơi trên máy tính thì con trỏ bé xíu, sang điện thoại mọi thứ khác hẳn.

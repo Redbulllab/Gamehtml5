@@ -6,6 +6,7 @@ date: 2027-02-07T20:00:00+07:00
 updated: 2027-02-07
 cover: sweet-princess-dress
 games: sweet-princess-dress, diva-hair-salon, nails-diy-manicure-master, lipstick-pin-hit
+blog_category: top-games
 categories: casual
 ---
 Đứa cháu gái kéo tay áo đòi mượn điện thoại để làm công chúa. Anh em mở kho ứng dụng, gõ chữ trang điểm, và hiện ra cả một dãy biểu tượng mắt to lấp lánh. Muốn thử cái nào cũng phải tải, có cái có thể đòi cấp quyền, quảng cáo hiện lên là bé bấm lung tung.

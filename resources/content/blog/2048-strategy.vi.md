@@ -6,6 +6,7 @@ date: 2026-12-17
 updated: 2026-12-17
 cover: classic-2048-zen
 games: classic-2048-zen, cloud-2048-match, cube-chain-2048, number-stack-drop, merge-to-ten, number-link-2248
+blog_category: tips
 categories: puzzle
 ---
 Cách chơi game 2048 được điểm cao là dồn ô lớn nhất vào một góc và giữ nó ở đó suốt ván: chỉ vuốt theo hai hướng chính (ví dụ xuống và trái), dùng hướng thứ ba khi bị kẹt, và gần như không bao giờ dùng hướng thứ tư. Hàng sát góc đó được xếp theo thứ tự giảm dần, ví dụ 256, 128, 64, 32, để mỗi lần ghép lại đẩy ô lớn thêm một bậc.

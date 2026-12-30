@@ -6,6 +6,7 @@ date: 2027-01-01
 updated: 2027-01-01
 cover: tidewright
 games: tidewright, saltline, yarnglen, stacking, hanging-net, zombie-siege-3d, yarn-sort-color, xiangqi-endgame-pro, neon-snake-arena, critter-clash
+blog_category: news
 categories: 3d, casual
 ---
 The new browser games on Gamehot for January 2027 are ten free games you can play straight away in a browser tab: two larger 3D games, Tidewright (sail a small boat and relight lighthouses in a storm) and Saltline (a first-person shooter on a rainy harbour), plus eight shorter games ranging from yarn puzzles and tower stacking to rope cutting, zombie defence and xiangqi endgames.

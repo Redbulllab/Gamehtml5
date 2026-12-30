@@ -6,6 +6,7 @@ date: 2026-12-22
 updated: 2026-12-22
 cover: zuma-marble-blast
 games: zuma-marble-blast, classic-sudoku-pro, classic-2048-zen, 3d-mahjong, water-sort-puzzle, screw-puzzle, zen-tile-triple, classic-jigsaw, onet-fish
+blog_category: top-games
 categories: puzzle, casual
 ---
 Free puzzle games online let you open a tab and start thinking straight away: fill a Sudoku grid, merge tiles toward 2048, pour coloured liquid until every vial is pure, or work out which bolt to pull first. Everything on Gamehot runs in the browser with no download and no sign-up. This guide picks nine puzzle games from the catalog that each test a different kind of thinking, and for each one it covers the rules, the controls on desktop and mobile, the stage names and the tips that actually help.

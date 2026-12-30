@@ -6,6 +6,7 @@ date: 2027-01-03T08:00:00+07:00
 updated: 2027-01-03
 cover: me-cung-loi-sao
 games: me-cung-loi-sao, village-guard-td, invincible-tower-td, defense-battle-td, merge-tower-defense, plants-vs-zombies, haunted-dorm-clash, word-tower-defense
+blog_category: top-games
 categories: strategy
 ---
 Tìm game thủ thành online thì ra cả đống tên na ná nhau, bấm vào mới biết có game phải tải, có game chỉ là quảng cáo dẫn đi chỗ khác. Anh em muốn một ván đặt trụ tử tế ngay trên trình duyệt thì việc đầu tiên là biết mỗi game chơi theo kiểu nào, vì xây mê cung khác hẳn với trồng cây giữ làn.

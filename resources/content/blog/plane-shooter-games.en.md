@@ -6,6 +6,7 @@ date: 2027-01-12T19:00:00+07:00
 updated: 2027-01-12T19:00:00+07:00
 cover: plane-fight-arcade
 games: plane-fight-arcade, pixel-air-strike, star-fleet-war, star-frontier-war, comet-guard, virus-buster-blast, big-hero-squad
+blog_category: top-games
 categories: shooter, arcade
 ---
 A plane shooter game online puts you in control of a fighter, steering it through waves of enemy aircraft and bullets while your guns fire on their own, and Gamehot has seven of them that run free in any browser. Two are classic fighter-jet shooters with a boss at the end of every stage, three take the fight into space, one shrinks it down to a nano-ship fighting microbes, and one flies a squad of three heroes against robots.

@@ -6,6 +6,7 @@ date: 2027-02-03T08:00:00+07:00
 updated: 2027-02-03
 cover: car-unblock-rush
 games: car-unblock-rush, parking-jam-hero, escape-parking-jam, car-klotski-3d
+blog_category: guides
 categories: puzzle, casual
 ---
 Chiếc xe vàng nằm ngay hàng lối ra, chỉ cần một đường thẳng là xong. Mỗi tội có chiếc xanh ngọc đậu chắn ngang. Màn đầu thì dời nó rồi cho xe vàng chạy là thoát. Vài màn sau, chiếc chắn đó lại bị xe khác chắn, xe khác lại bị xe tải ghì, và anh em ngồi đẩy tới đẩy lui cả chục nước mà bãi vẫn y nguyên.

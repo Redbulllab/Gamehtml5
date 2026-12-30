@@ -6,6 +6,7 @@ date: 2026-12-15
 updated: 2026-12-15
 cover: head-soccer
 games: head-soccer, soccer-blitz-2d, beach-soccer-pro, stick-soccer-duel, dual-hand-soccer
+blog_category: top-games
 categories: sports
 ---
 The big head soccer game online at Gamehot is [Head Soccer 2022](game:head-soccer), a one-on-one beach football match where two oversized heads guard a goal each, jump for headers and kick until the clock runs out. You play against the computer through the ten matches of the Coastal Cup. It's free, it runs in your browser, and it has touch controls for phones.

@@ -6,6 +6,7 @@ date: 2027-02-28T08:00:00+07:00
 updated: 2027-02-28
 cover: magic-tower-rpg
 games: magic-tower-rpg, tower-climb-rpg, hero-tower-climb
+blog_category: guides
 categories: story, puzzle
 ---
 Còn một cánh cửa nữa là tới cầu thang, mà trong túi không còn chìa nào cùng màu. Hoặc chìa thì có, nhưng con quái đứng chắn đòi nhiều máu hơn số anh em đang giữ. Lúc đó quay đầu cũng vô ích vì những bình hồi máu đã uống hết từ mấy ô trước. Chỉ còn cách chơi lại cả tầng.

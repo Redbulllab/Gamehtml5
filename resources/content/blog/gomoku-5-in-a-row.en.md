@@ -6,6 +6,7 @@ date: 2026-12-21
 updated: 2026-12-21
 cover: gomoku-ai-pro
 games: gomoku-ai-pro, chess-game, chinese-chess-solo, xiangqi-endgame-pro
+blog_category: guides
 categories: co
 ---
 How to win gomoku comes down to one idea: create two threats with a single move. Your opponent can only block one, so the other becomes five in a row. You get there by building open threes (three stones in a line with both ends empty), turning one into an open four (four in a row with both ends empty, which can't be stopped), and looking for moves that make two of those threats at once, called forks. On defence, block every open three before it grows and never ignore a four.

@@ -6,6 +6,7 @@ date: 2027-01-27T08:00:00+07:00
 updated: 2027-01-27
 cover: block-blast
 games: block-blast, candy-match3-engine, watermelon-merge-3d, hexa-clear-puzzle, gem-voyage-match3, merge-bakery, merge-dream-home
+blog_category: reviews
 categories: puzzle
 ---
 Gõ "game xếp hình" là ra một đống thứ trông na ná nhau: kẹo nhiều màu, khối vuông, trái cây lăn trong chậu. Bấm vào mới biết cái thì bắt đếm từng nước, cái thì chạy đồng hồ, chơi hai phút đã tắt vì không đúng kiểu mình thích.

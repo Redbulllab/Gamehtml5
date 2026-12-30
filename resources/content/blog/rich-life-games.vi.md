@@ -6,6 +6,7 @@ date: 2027-02-04T20:00:00+07:00
 updated: 2027-02-04
 cover: earn-100-million
 games: earn-100-million, ceo-comeback-sim, marry-billionaire-sim, comeback-life-quest, life-restart-sim
+blog_category: top-games
 categories: story
 ---
 

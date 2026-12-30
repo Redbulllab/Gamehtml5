@@ -6,6 +6,7 @@ date: 2027-01-17T08:00:00+07:00
 updated: 2027-01-17
 cover: kids-doodle-studio
 games: kids-doodle-studio, classic-jigsaw, find-the-cow, river-pals-sail, milk-for-cat, ocean-fish-match, rill-bloom
+blog_category: top-games
 categories: puzzle, casual
 ---
 Bé xin mượn điện thoại chơi game, anh em mở kho game ra thì thấy đủ thứ: bắn súng, zombie, đấu kiếm. Ngồi lọc từng cái mất thời gian, mà tải app lạ về máy thì lại ngại.

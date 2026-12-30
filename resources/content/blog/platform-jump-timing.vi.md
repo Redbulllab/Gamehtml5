@@ -6,6 +6,7 @@ date: 2027-02-20T08:00:00+07:00
 updated: 2027-02-20
 cover: lantern-hop
 games: lantern-hop, tiny-hero-quest, tofu-princess-jump, pudding-boy-hop
+blog_category: tips
 categories: platformer, adventure
 ---
 Tháp đậu phụ đang cao đẹp, cô công chúa đứng yên trên đỉnh, khối mới trượt vào từ bên cạnh. Anh em chạm. Màn hình hiện ra bảng đổ tháp kèm một câu tiếng Anh, đại ý là trễ một chút. Chỉ một chút thôi mà cả chồng đi tong.

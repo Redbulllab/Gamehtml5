@@ -6,6 +6,7 @@ date: 2027-01-25T08:00:00+07:00
 updated: 2027-01-25
 cover: memory-journey-card
 games: memory-journey-card, memory-cards-2pg, hide-ball-brain-teaser, classic-sudoku-pro, vita-mahjong-pairs, onet-fish, number-link-2248, circle-word
+blog_category: top-games
 categories: puzzle
 ---
 Tối muốn chơi gì đó phải động não một chút, nhưng mở ra toàn game xếp ba trẻ con hoặc đố mẹo có đồng hồ giục liên tục. Anh em người lớn thường cần game luật gọn, khó dần, và được chọn có bấm giờ hay không.

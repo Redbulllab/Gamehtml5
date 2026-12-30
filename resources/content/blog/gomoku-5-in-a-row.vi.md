@@ -6,6 +6,7 @@ date: 2026-12-21
 updated: 2026-12-21
 cover: gomoku-ai-pro
 games: gomoku-ai-pro, chess-game, chinese-chess-solo, xiangqi-endgame-pro
+blog_category: guides
 categories: co
 ---
 Game cờ caro 5 chặn 2 đầu là kiểu caro mà bạn phải xếp được 5 quân liền nhau, nhưng nếu cả hai đầu của hàng 5 đó đã bị quân đối phương chặn thì hàng đó không được tính thắng. Vì vậy người chơi theo luật này luôn nhắm tới hàng "mở", tức hàng còn ít nhất một đầu trống, và cách thắng chắc nhất là tạo bốn mở (bốn quân liền, hai đầu đều trống) hoặc một nước đi tạo hai mối đe dọa cùng lúc.

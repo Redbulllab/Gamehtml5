@@ -6,6 +6,7 @@ date: 2027-01-29T08:00:00+07:00
 updated: 2027-01-29
 cover: chinese-chess-solo
 games: chinese-chess-solo, xiangqi-endgame-pro, chess-game, gomoku-ai-pro, ludo-aero-chess
+blog_category: guides
 categories: co
 ---
 Biết quân đi thế nào rồi mà ngồi trước bàn cờ đầy đủ vẫn đơ: nước đầu đi quân gì? Nhiều anh em đẩy tốt lung tung, đến nước thứ mười thì xe còn nằm trong góc và đối thủ đã tràn sang.

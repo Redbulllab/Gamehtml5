@@ -6,6 +6,7 @@ date: 2027-02-03T20:00:00+07:00
 updated: 2027-02-03
 cover: memory-cards-2pg
 games: memory-cards-2pg, knife-hit-2pg, pool-2pg, ca-ngua-ngan-ha, ping-pong-2pg
+blog_category: top-games
 categories: casual
 ---
 Cơm xong, hai đứa nằm dài trên ghế, mỗi người ôm một cái máy, lâu lâu quay sang đưa nhau coi một cái clip rồi lại im. Muốn làm gì đó chung mà ra ngoài thì lười, bày bàn cờ thì không có, còn rủ tải game là nghe ngay câu máy hết chỗ rồi.

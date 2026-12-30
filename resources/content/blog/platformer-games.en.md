@@ -6,6 +6,7 @@ date: 2027-01-21T08:00:00+07:00
 updated: 2027-01-21
 cover: duke-duck-quest
 games: duke-duck-quest, tiny-hero-quest, fire-water-duo, happy-chick-jump, lantern-hop, skyline-courier
+blog_category: top-games
 categories: platformer, adventure
 ---
 Platformers look simple enough, just run and jump, until you fall into the same gap ten times. Start on a hard one and you quit. Start on a very soft one and you get bored.

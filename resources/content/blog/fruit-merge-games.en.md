@@ -6,6 +6,7 @@ date: 2026-12-29
 updated: 2026-12-29
 cover: watermelon-merge-3d
 games: watermelon-merge-3d, merge-to-ten, number-stack-drop, merge-cards-vintage, merge-dream-home, imperial-palace-merge, merge-bakery, dino-merge-evo
+blog_category: top-games
 categories: puzzle
 ---
 Merge games without energy let you keep playing for as long as you like: no lightning bolts that run out, no refill timer, no prompt to wait four hours or pay to continue. The eight merge games on Gamehot work that way. Each stage has its own limit, such as a number of drops, moves or cards, but when you lose you press restart and go again straight away.

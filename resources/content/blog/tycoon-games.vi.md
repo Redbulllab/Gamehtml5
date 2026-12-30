@@ -6,6 +6,7 @@ date: 2027-01-04T08:00:00+07:00
 updated: 2027-01-04
 cover: tiem-banh-may
 games: tiem-banh-may, supermarket-tycoon, sheep-farm-tycoon, five-star-clinic, monkey-mart-idle, idle-big-boss, grandma-bay-tycoon, happy-village-life
+blog_category: top-games
 categories: casual, story
 ---
 Game kinh doanh nghe thì nhàn, vào chơi mới thấy khách đứng đợi, kệ trống, đồng hồ chạy còn tiền thì chưa đủ. Nhiều anh em thua không phải vì bấm chậm mà vì xài tiền sai chỗ ngay từ phút đầu.

@@ -6,6 +6,7 @@ date: 2027-01-28T08:00:00+07:00
 updated: 2027-01-28
 cover: hoi-den-sinh-ton
 games: hoi-den-sinh-ton, red-dot-clash, music-ball-3d, lantern-hop, snowball-rush-io
+blog_category: guides
 categories: action, casual, 3d
 ---
 [Lantern Trials](game:hoi-den-sinh-ton) asks you to clear six rounds in a row, and each one plays differently. One wants you to let go at the right instant, the next wants frantic clicking. Walk in cold and you can be out before you understand what a round expects.

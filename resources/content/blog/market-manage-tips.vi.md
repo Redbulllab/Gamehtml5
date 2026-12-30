@@ -6,6 +6,7 @@ date: 2027-02-21T08:00:00+07:00
 updated: 2027-02-21
 cover: supermarket-tycoon
 games: supermarket-tycoon, monkey-mart-idle, master-chef-bistro, kitty-snack-shop
+blog_category: tips
 categories: story, casual
 ---
 Cảnh này dân mê game bán hàng chắc quen. Anh em đang hí hoáy bổ sung kệ rau, ngẩng lên thì quầy thu ngân đã có mấy người đứng đợi. Vội chạy sang tính tiền thì kệ lại trống, khách mới vào không có gì để mua. Đuổi đầu này hụt đầu kia, đồng hồ cạn dần, doanh thu còn cách mục tiêu một quãng xa.

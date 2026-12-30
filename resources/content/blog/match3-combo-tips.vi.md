@@ -6,6 +6,7 @@ date: 2027-02-19T08:00:00+07:00
 updated: 2027-02-19
 cover: gem-voyage-match3
 games: gem-voyage-match3, rocket-blast-match3, candy-match3-engine, orb-pop-match3
+blog_category: tips
 categories: puzzle, casual
 ---
 Còn một lớp phong ấn ở góc dưới bên phải, thanh lượt chỉ số 1, và quanh đó không có cặp nào ghép được. Anh em đành đi một nước bâng quơ ở giữa bảng, mong đá rơi xuống giúp. Đá rơi, không trúng gì cả. Màn kết thúc với đúng một lớp pha lê còn nguyên.

@@ -6,6 +6,7 @@ date: 2027-02-27T08:00:00+07:00
 updated: 2027-02-27
 cover: air-hockey-2pg
 games: air-hockey-2pg, ping-pong-2pg, pool-2pg
+blog_category: guides
 categories: sports
 ---
 

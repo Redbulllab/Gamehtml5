@@ -6,6 +6,7 @@ date: 2027-01-21T08:00:00+07:00
 updated: 2027-01-21
 cover: duke-duck-quest
 games: duke-duck-quest, tiny-hero-quest, fire-water-duo, happy-chick-jump, lantern-hop, skyline-courier
+blog_category: top-games
 categories: platformer, adventure
 ---
 Game đi cảnh nhìn đơn giản, chạy với nhảy, vậy mà anh em rớt đúng một cái hố mười lần liền. Chọn nhầm game khó ngay từ đầu thì chán, chọn game dễ quá thì buồn ngủ.

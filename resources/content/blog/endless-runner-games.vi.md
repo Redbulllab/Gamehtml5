@@ -6,6 +6,7 @@ date: 2027-02-06T20:00:00+07:00
 updated: 2027-02-06
 cover: endless-roll-ball
 games: endless-roll-ball, lantern-hop, corgi-dash-run, sky-runner, parkour-heroes
+blog_category: top-games
 categories: platformer, arcade
 ---
 Nồi cơm còn mười phút nữa mới chín, xe chưa tới, hoặc buổi họp lùi lại chẳng rõ bao lâu. Khoảng trống kiểu đó chẳng đủ cho một game có cốt truyện. Anh em không muốn đọc hướng dẫn, không muốn dựng đội hình, chỉ muốn bấm một cái là có thứ để làm.

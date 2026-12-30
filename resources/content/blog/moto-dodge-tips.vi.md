@@ -6,6 +6,7 @@ date: 2027-02-16T08:00:00+07:00
 updated: 2027-02-16
 cover: motorcycle-road
 games: motorcycle-road, motorcycle-road-2, motorcycle-road-3, motorcycle-road-4, motorcycle-road-5
+blog_category: tips
 categories: racing, arcade
 ---
 Vừa bấm bắt đầu chuyến đi, đường còn thoáng, anh em thấy một đồng xu lấp lánh ở làn bên nên vuốt sang. Xu vào túi. Ngay sau lưng đồng xu là đuôi một chiếc xe tải xanh, to chiếm hết làn, và không còn kịp vuốt về. Màn hình hiện tai nạn, quãng đường chưa tới trăm mét.

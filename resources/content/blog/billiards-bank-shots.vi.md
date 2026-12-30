@@ -6,6 +6,7 @@ date: 2027-01-30T08:00:00+07:00
 updated: 2027-01-30
 cover: billiards-trick-shot
 games: billiards-trick-shot, billiards-3d-pro, bi-a-pho-dem, pool-2pg, ball-laser-bounce
+blog_category: tips
 categories: sports
 ---
 Bi mục tiêu bị chắn, đường thẳng không có, chỉ còn cách cho bi chạm băng. Nhiều anh em tới đoạn này là đánh cầu may, rồi nhìn bi chạy lệch cả gang tay mà không hiểu sai ở đâu.

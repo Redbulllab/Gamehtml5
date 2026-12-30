@@ -6,6 +6,7 @@ date: 2027-02-12T20:00:00+07:00
 updated: 2027-02-12
 cover: kitty-fishing-bay
 games: kitty-fishing-bay, barehand-fish-catch, catch-fish, pixel-fish-ocean
+blog_category: top-games
 categories: casual
 ---
 Cơm tối xong, tivi đang nói gì đó không ai nghe, anh em muốn một thứ để tay làm mà đầu được nghỉ. Câu cá là lựa chọn hợp lý: thả móc, chờ, kéo lên, không ai giục. Nhưng ra hồ thì trời tối rồi, còn mở mấy trò câu cá tải về thì dễ gặp cảnh cần xịn, mồi xịn nằm sau cửa hàng nạp.

@@ -6,6 +6,7 @@ date: 2027-02-02T08:00:00+07:00
 updated: 2027-02-02
 cover: merge-tower-defense
 games: merge-tower-defense, merge-fight-td, merge-plants-zombies, phao-dai-ngan-ha
+blog_category: tips
 categories: strategy, puzzle
 ---
 Nhìn xuống bàn, ô nào cũng có tháp. Một khẩu cấp 2, một khẩu cấp 1, hai khẩu khác loại nằm cạnh nhau không ghép được. Vàng thì còn đó mà hết chỗ triệu hồi, đợt quái kế đã ló đầu ở cuối đường. Vài giây sau con to nhất lững thững đi qua hàng thủ và lõi vỡ.

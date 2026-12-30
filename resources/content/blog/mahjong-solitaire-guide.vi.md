@@ -6,6 +6,7 @@ date: 2027-01-12T08:00:00+07:00
 updated: 2027-01-12T08:00:00+07:00
 cover: 3d-mahjong
 games: 3d-mahjong, vita-mahjong-pairs, mahjong-chill-sort, mahjong-pairs, mahjong-slide-pairs, mahjong-kong-pop
+blog_category: guides
 categories: puzzle
 ---
 Cách chơi game mahjong (bản một người, hay gọi là mahjong solitaire hoặc mạt chược xếp hình) rất ngắn gọn: trên bàn có một đống quân mạt chược xếp chồng nhiều tầng, bạn tìm hai quân giống hệt nhau mà cả hai đều đang "tự do", bấm vào để gỡ chúng ra, và cứ thế cho tới khi bàn trống. Một quân được coi là tự do khi không có quân nào đè lên trên và còn trống ít nhất một bên, trái hoặc phải. Bàn trống là thắng. Hết cặp để gỡ mà bàn vẫn còn quân là bị kẹt.

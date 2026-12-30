@@ -6,6 +6,7 @@ date: 2027-01-19T08:00:00+07:00
 updated: 2027-01-19
 cover: classic-jigsaw
 games: classic-jigsaw, find-the-cow, water-sort-puzzle, tower-stack-3d, mono-pixel-bird
+blog_category: guides
 categories: casual, puzzle
 ---
 You search for a free game, land on a site you have never seen, and before anything loads there are three huge Download buttons and a box claiming your phone has a virus. At that point it is fair to ask whether you should keep going, how much data this is eating and what you might be giving away.

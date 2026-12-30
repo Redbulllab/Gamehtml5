@@ -2,6 +2,7 @@
 
 namespace Tests\Feature;
 
+use App\Models\BlogCategory;
 use App\Models\Category;
 use App\Models\Game;
 use App\Models\GameVersion;
@@ -25,10 +26,10 @@ class ContentTest extends TestCase
         parent::setUp();
         $this->root = storage_path('framework/testing/content-'.uniqid());
         $files = [
-            'blog/chess.en.md' => "---\nslug: how-to-play-chess\ntitle: How to Play Chess\ndescription: Chess rules.\ndate: 2026-01-10\ncover: co-vua\ngames: co-vua\ncategories: board\n---\nIntro with [our chess](game:co-vua) and [gomoku](post:gomoku).\n\n## Setup\nText.\n\n{{games:co-vua,missing-game}}\n\n[FIDE](https://www.fide.com/)\n",
+            'blog/chess.en.md' => "---\nslug: how-to-play-chess\ntitle: How to Play Chess\ndescription: Chess rules.\ndate: 2026-01-10\ncover: co-vua\ngames: co-vua\nblog_category: guides\ncategories: board\n---\nIntro with [our chess](game:co-vua) and [gomoku](post:gomoku).\n\n## Setup\nText.\n\n{{games:co-vua,missing-game}}\n\n[FIDE](https://www.fide.com/)\n",
             'blog/chess.vi.md' => "---\nslug: cach-choi-co-vua\ntitle: Cách chơi cờ vua\ndescription: Luật cờ vua.\ndate: 2026-01-10\ncover: co-vua\ngames: co-vua\ncategories: board\n---\nXem [cờ caro](post:gomoku).\n",
             'blog/gomoku.en.md' => "---\nslug: gomoku-rules\ntitle: Gomoku Rules\ndescription: Five in a row.\ndate: 2026-01-05\ngames: co-vua\ncategories: board\n---\nText.\n",
-            'blog/future.en.md' => "---\nslug: future-post\ntitle: Future\ndescription: Later.\ndate: 2099-01-01\n---\nSoon.\n",
+            'blog/future.en.md' => "---\nslug: future-post\ntitle: Future\nblog_category: news\ndescription: Later.\ndate: 2099-01-01\n---\nSoon.\n",
         ];
         foreach ($files as $path => $text) {
             File::ensureDirectoryExists(dirname("{$this->root}/{$path}"));
@@ -103,6 +104,58 @@ class ContentTest extends TestCase
         $this->travel(1)->minute();
         $this->get('/blog/new-chess')->assertOk()->assertSee('<strong>chess</strong>', false)->assertDontSee('rel="alternate" hreflang="vi"', false);
         $this->get('/vi/blog/co-hay')->assertNotFound();
+    }
+
+    public function test_blog_categories_filter_articles_independently_of_games_and_translations(): void
+    {
+        $this->get('/blog')->assertOk()->assertSee('Game guides')->assertDontSee('Gaming news');
+        $this->get('/blog?category=guides')->assertOk()->assertSee('How to Play Chess')->assertDontSee('Gomoku Rules');
+        $this->get('/blog?category=news')->assertRedirect('/blog');
+        $this->get('/blog/how-to-play-chess')->assertSee('articleSection')->assertSee('/blog?category=guides');
+        $this->get('/vi/blog')->assertOk()->assertDontSee('Hướng dẫn chơi game');
+
+        $this->actingAs(User::factory()->admin()->create());
+        $this->get('/admin/blog?category=guides&game_category=board')->assertSee('How to Play Chess')->assertDontSee('Gomoku Rules');
+        $this->get('/admin/blog?game_category=board')->assertSee('Gomoku Rules');
+        $this->get('/admin/blog/chess/en/edit')->assertOk()->assertSee('name="blog_category"', false)->assertSee('name="categories[]"', false);
+        $data = [
+            'revision' => 0, 'title' => 'Cách chơi cờ vua', 'body' => 'Chơi thử', 'status' => 'published',
+            'categories' => ['board'], 'games' => 'co-vua',
+        ];
+        $this->put('/admin/blog/chess/vi', ['blog_category' => 'board'] + $data)->assertSessionHasErrors('blog_category');
+        $this->put('/admin/blog/chess/vi', ['blog_category' => 'tips'] + $data)->assertSessionHasNoErrors();
+        $this->get('/vi/blog?category=tips')->assertOk()->assertSee('Mẹo và thủ thuật')->assertSee('Cách chơi cờ vua');
+        $repo = app(ContentRepository::class);
+        $this->assertSame('chess', $repo->postsForCategory('board', 3, 'vi')[0]->key);
+        $this->assertSame('chess', $repo->postsForGame('co-vua', 3, 'vi')[0]->key);
+        $this->assertSame([], $repo->postsForCategory('tips', 3, 'vi'));
+        $this->get('/blog?category=guides')->assertOk()->assertSee('How to Play Chess');
+    }
+
+    public function test_blog_category_management_protects_file_and_trashed_posts(): void
+    {
+        $url = '/admin/blog/categories';
+        $this->actingAs(User::factory()->create())->post($url)->assertForbidden();
+        $this->actingAs(User::factory()->admin()->create());
+        $this->get($url)->assertOk()->assertSee('1 bản');
+        $this->delete($url.'/'.BlogCategory::where('slug', 'news')->firstOrFail()->id)->assertSessionHasErrors('slug');
+        $data = ['name_vi' => 'Góc cờ', 'name_en' => 'Board articles', 'slug' => 'board'];
+        Category::create(['slug' => 'board', 'name' => ['vi' => 'Cờ']]);
+        $this->post($url, $data)->assertSessionHasNoErrors();
+        $this->post($url, $data)->assertSessionHasErrors('slug');
+        $path = $url.'/'.BlogCategory::where('slug', 'board')->firstOrFail()->id;
+        $this->put($path, ['name_vi' => 'Chuyện cờ'] + $data)->assertSessionHasNoErrors();
+        $this->assertSame('Chuyện cờ', BlogCategory::names('vi')['board']);
+        $this->delete($path)->assertSessionHasNoErrors();
+        $this->assertDatabaseHas('categories', ['slug' => 'board']);
+        $this->assertDatabaseMissing('blog_categories', ['slug' => 'board']);
+
+        $guides = $url.'/'.BlogCategory::where('slug', 'guides')->firstOrFail()->id;
+        $this->put($guides, $data)->assertSessionHasErrors('slug');
+        $this->put($guides, ['slug' => 'guides'] + $data)->assertSessionHasNoErrors();
+        $this->get('/blog')->assertSee('Board articles');
+        $this->delete('/admin/blog/chess/en', ['revision' => 0])->assertSessionHasNoErrors();
+        $this->delete($guides)->assertSessionHasErrors('slug');
     }
 
     public function test_blog_index_lists_published_posts_only(): void

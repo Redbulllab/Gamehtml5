@@ -6,6 +6,7 @@ date: 2027-02-08T08:00:00+07:00
 updated: 2027-02-08
 cover: block-blast
 games: block-blast, block-blast-master, block-gem-clear, wooden-puzzle-pack
+blog_category: tips
 categories: puzzle, casual
 ---
 Bàn đang thoáng, anh em thả liền tay mấy mảnh nhỏ vào giữa cho gọn mắt. Đến lượt khay đưa ra một khối vuông ba nhân ba, ngó quanh thì ô trống còn nhiều mà không chỗ nào đủ liền nhau. Ván dừng ở đó, dù mới vài phút trước mọi thứ còn rất dễ chịu.

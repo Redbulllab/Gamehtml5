@@ -6,6 +6,7 @@ date: 2027-01-05T08:00:00+07:00
 updated: 2027-01-05
 cover: village-guard-td
 games: village-guard-td, invincible-tower-td, defense-battle-td, me-cung-loi-sao, merge-tower-defense, goofy-crazy-td, base-defense-battle, plants-vs-zombies
+blog_category: tips
 categories: strategy
 ---
 You've lined both sides of the road with towers, spent every coin, and something still walks through on wave four. Usually the trouble is where the towers sit and what you bought first. Having too few is less often the cause.

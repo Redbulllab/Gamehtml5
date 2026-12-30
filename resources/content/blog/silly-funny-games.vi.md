@@ -6,6 +6,7 @@ date: 2027-02-28T20:00:00+07:00
 updated: 2027-02-28
 cover: slacking-evo
 games: slacking-evo, stay-awake-dash, wild-brain-meme, daily-meme-quiz, meme-spotter-king
+blog_category: top-games
 categories: casual
 ---
 Sáu giờ chiều, file còn mở, tin nhắn công việc vẫn nhảy, còn đầu anh em thì đặc như cháo nguội. Lúc đó mà mở một game phải nhớ mười phím, đọc ba trang cốt truyện hay canh tâm ngắm từng li thì chỉ thêm mệt. Cái cần là thứ ngớ ngẩn: bấm một cái, thấy một con gì đó làm trò, cười khẩy một tiếng rồi quay lại với đời.

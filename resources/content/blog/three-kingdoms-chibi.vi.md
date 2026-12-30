@@ -6,6 +6,7 @@ date: 2026-12-27
 updated: 2026-12-27
 cover: chibi-3kingdoms
 games: chibi-3kingdoms, peach-garden-brawl, three-kingdoms-cmd, stickman-3kingdoms, idle-kingdoms-rpg, stickman-kingdom-clash
+blog_category: top-games
 categories: strategy
 ---
 Game Tam Quốc chibi là những game lấy các tướng thời Tam Quốc như Triệu Vân, Quan Vũ, Tào Tháo, vẽ lại thành nhân vật đầu to người nhỏ, rồi cho bạn đánh qua những trận nổi tiếng như Hổ Lao quan hay Xích Bích. Trên Gamehot có 5 game như vậy, chơi miễn phí ngay trên trình duyệt: hai game chibi đúng nghĩa, một game chỉ huy quân theo làn, một game người que chém theo màn và một game nhập vai tự đánh.

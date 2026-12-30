@@ -6,6 +6,7 @@ date: 2027-01-13T08:00:00+07:00
 updated: 2027-01-13T08:00:00+07:00
 cover: screw-puzzle
 games: screw-puzzle, unbolt-screw-51, unscrew-bolts-3d, hammer-screw-jam, unbolt-escape-jam, nuts-and-bolts-2
+blog_category: guides
 categories: puzzle, casual
 ---
 How to solve screw puzzle games, in short: find the plate on top, remove the screws that free the most plates first, always keep at least one empty spot to put a screw, and count your moves before you start. Every screw puzzle is a stack of plates pinned down by screws or bolts, and a plate only falls once nothing holds it. You can't throw screws away, though. Each one has to go into an empty hole, a holding slot or a box of the same color, and those spots run out fast.

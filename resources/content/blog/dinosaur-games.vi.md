@@ -6,6 +6,7 @@ date: 2027-02-17T20:00:00+07:00
 updated: 2027-02-17
 cover: dino-island-3d
 games: dino-island-3d, dino-park-tycoon-3d, dino-merge-evo, pocket-jurassic-war
+blog_category: top-games
 categories: adventure, strategy
 ---
 Nhà có một đứa mê khủng long thì anh em biết rồi: tên loài đọc vanh vách, tất in hình T. rex, ăn cơm cũng hỏi con nào to nhất. Rồi tới lúc bé đòi "chơi game khủng long", anh em mở kho ứng dụng ra và thấy một rừng trò nhiều quảng cáo, nút mua vật phẩm, hoặc hình dữ quá so với tuổi. Cài thử từng cái thì máy đầy, mà bé thì chờ.

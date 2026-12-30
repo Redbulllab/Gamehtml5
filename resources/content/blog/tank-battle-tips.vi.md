@@ -6,6 +6,7 @@ date: 2027-02-14T08:00:00+07:00
 updated: 2027-02-14
 cover: tank-drift-ace
 games: tank-drift-ace, tiny-war-commander, battle-cars-arena
+blog_category: tips
 categories: shooter, strategy
 ---
 Chiếc xe tăng xanh nằm gọn ở đáy màn, hai chiếc đỏ đứng phía trên, ở giữa có một khối chắn. Nòng pháo tự quay và tự nhả đạn, nên tay anh em rảnh quá, thành ra để nguyên xe một chỗ mà xem. Vài giây sau đạn tới từ hai hướng, thanh giáp đỏ dần, và lúc nhận ra thì đã không còn đường lùi.

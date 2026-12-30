@@ -6,6 +6,7 @@ date: 2027-01-13T19:00:00+07:00
 updated: 2027-01-13T19:00:00+07:00
 cover: billiards-3d-pro
 games: billiards-3d-pro, pool-2pg, billiards-trick-shot
+blog_category: guides
 categories: sports
 ---
 8 ball pool rules come down to this: break the rack of 15 balls, claim either the solids (1 to 7) or the stripes (9 to 15), pocket all seven of your group, then legally pocket the black 8 ball to win. Sink the 8 before your group is cleared, or scratch while potting it, and you lose the game on the spot.

@@ -6,6 +6,7 @@ date: 2026-12-26
 updated: 2026-12-26
 cover: super-stress-box
 games: smash-room, draw-to-smash-logic-puzzle, arkanoid-blocks, journey-brick-breaker, super-stress-box, ultimate-stress-box, cyber-wooden-fish, bubble-bath-pop, car-crash
+blog_category: top-games
 categories: casual, puzzle
 ---
 Stress relief games online free to play are short browser games built to let off steam: you break things, pop things or tap a steady rhythm for a few minutes, then close the tab. The most direct one on Gamehot is Smash Room, where you pick up a sledgehammer and work through vases, tube TVs and a steel safe against the clock. Around it are a few games with the same idea in a different shape, from dropping hand-drawn shapes onto eggs to a digital temple wooden fish that counts your merit.

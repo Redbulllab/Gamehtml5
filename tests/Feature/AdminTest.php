@@ -85,7 +85,7 @@ class AdminTest extends TestCase
         $game = $this->playable();
         $pages = ['admin.dashboard', 'admin.stats', 'admin.games.index', 'admin.games.create', 'admin.catalog.index',
             'admin.scores.index', 'admin.users.index', 'admin.comments.index', 'admin.reports.index', 'admin.messages.index',
-            'admin.pages.index', 'admin.settings.edit', 'admin.navigation.index', 'admin.blog.index', 'admin.blog.create'];
+            'admin.pages.index', 'admin.settings.edit', 'admin.navigation.index', 'admin.blog.index', 'admin.blog.create', 'admin.blog-categories.index'];
 
         foreach ($pages as $name) {
             $this->actingAs($this->admin)->get(route($name))->assertOk();

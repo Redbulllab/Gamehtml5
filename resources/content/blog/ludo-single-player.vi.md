@@ -6,6 +6,7 @@ date: 2026-12-31
 updated: 2026-12-31
 cover: ludo-aero-chess
 games: ludo-aero-chess, power-ludo-chess, gomoku-ai-pro, chess-game, chinese-chess-solo
+blog_category: guides
 categories: co
 ---
 Game cờ cá ngựa 1 người là cờ cá ngựa chơi với máy: bạn cầm một đội quân, các đội còn lại do máy điều khiển, và bạn có thể chơi bất cứ lúc nào mà không cần rủ ai. Trên Gamehot có hai game như vậy, chơi miễn phí trên trình duyệt: Aeroplane Chess Ludo (cờ cá ngựa kiểu máy bay, tối đa bốn đội) và Power-Up Ludo (đấu tay đôi với một đội máy, có thêm thẻ sức mạnh).

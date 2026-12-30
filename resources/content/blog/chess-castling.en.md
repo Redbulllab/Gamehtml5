@@ -6,6 +6,7 @@ date: 2026-12-25
 updated: 2026-12-25
 cover: chess-game
 games: chess-game, chinese-chess-solo, xiangqi-endgame-pro, gomoku-ai-pro
+blog_category: guides
 categories: co
 ---
 To castle in chess, move your king two squares toward one of your rooks, then place that rook on the square the king just crossed. Kingside castling takes White's king from e1 to g1 and the rook from h1 to f1; queenside castling takes the king from e1 to c1 and the rook from a1 to d1. Black does the same on the 8th rank. In most chess apps, including [Chess Game](game:chess-game) on Gamehot, you only click the king and then the square two steps away, and the rook moves by itself.

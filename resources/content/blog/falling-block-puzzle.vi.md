@@ -6,6 +6,7 @@ date: 2026-12-23
 updated: 2026-12-23
 cover: tetris-classic-pro
 games: tetris-classic-pro, tetris-desktop-pro, sand-tetris, tetris-blast-boom, block-blast, block-blast-master
+blog_category: guides
 categories: casual, puzzle
 ---
 Game xếp gạch rơi xuống là kiểu game mà các khối gạch rơi từ đỉnh màn hình, bạn di chuyển sang trái phải và xoay khối để nó nằm khít vào chỗ trống bên dưới. Khi một hàng ngang được lấp đầy, hàng đó biến mất và mọi thứ phía trên tụt xuống. Nếu chồng gạch chạm tới đỉnh, ván kết thúc. Toàn bộ luật chỉ có vậy, và cái khó nằm ở chỗ khối rơi ngày càng nhanh.

@@ -6,6 +6,7 @@ date: 2026-12-12
 updated: 2026-12-12
 cover: me-cung-loi-sao
 games: saltline, tidewright, kazehane, zuma-marble-blast, block-blast, water-sort-puzzle, classic-sudoku-pro, me-cung-loi-sao, defense-battle-td, blade-spin-survivor, dan-tho-huc-xe, apex-drift-3d, head-soccer, chess-game, chinese-chess-solo, two-player-party, fire-water-duo, lines98, gold-miner, life-restart-sim
+blog_category: top-games
 categories: 3d, puzzle, strategy, shooter, racing, sports, co, casual, platformer, story
 ---
 Game online chơi trên trình duyệt là game chạy thẳng trong một tab của Chrome, Cốc Cốc, Edge, Firefox hay Safari. Bạn bấm vào là màn chơi hiện ra, không có file cài đặt, không phải chờ tải bản cập nhật vài chục GB. Bài này gom 20 game như vậy trên Gamehot, chia theo kiểu chơi. Mỗi game có phần giới thiệu cách chơi, điều khiển trên máy tính và điện thoại, kèm vài mẹo lấy từ chính màn chơi, để bạn chọn đúng game hợp với mình trước khi bấm vào.

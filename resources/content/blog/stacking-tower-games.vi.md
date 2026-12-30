@@ -6,6 +6,7 @@ date: 2027-03-02T20:00:00+07:00
 updated: 2027-03-02
 cover: tower-stack-3d
 games: tower-stack-3d, stack-the-moon, animal-tower-stack, tofu-princess-jump
+blog_category: top-games
 categories: arcade
 ---
 Khối thứ nhất đặt xuống, chẳng có gì. Khối thứ năm, vẫn ổn. Tới khối thứ mười mấy, cái tháp mỏng như que kem, tấm bảng trên đầu trượt qua trượt lại nhanh hơn hẳn, và ngón cái của anh em tự dưng cứng đơ. Cả ván chỉ có đúng một động tác là chạm, vậy mà tim đập như đang đá luân lưu.

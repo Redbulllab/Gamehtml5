@@ -6,6 +6,7 @@ date: 2027-02-22T20:00:00+07:00
 updated: 2027-02-22
 cover: classic-2048-zen
 games: classic-2048-zen, gold-miner, paper-maze-klotski, lines98, neon-snake-arena
+blog_category: top-games
 categories: casual, puzzle
 ---
 Chuông ra chơi reo, trước mặt là con Chromebook của trường: máy mỏng, kho cài đặt bị khóa, quạt không có mà tab nào nặng là đơ. Anh em muốn nghịch một ván cho đỡ căng đầu trước tiết sau. Tải game thì không được, mà mở trò 3D nặng thì máy đứng hình, hết giờ nghỉ vẫn chưa chơi được gì.

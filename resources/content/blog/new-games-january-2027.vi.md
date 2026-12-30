@@ -6,6 +6,7 @@ date: 2027-01-01
 updated: 2027-01-01
 cover: tidewright
 games: tidewright, saltline, yarnglen, stacking, hanging-net, zombie-siege-3d, yarn-sort-color, xiangqi-endgame-pro, neon-snake-arena, critter-clash
+blog_category: news
 categories: 3d, casual
 ---
 Game mới tháng 1 2027 trên Gamehot gồm 10 game online mới ra mà bạn chơi được ngay trên trình duyệt, miễn phí và không cần tải: hai game 3D lớn là Tidewright (lái thuyền buồm thắp lại hải đăng) và Saltline (bắn súng góc nhìn thứ nhất ở bến cảng), cùng tám game nhỏ hơn từ giải đố len, xếp tháp, cắt dây, thủ thành zombie tới cờ tướng tàn cuộc.

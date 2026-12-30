@@ -6,6 +6,7 @@ date: 2027-01-18T08:00:00+07:00
 updated: 2027-01-18
 cover: tower-stack-3d
 games: tower-stack-3d, jump-jump-3d, tofu-princess-jump, cliff-escape-jump, thumb-pinball-pop, dan-tho-huc-xe, water-sort-puzzle
+blog_category: top-games
 categories: casual, arcade
 ---
 Một tay bám tay vịn xe buýt, tay còn lại cầm điện thoại, mà game lại đòi hai ngón cái, nút di chuyển bên trái, nút bắn bên phải. Chơi kiểu đó thì sớm muộn cũng rơi máy. Đang ăn, đang bế con hay nằm nghiêng trên giường cũng y vậy.

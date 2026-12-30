@@ -6,6 +6,7 @@ date: 2027-01-30T08:00:00+07:00
 updated: 2027-01-30
 cover: billiards-trick-shot
 games: billiards-trick-shot, billiards-3d-pro, bi-a-pho-dem, pool-2pg, ball-laser-bounce
+blog_category: tips
 categories: sports
 ---
 The object ball is blocked, there's no straight line, and the only route goes off a cushion. That's where a lot of players start hoping. The ball misses by a wide margin and there's no clue what went wrong.

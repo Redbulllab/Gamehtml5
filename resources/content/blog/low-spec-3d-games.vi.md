@@ -6,6 +6,7 @@ date: 2027-01-16T08:00:00+07:00
 updated: 2027-01-16
 cover: arrow-out-3d
 games: arrow-out-3d, car-klotski-3d, cube-match-3d, model-jigsaw-3d, unscrew-bolts-3d, block-jigsaw-3d, billiards-3d-pro, parking-jam-hero
+blog_category: top-games
 categories: 3d, puzzle
 ---
 Laptop đời cũ hay điện thoại rẻ mở game 3D là quạt rú, hình khựng, bấm một cái hai giây sau mới thấy phản hồi. Anh em muốn chơi 3D mà không muốn thua chỉ vì máy.

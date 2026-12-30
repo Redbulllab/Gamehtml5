@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Admin\Concerns\LogsAdminActions;
 use App\Http\Controllers\Controller;
+use App\Models\BlogCategory;
 use App\Models\BlogPost;
 use App\Models\Category;
 use App\Models\Game;
@@ -33,13 +34,16 @@ class BlogController extends Controller
             'locale' => ['nullable', Rule::in(Localization::locales())],
             'status' => ['nullable', Rule::in(array_keys(BlogPost::STATUSES))],
             'category' => ['nullable', 'string', 'max:80'],
+            'game_category' => ['nullable', 'string', 'max:80'],
         ]);
         $query = Str::lower(trim($request->string('q')));
         $locale = $request->query('locale');
         $category = $request->query('category');
+        $gameCategory = $request->query('game_category');
         $status = $request->query('status');
         $posts = $this->content->blogSources()->filter(fn (BlogPost $post) => (! $locale || $locale === $post->locale)
-            && (! $category || in_array($category, $post->categories(), true))
+            && ($category === null || $category === ($post->meta['blog_category'] ?? null))
+            && ($gameCategory === null || in_array($gameCategory, $post->gameCategories(), true))
             && ($query === '' || str_contains(Str::lower(($post->meta['title'] ?? '').' '.$post->slug.' '.$post->post_key), $query))
         );
         $counts = $posts->countBy(fn (BlogPost $post) => $post->status());
@@ -60,7 +64,8 @@ class BlogController extends Controller
 
         return view('admin.blog.index', [
             'posts' => $paginator->withQueryString(), 'counts' => $counts,
-            'categories' => $this->categoryNames(),
+            'blogCategories' => BlogCategory::names('vi'),
+            'gameCategories' => $this->gameCategoryNames(),
         ]);
     }
 
@@ -71,19 +76,20 @@ class BlogController extends Controller
         $post = $posts->get($locale);
         abort_if($post?->trashed(), 404);
         $source = $post ?? $posts->first();
-        $categories = $this->categoryNames();
-        foreach ($source?->categories() ?? [] as $slug) {
-            $categories[$slug] ??= $slug;
+        $gameCategories = $this->gameCategoryNames();
+        foreach ($source?->gameCategories() ?? [] as $slug) {
+            $gameCategories[$slug] ??= $slug;
         }
 
         return view('admin.blog.edit', [
             'key' => $key, 'locale' => $locale, 'post' => $post, 'translations' => $posts,
-            'categories' => $categories, 'source' => $source,
+            'blogCategories' => BlogCategory::names('vi'),
+            'gameCategories' => $gameCategories, 'source' => $source,
             'games' => Game::published()->orderBy('slug')->get(['slug', 'name']),
         ]);
     }
 
-    private function categoryNames(): array
+    private function gameCategoryNames(): array
     {
         return Category::orderBy('sort_order')->get()->mapWithKeys(
             fn (Category $category) => [$category->slug => $category->getTranslation('name', 'vi')]
@@ -106,11 +112,13 @@ class BlogController extends Controller
             'faq' => ['nullable', 'string', 'max:30000'],
             'cover' => ['nullable', 'string', 'regex:/^[a-z0-9-]+$/', 'max:160'],
             'games' => ['nullable', 'string', 'max:5000', 'regex:/^[a-z0-9-]+(?:\s*,\s*[a-z0-9-]+)*$/'],
+            'blog_category' => ['nullable', 'string', 'max:80', Rule::exists('blog_categories', 'slug')],
             'categories' => ['sometimes', 'array', 'max:100'],
             'categories.*' => ['string', 'distinct', 'max:80', 'regex:/^[a-z0-9-]+$/'],
             'status' => ['required', Rule::in(['draft', 'scheduled', 'published'])],
             'published_at' => ['exclude_unless:status,scheduled', 'required', 'date_format:Y-m-d\TH:i'],
         ], [
+            'blog_category.exists' => 'Danh mục blog không còn tồn tại. Hãy chọn lại.',
             'games.regex' => 'Nhập các slug game cách nhau bằng dấu phẩy.',
             'body.required_unless' => 'Hãy nhập nội dung trước khi đăng hoặc lên lịch.',
             'published_at.required' => 'Hãy chọn ngày và giờ đăng bài.',
@@ -142,6 +150,7 @@ class BlogController extends Controller
         $meta = array_replace($meta, [
             'title' => $data['title'], 'description' => $data['description'] ?? '',
             'cover' => $data['cover'] ?? '', 'games' => $data['games'] ?? '',
+            'blog_category' => $request->input('blog_category', $meta['blog_category'] ?? null),
             'categories' => implode(', ', $data['categories'] ?? []),
             'date' => $date, 'updated' => $data['status'] === 'scheduled' ? $date : now()->toAtomString(),
         ]);

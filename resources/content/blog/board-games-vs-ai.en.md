@@ -6,6 +6,7 @@ date: 2027-01-26T08:00:00+07:00
 updated: 2027-01-26
 cover: chess-game
 games: chess-game, chinese-chess-solo, gomoku-ai-pro, ca-ngua-ngan-ha, ludo-aero-chess, xiangqi-endgame-pro
+blog_category: reviews
 categories: co
 ---
 You want a game of something and nobody is free. Online lobbies can mean a stranger flattening you in ten moves. A computer opponent is a gentler place to learn: think as long as you like, and lose in private.

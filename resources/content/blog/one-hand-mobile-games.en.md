@@ -6,6 +6,7 @@ date: 2027-01-18T08:00:00+07:00
 updated: 2027-01-18
 cover: tower-stack-3d
 games: tower-stack-3d, jump-jump-3d, tofu-princess-jump, cliff-escape-jump, thumb-pinball-pop, dan-tho-huc-xe, water-sort-puzzle
+blog_category: top-games
 categories: casual, arcade
 ---
 You have one hand on the train strap and the other on your phone, and the game wants two thumbs, a stick on the left and buttons on the right. That ends with a dropped phone. The same goes for eating lunch, holding a baby or lying on your side in bed.

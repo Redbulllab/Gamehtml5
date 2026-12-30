@@ -6,6 +6,7 @@ date: 2026-12-18
 updated: 2026-12-18
 cover: chinese-chess-solo
 games: chinese-chess-solo, xiangqi-endgame-pro, chess-game, gomoku-ai-pro
+blog_category: guides
 categories: co
 ---
 How to play xiangqi for beginners comes down to four rules: the board has 9 files and 10 ranks and pieces sit on the points, not in squares; Red moves first; each side has seven kinds of piece with their own movement rules; and you win by checkmating the enemy general, who never leaves his palace. Learn how the horse, elephant and cannon move, since those three differ most from Western chess, and you can play a full game.
