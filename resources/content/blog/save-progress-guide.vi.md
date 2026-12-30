@@ -111,7 +111,7 @@ Trang có quảng cáo. Gặp quảng cáo lúc chuyển màn, anh em chờ nó 
 
 Lỡ mất rồi thì theo mình đừng cố xóa thêm hay cài lại gì. Kiểm tra xem anh em có đang ở đúng trình duyệt cũ, không phải cửa sổ ẩn danh, đã đăng nhập đúng tài khoản chưa. Nhiều trường hợp tưởng mất thật ra chỉ là mở nhầm chỗ.
 
-![Màn mở đầu Đào Vàng ghi mục tiêu màn 1 là $650, kỷ lục $0 và nút Bắt đầu đào](/images/blog/luu-tien-trinh-ky-luc-dao-vang.webp)
+![Màn mở đầu Đào Vàng ghi mục tiêu màn 1 là $650, kỷ lục $0 và nút Bắt đầu đào](/images/blog/luu-tien-trinh-ky-luc-dao-vang.webp?v=2)
 
 *Ô bên phải là kỷ lục, anh em thử chơi một lượt rồi mở lại xem con số ấy có còn không.*
 

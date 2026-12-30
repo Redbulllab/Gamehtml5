@@ -98,7 +98,7 @@ Thua hoài ở game tu tiên thì quay về ải cũ lấy thêm Qi, rèn một 
 
 Hướng dẫn không nói rõ tiến trình lưu ở đâu khi chưa đăng nhập, nên anh em đừng xóa dữ liệu trình duyệt nếu đang tu dở. Có tài khoản thì yên tâm hơn. Quảng cáo trên trang là có thật, lúc nó hiện thì chờ một nhịp rồi mới bấm.
 
-![Floor 01 The Hollow Gate: kiếm sĩ đấu Veil Wraith, 26 vàng, nút Sức mạnh, Sức sống và lò rèn](/images/blog/game-kiem-si-quy-vuong-hollow-gate.webp)
+![Floor 01 The Hollow Gate: kiếm sĩ đấu Veil Wraith, 26 vàng, nút Sức mạnh, Sức sống và lò rèn](/images/blog/game-kiem-si-quy-vuong-hollow-gate.webp?v=2)
 
 *Màn đầu của Quỷ Vương, 26 vàng đủ mua Sức mạnh hoặc Sức sống, còn lò rèn giá 32 thì chưa tới.*
 

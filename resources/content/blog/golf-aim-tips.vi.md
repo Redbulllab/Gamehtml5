@@ -14,7 +14,7 @@ Lỗi này gần như ai mới chơi golf trên web cũng dính, vì tay quen ng
 
 Trả lời ngắn cho câu hỏi chính: coi cú đầu là cú đo lực, nhớ độ dài đoạn kéo so với quãng bóng lăn, rồi chỉnh từng nấc nhỏ. Gần lỗ thì kéo ngắn hơn cảm giác của anh em một chút. Game có gió thì xem gió trước khi chọn gậy.
 
-![Sân golf đảo nhìn nghiêng, bóng gần điểm phát bên trái, cờ vàng, hai bãi cát và ô số gậy ghi 1 trên 5](/images/blog/golf-san-dao-lo-so-mot.webp)
+![Sân golf đảo nhìn nghiêng, bóng gần điểm phát bên trái, cờ vàng, hai bãi cát và ô số gậy ghi 1 trên 5](/images/blog/golf-san-dao-lo-so-mot.webp?v=2)
 
 *Ô trên cùng ghi par 2 và đã dùng 1 trên 5 gậy, anh em liếc nó trước khi kéo cú kế.*
 
@@ -56,7 +56,7 @@ Bảng trên cùng cho tổng gậy, số lỗ đã qua và chuỗi tốt nhất
 
 Khen: kéo thả rất dễ đoán, một ngón là đủ. Chê: sân đổi bố cục mỗi vòng nên ai thích luyện đi luyện lại một lỗ sẽ thấy hơi tiếc.
 
-![Golf mini lỗ số 01 màn dọc, dải cỏ thẳng có cờ cam, một bãi cát bên phải và thanh sức mạnh dưới](/images/blog/golf-mini-doc-bay-cat.webp)
+![Golf mini lỗ số 01 màn dọc, dải cỏ thẳng có cờ cam, một bãi cát bên phải và thanh sức mạnh dưới](/images/blog/golf-mini-doc-bay-cat.webp?v=2)
 
 *Bãi cát nằm ngay lối phải, anh em ngắm chếch trái một chút là khỏi phải moi bóng.*
 
@@ -70,7 +70,7 @@ Trên màn, ô giữa dưới đáy ghi gậy đang cầm, ví dụ Gậy Driver
 
 Theo mình nên bật xem trước bằng Shift trước cú quan trọng, đổi gậy bằng Q, E hoặc cuộn chuột. Nhả muộn thì bóng lệch hướng, nên thà nhả sát mép sớm của vùng vàng còn hơn để thanh chạy quá. Gió mạnh thì thử Punch giữ bóng thấp.
 
-![Lỗ số 1 Vịnh Sunwash với hàng cọ, hai bãi cát, cờ 01, bảng gió, khoảng cách và thanh lực đánh](/images/blog/golf-vinh-bien-thanh-luc.webp)
+![Lỗ số 1 Vịnh Sunwash với hàng cọ, hai bãi cát, cờ 01, bảng gió, khoảng cách và thanh lực đánh](/images/blog/golf-vinh-bien-thanh-luc.webp?v=2)
 
 *Vạch vàng nằm sát cuối thanh ghi 97 phần trăm, anh em nhìn đó mà canh tay nhả Space.*
 
@@ -102,7 +102,7 @@ Sau quảng cáo, một cú chạm vội dễ thành một gậy bay đi đâu k
 
 Chơi không cần tài khoản. Kẹt một lỗ ở Palm Coast thì bấm đánh lại từ điểm phát, Golf mini thì chơi lại cả lượt hoặc về menu chính. Không ai phạt anh em vì làm lại cả.
 
-![Màn mở đầu Golf 9 lỗ Palm Coast với ô chọn lỗ First Light par 2 và đường chấm từ bóng tới cờ](/images/blog/golf-san-dao-chon-lo.webp)
+![Màn mở đầu Golf 9 lỗ Palm Coast với ô chọn lỗ First Light par 2 và đường chấm từ bóng tới cờ](/images/blog/golf-san-dao-chon-lo.webp?v=2)
 
 *Ô chọn lỗ nằm ngay màn đầu, anh em kẹt ở đâu thì vào thẳng đó mà tập lại.*
 

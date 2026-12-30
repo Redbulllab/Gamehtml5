@@ -102,7 +102,7 @@ Máy giật thì việc đầu tiên là đóng bớt thẻ trình duyệt và t
 
 Mạng chậm chủ yếu làm lâu lúc mở trang. Gặp màn trắng quá lâu thì tải lại một lần thay vì bấm liên tục. Muốn im lặng trên xe buýt, dùng nút âm thanh ở game nào có, còn game không thấy nút thì hạ âm lượng máy.
 
-![Hai chú gấu đeo găng đấu trên võ đài, thanh máu hai bên, thanh KO và hai nút đấm trái phải](/images/blog/chat-chem-quyen-anh-gau-vo-dai.webp)
+![Hai chú gấu đeo găng đấu trên võ đài, thanh máu hai bên, thanh KO và hai nút đấm trái phải](/images/blog/chat-chem-quyen-anh-gau-vo-dai.webp?v=2)
 
 *Hai nút Trái và Phải nằm dưới đáy, đấm luân phiên hai bên để nối chuỗi và làm đầy thanh KO.*
 

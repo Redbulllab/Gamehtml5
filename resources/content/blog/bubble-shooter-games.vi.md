@@ -78,7 +78,7 @@ Máy tính ngắm bằng chuột hoặc hai phím trái phải, bắn bằng nh�
 
 [Bubble Bath Pop](game:bubble-bath-pop) không có trần bóng. Từng cụm bong bóng xà phòng nổi lên từ bồn tắm, mình phải bắn nổ trước khi chúng vượt vạch. Mỗi màn đặt chỉ tiêu số bóng, đợt sau dồn nhanh hơn đợt trước. Nói thật, đây không phải kiểu cổ điển.
 
-![Cụm bong bóng hồng nổi cao hơn cụm xanh trong màn First Dip, thanh Cần nổ ghi 0 trên 18](/images/blog/ban-bong-bon-tam-first-dip.webp)
+![Cụm bong bóng hồng nổi cao hơn cụm xanh trong màn First Dip, thanh Cần nổ ghi 0 trên 18](/images/blog/ban-bong-bon-tam-first-dip.webp?v=2)
 
 *Cụm nào lên cao nhất là cụm sắp thoát, anh em đừng mải bắn cụm dễ ở ngay cạnh nòng.*
 

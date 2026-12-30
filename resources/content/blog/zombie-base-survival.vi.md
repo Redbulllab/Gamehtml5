@@ -58,7 +58,7 @@ Sau tháp đầu, theo mình nên nhìn loại địch. Walker đi đều thì t
 
 Nút Lướt nằm ở góc dưới bên phải, bấm xong phải chờ hồi chiêu mới dùng lại được. Anh em đừng tiêu nó lúc đường còn thoáng, để dành cho lúc bị Brute áp sát hay cả đám dồn tới.
 
-![Cơn sốt Zombie đợt 1 trên Highway 07, có 60 đô, bệ tháp hai bên và nút Lướt góc phải](/images/blog/giu-can-cu-highway-07-be-thap.webp)
+![Cơn sốt Zombie đợt 1 trên Highway 07, có 60 đô, bệ tháp hai bên và nút Lướt góc phải](/images/blog/giu-can-cu-highway-07-be-thap.webp?v=2)
 
 *Hai bệ tháp nằm sát mép, mình khuyên anh em mua cái rẻ trước rồi mới tính tới súng.*
 

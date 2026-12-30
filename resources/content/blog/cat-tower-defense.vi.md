@@ -54,7 +54,7 @@ Chế độ Campaign đi qua mười đồng cỏ từ Sunpatch Meadow tới Bis
 
 Trong [Cuộc vây hãm mèo vs chó](game:cats-vs-dogs-td), trúng hay trượt nằm ở lực nạp và hướng gió. Mèo đứng bên này rào, chó đứng bên kia, mỗi bên một thanh máu. Sân Daisy Lane mở màn cho mèo 100 máu, chó 74 máu, gió xuôi 12.
 
-![Sân Daisy Lane: mèo cam và chó nâu hai bên hàng rào gỗ, gió xuôi 12, ba vật phẩm](/images/blog/thu-thanh-meo-vs-cho-daisy-lane.webp)
+![Sân Daisy Lane: mèo cam và chó nâu hai bên hàng rào gỗ, gió xuôi 12, ba vật phẩm](/images/blog/thu-thanh-meo-vs-cho-daisy-lane.webp?v=2)
 
 *Mèo cam đối chó nâu qua rào gỗ, anh em đè nút vàng GIỮ ĐỂ NÉM cho đủ lực rồi mới thả.*
 

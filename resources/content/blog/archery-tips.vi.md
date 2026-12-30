@@ -14,7 +14,7 @@ Vấn đề là chữ "bắn cung" trên web gom nhiều kiểu rất khác nhau
 
 Muốn biết cách chơi game bắn cung 1 người cho trúng, trước hết hỏi game đó bắt mình canh cái gì. Canh lực và gió thì sửa từng nấc nhỏ. Canh chỗ đứng thì tìm đường bắn thoáng. Canh thời điểm thì nhắm đón trước mục tiêu.
 
-![Mèo cầm lực ném về phía chó qua hàng rào gỗ, trên cùng hiện nhãn gió xuôi Tailwind 12](/images/blog/ban-cung-doc-nhan-gio-truoc-khi-tha.webp)
+![Mèo cầm lực ném về phía chó qua hàng rào gỗ, trên cùng hiện nhãn gió xuôi Tailwind 12](/images/blog/ban-cung-doc-nhan-gio-truoc-khi-tha.webp?v=2)
 
 *Nhãn gió nằm ngay giữa màn hình, anh em liếc nó trước khi nhấn giữ.*
 

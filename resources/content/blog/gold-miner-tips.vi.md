@@ -22,7 +22,7 @@ Dưới đất có cục vàng to, vừa, nhỏ, kim cương, túi tiền, đá 
 
 Mỗi màn có một mục tiêu tiền. Bạn phải đạt mục tiêu trước khi hết giờ mới qua màn. Qua màn thì cửa hàng mở ra để bạn mua đồ hỗ trợ cho màn sau.
 
-![Màn hình đầu Đào Vàng: mục tiêu màn 1 là $650, kỷ lục $0 và nút Bắt đầu đào](/images/blog/luu-tien-trinh-ky-luc-dao-vang.webp)
+![Màn hình đầu Đào Vàng: mục tiêu màn 1 là $650, kỷ lục $0 và nút Bắt đầu đào](/images/blog/luu-tien-trinh-ky-luc-dao-vang.webp?v=2)
 
 ### Đọc nhanh màn hình
 
