@@ -44,11 +44,11 @@ Mỗi game có một nhịp đánh riêng nên đừng mang thói quen game này
 
 [Đấu trường Blade Clash](game:blade-clash-arena) nhìn từ trên xuống, kiếm quay quanh nhân vật và mỗi thanh nhặt được làm vòng kiếm dày thêm. Vòng chứa tối đa chín thanh. Vòng càng to thì tầm đánh càng xa và đỡ đòn càng tốt, nên những giây đầu trận đáng dành để đi gom hơn là đi đánh.
 
-Trước khi vào trận anh em chọn một trong hai chế độ, Giải đấu hoặc Blitz, rồi chọn trong mười vòng đấu như First Steel, Copper Gate hay Ember Court. Trên máy tính đi bằng WASD, mũi tên hoặc kéo chuột. Trên điện thoại thì kéo để lái, chạm nút Dash khi nó báo sẵn sàng.
+Trước khi vào trận anh em chọn một trong hai chế độ, Giải đấu hoặc Blitz, rồi chọn trong mười vòng đấu như First Steel, Copper Gate hay Ember Court. Trên máy tính đi bằng WASD, mũi tên hoặc kéo chuột. Trên điện thoại thì kéo để lái, chạm nút Lướt khi nó báo sẵn sàng.
 
-Cái cuốn của game là cú Dash. Nó hồi nhanh, đủ để lao vào cắt vòng kiếm đối thủ, nhưng lao thẳng vào một vòng đầy thì người thiệt là mình. Theo mình nên đợi đối thủ quay lưỡi kiếm đi hướng khác rồi mới chém từ bên sườn. Thanh Sức sống ở góc dưới là thứ cần liếc trước khi quyết định liều.
+Cái cuốn của game là cú lướt. Nó hồi nhanh, đủ để lao vào cắt vòng kiếm đối thủ, nhưng lao thẳng vào một vòng đầy thì người thiệt là mình. Theo mình nên đợi đối thủ quay lưỡi kiếm đi hướng khác rồi mới chém từ bên sườn. Thanh Sức sống ở góc dưới là thứ cần liếc trước khi quyết định liều.
 
-Chỗ mình chê: bản tiếng Việt dịch khá lạ, nút Dash hiện thành chữ "Dấu gạch ngang". Lần đầu nhìn dễ tưởng đó là thứ gì khác, anh em cứ hiểu đấy là nút lao tới.
+Nút Lướt hữu ích nhất khi cần thoát: thấy vòng kiếm bên kia dày hơn của mình thì lướt ra xa, đi gom thêm vài thanh rồi quay lại. Đừng bấm chỉ vì nút vừa sáng, kẻo lúc bị áp sát lại phải đứng chờ hồi.
 
 ![Màn đầu Blade Clash Arena với ô chọn First Steel, chế độ Giải đấu và nút Chơi trên nền đấu trường đá](/images/blog/chat-chem-blade-clash-chon-vong-dau.webp)
 
@@ -104,7 +104,7 @@ Mạng chậm chủ yếu làm lâu lúc mở trang. Gặp màn trắng quá lâ
 
 ![Hai chú gấu đeo găng đấu trên võ đài, thanh máu hai bên, thanh KO và hai nút đấm trái phải](/images/blog/chat-chem-quyen-anh-gau-vo-dai.webp)
 
-*Nút bên phải bị dịch thành "Đúng", anh em cứ coi đó là tay phải.*
+*Hai nút Trái và Phải nằm dưới đáy, đấm luân phiên hai bên để nối chuỗi và làm đầy thanh KO.*
 
 ### Gục ngay chương đầu và nỗi lo mất phần đã mở
 

@@ -77,7 +77,7 @@ Game gầy dựng đau nhất khi mất, vì giá trị nằm ở thời gian đ
 
 Trong game này, mỗi khu đặt một mục tiêu doanh thu, ảnh dưới là Market Lane với mốc 680 đô. Có hai chế độ Classic thong thả và Rush có hạn chót. Nút Restart Districts chơi lại từ đầu, anh em đừng bấm nhầm khi tay đang rê gần đó.
 
-[Đào vàng cổ điển](game:gold-miner), trên trang ghi tên là Công cụ khai thác vàng cổ điển, thì khác: móc đung đưa, thả đúng nhịp, mục tiêu màn một là 650, rồi 1.450, 2.450 và cao dần. Màn hình mở đầu có ô kỷ lục lịch sử bên cạnh mục tiêu. Lưu ý chữ trên màn đó hiện tiếng Trung, anh em đừng tưởng máy lỗi phông.
+[Đào vàng cổ điển](game:gold-miner) thì khác: móc đung đưa, thả đúng nhịp, mục tiêu màn một là 650, rồi 1.450, 2.450 và cao dần. Màn hình mở đầu có ô Kỷ lục bên cạnh mục tiêu. Trước khi bấm Bắt đầu đào, anh em liếc con số đó để biết kỷ lục cũ còn hay đã mất.
 
 Phần hướng dẫn không nhắc tới chọn màn cho đào vàng, nên mình coi mỗi lượt là một chuyến đi, giữ được kỷ lục thì vui, mất thì đào lại.
 
@@ -111,7 +111,7 @@ Trang có quảng cáo. Gặp quảng cáo lúc chuyển màn, anh em chờ nó 
 
 Lỡ mất rồi thì theo mình đừng cố xóa thêm hay cài lại gì. Kiểm tra xem anh em có đang ở đúng trình duyệt cũ, không phải cửa sổ ẩn danh, đã đăng nhập đúng tài khoản chưa. Nhiều trường hợp tưởng mất thật ra chỉ là mở nhầm chỗ.
 
-![Màn mở đầu game đào vàng hiện chữ Trung với mục tiêu màn một 650 đô và ô kỷ lục 0 đô](/images/blog/luu-tien-trinh-ky-luc-dao-vang.webp)
+![Màn mở đầu Đào Vàng ghi mục tiêu màn 1 là $650, kỷ lục $0 và nút Bắt đầu đào](/images/blog/luu-tien-trinh-ky-luc-dao-vang.webp)
 
 *Ô bên phải là kỷ lục, anh em thử chơi một lượt rồi mở lại xem con số ấy có còn không.*
 

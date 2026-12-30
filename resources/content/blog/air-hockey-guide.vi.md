@@ -76,13 +76,13 @@ Một trận bảy bàn khá dài. Thua hai bàn liên tiếp thì bấm Tạm d
 
 Hai người chung một máy thì chọn bóng bàn hoặc bi-a. Bóng bàn có chế độ 2P cục bộ, chia một bàn phím: người một dùng W và S, người hai dùng hai phím mũi tên. Bi-a có lựa chọn 2 người chơi, thay phiên nhau đánh trên cùng màn hình, điểm mỗi bên hiện phía trên.
 
-[Ping Pong 2pg](game:ping-pong-2pg) gần với không khí khúc côn cầu nhất: hai vợt ở hai đầu, bóng chạy nhanh dần sau mỗi cú chạm. Mẹo giữ chỗ đứng gần giữa vẫn dùng được nguyên. Đánh bằng mép vợt để đổi góc bóng.
+[Bóng bàn 2 người](game:ping-pong-2pg) gần với không khí khúc côn cầu nhất: hai vợt ở hai đầu, bóng chạy nhanh dần sau mỗi cú chạm. Mẹo giữ chỗ đứng gần giữa vẫn dùng được nguyên. Đánh bằng mép vợt để đổi góc bóng.
 
 ![Màn mở đầu game bóng bàn có hai lựa chọn Một mình và 2P cục bộ, bàn xanh nhìn từ trên xuống](/images/blog/bong-ban-chon-che-do-2-nguoi-chung-may.webp)
 
 *Anh em nhớ bấm sang 2P cục bộ trước khi vào trận, để nguyên Một mình là người ngồi cạnh chỉ có xem.*
 
-[Game bi-a mang tên Bể bơi 2pg](game:pool-2pg) thì chậm hơn hẳn. Tên tiếng Việt dịch nhầm chữ pool, chứ bên trong là bàn sáu lỗ đàng hoàng. Đánh theo lượt nên không ai chen tay ai, lại hợp chơi trên điện thoại chuyền qua chuyền lại.
+Game bi-a [Bi-a 2 người](game:pool-2pg) thì chậm hơn hẳn, đánh trên bàn sáu lỗ. Đánh theo lượt nên không ai chen tay ai, lại hợp chơi trên điện thoại chuyền qua chuyền lại.
 
 Còn muốn thi khúc côn cầu cho bằng được, cách mình gợi ý là chuyền máy: mỗi người đánh một trận cùng màn, so xem ai thủng lưới ít hơn. Luật tự đặt, nhưng công bằng.
 
@@ -138,7 +138,7 @@ Người chơi hay hỏi nhất là khúc côn cầu bàn ở đây có chơi ha
 
 ### Game khúc côn cầu bàn này có chơi 2 người chung một máy không?
 
-Không thấy. Theo phần mô tả và màn hình game, anh em đấu với máy, bảng điểm ghi một bên là CPU. Muốn hai người chung một máy, mình gợi ý Ping Pong 2pg chế độ 2P cục bộ hoặc game bi-a Bể bơi 2pg chế độ hai người chơi thay lượt.
+Không thấy. Theo phần mô tả và màn hình game, anh em đấu với máy, bảng điểm ghi một bên là CPU. Muốn hai người chung một máy, mình gợi ý Bóng bàn 2 người chế độ 2P cục bộ hoặc game Bi-a 2 người chế độ hai người chơi thay lượt.
 
 ### Chơi trên máy tính bấm phím nào?
 

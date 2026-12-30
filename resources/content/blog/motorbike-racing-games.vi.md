@@ -33,7 +33,7 @@ Anh em thích bốn bánh hơn thì mục [đua xe](category:racing) còn nhiề
 
 ## Moto Trap: lách bẫy trong hẻm núi
 
-![Moto Trap, game xe máy nhìn ngang băng qua hẻm núi lúc hoàng hôn với hàng chướng ngại](https://games.gamehot.cc/play/thumbs/moto-trap.webp)
+![Moto Trap, game xe máy nhìn từ phía sau, băng qua hẻm núi lúc hoàng hôn với hàng chướng ngại](https://games.gamehot.cc/play/thumbs/moto-trap.webp)
 
 [Moto Trap](game:moto-trap) cho xe chạy qua sa mạc và núi đá lúc chiều tà. Mỗi hàng phía trước trộn giữa chướng ngại và viên năng lượng. Rào chắn phải né, gai thì nhảy qua được, còn cổng đóng mở theo nhịp phải canh đúng lúc. Gom đủ ba viên là tăng tốc được một cú. Xe có ba điểm độ bền, trúng một đòn được khoảng bảo vệ ngắn. Game có mười màn, từ Sunset Run tới Red Horizon, càng về sau càng nhanh, hàng càng dày và đường cong hơn.
 

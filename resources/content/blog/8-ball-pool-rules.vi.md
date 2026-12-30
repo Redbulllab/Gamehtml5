@@ -75,10 +75,10 @@ Lỗi (foul) là cú đánh sai luật. Khi bạn phạm lỗi, lượt chuyển
 | Game | Kiểu chơi | Số bi | Giới hạn cú đánh | Chơi 2 người | Điều khiển |
 |---|---|---|---|---|---|
 | 3D Billiards Pro | Classic 8-Ball một mình, hoặc Tour 10 màn | 15 bi + bi cái ở Classic 8-Ball | 18 cú ở Classic 8-Ball, vài cú mỗi màn Tour | Không | Kéo trên bàn để ngắm, kéo thanh lực rồi thả |
-| Pool 2pg | Giải đố bi-a 10 màn | 3 bi ở màn đầu, tăng dần | 8 đến 14 cú | Có, chung một máy, đánh luân phiên | Chuột hoặc chạm: kéo lùi rồi thả |
+| Bi-a 2 người | Giải đố bi-a 10 màn | 3 bi ở màn đầu, tăng dần | 8 đến 14 cú | Có, chung một máy, đánh luân phiên | Chuột hoặc chạm: kéo lùi rồi thả |
 | Billiards Trick Shot | 10 bài tập đánh bi | 1 bi ở bài đầu, cả khung ở bài cuối | 3 cú ở bài đầu, 10 cú ở bài cuối | Không | Kéo để ngắm, kéo thanh lực, hoặc phím mũi tên + Space |
 
-Muốn chơi đúng kiểu bida 8 bi thì chọn 3D Billiards Pro. Muốn đấu với bạn ngồi cạnh thì Pool 2pg. Còn nếu bạn hay đánh hụt những cú cắt góc hoặc cú bật băng, Billiards Trick Shot là chỗ để luyện riêng từng kiểu cú.
+Muốn chơi đúng kiểu bida 8 bi thì chọn 3D Billiards Pro. Muốn đấu với bạn ngồi cạnh thì Bi-a 2 người. Còn nếu bạn hay đánh hụt những cú cắt góc hoặc cú bật băng, Billiards Trick Shot là chỗ để luyện riêng từng kiểu cú.
 
 ## 3D Billiards Pro: game bida 3D có chế độ 8 bi
 
@@ -120,15 +120,15 @@ Sau mỗi cú, dòng dưới thanh lực đổi thành "Wait for the balls to se
 - Ở Tour, mỗi màn có rất ít cú, nên hãy tính thứ tự bi trước cú đầu tiên.
 - Ở Classic 8-Ball, cú phá mình thử với lực kéo hết thanh làm khung tản rộng khắp bàn và có bi rơi ngay xuống lỗ giữa. Khung tản rộng thì các cú sau có nhiều bi nằm thoáng để chọn.
 
-## Pool 2pg: đánh bi-a hai người trên một máy
+## Bi-a 2 người: đánh chung trên một máy
 
-![Pool 2pg màn Opening Rack: người chơi 1 kéo cơ, đường chấm chỉ điểm chạm bi số 2](/storage/blog/8-ball-pool-rules/pool-2pg-ngam-bi-voi-duong-dan.jpg)
+![Bi-a 2 người màn Opening Rack: người chơi 1 kéo cơ, đường chấm chỉ điểm chạm bi số 2](/storage/blog/8-ball-pool-rules/pool-2pg-ngam-bi-voi-duong-dan.jpg)
 
-[Pool 2pg](game:pool-2pg) (tên tiếng Việt trong database ghi "Bể bơi 2pg", là dịch nhầm chữ pool) là game bi-a dạng giải đố trên bàn nỉ xanh 6 lỗ, đặt trong một phòng nghỉ. Game không dùng khung 15 bi của bida 8 bi. Mỗi màn chỉ có một nhóm bi màu nhỏ, bạn cần đưa hết vào lỗ trong giới hạn cú đánh.
+[Bi-a 2 người](game:pool-2pg) là game bi-a dạng giải đố trên bàn nỉ xanh 6 lỗ, đặt trong một phòng nghỉ. Game không dùng khung 15 bi của bida 8 bi. Mỗi màn chỉ có một nhóm bi màu nhỏ, bạn cần đưa hết vào lỗ trong giới hạn cú đánh.
 
 Điểm khác biệt là chế độ 2 người chơi. Màn hình đầu có hai nút 2 người chơi và Một mình. Chọn 2 người, hai bạn dùng chung máy và đánh luân phiên. Bảng trên cùng ghi Người chơi 1, tên màn ở giữa (ví dụ Stage 1/10 Opening Rack), và Người chơi 2. Ô của người đang tới lượt sáng lên, dòng chữ dưới bàn cũng ghi rõ "Player 1 · Tap to shoot · Pull back for power" hoặc "Player 2".
 
-![Pool 2pg chế độ 2 người chơi: tới lượt người chơi 2, ô điểm bên phải sáng lên](/storage/blog/8-ball-pool-rules/pool-2pg-luot-nguoi-choi-2.jpg)
+![Bi-a 2 người chế độ 2 người chơi: tới lượt người chơi 2, ô điểm bên phải sáng lên](/storage/blog/8-ball-pool-rules/pool-2pg-luot-nguoi-choi-2.jpg)
 
 Mười màn đi từ Opening Rack và Side Pocket chỉ có ba bi, qua Cross Table, Rail Runner, The Split, Corner Office, Traffic Jam, Long Game, After Hours tới House Final. Giới hạn cú đánh tăng từ 8 lên 14, và màu nỉ đổi theo từng màn. Bi cái rơi xuống lỗ là lỗi bị phạt, giống scratch ở bida 8 bi.
 
@@ -138,7 +138,7 @@ Mười màn đi từ Opening Rack và Side Pocket chỉ có ba bi, qua Cross Ta
 - Điện thoại: chạm và kéo lùi, rồi nhấc ngón tay.
 - P hoặc Esc để tạm dừng.
 
-Pool 2pg không mô phỏng đủ luật 8 bi, nhưng nó tập đúng hai thói quen bida 8 bi cần nhất: không để lọt bi cái, và tính trước chỗ bi cái dừng lại. Khi chơi hai người, chỗ bi cái dừng cũng là thế bi bạn để lại cho đối thủ, nên đánh xong một cú mà để bi cái sát băng là "tặng quà" cho người kia.
+Bi-a 2 người không mô phỏng đủ luật 8 bi, nhưng nó tập đúng hai thói quen bida 8 bi cần nhất: không để lọt bi cái, và tính trước chỗ bi cái dừng lại. Khi chơi hai người, chỗ bi cái dừng cũng là thế bi bạn để lại cho đối thủ, nên đánh xong một cú mà để bi cái sát băng là "tặng quà" cho người kia.
 
 Mẹo:
 
@@ -190,7 +190,7 @@ Trên bàn thật, khi không có cú nào chắc vào, bạn có thể đánh n
 
 ### Cách ngắm cú cắt góc
 
-Tưởng tượng một quả bi "ma" nằm sát bi mục tiêu, ở phía đối diện với lỗ. Bi cái cần đi tới đúng vị trí quả bi ma đó. Góc cắt càng mỏng thì bi mục tiêu càng đi ít, nên với cú cắt mỏng hãy dùng lực mạnh hơn một chút. Đường chấm trong 3D Billiards Pro và Pool 2pg giúp bạn thấy điểm chạm, nên đây là chỗ tốt để làm quen với cách ngắm này.
+Tưởng tượng một quả bi "ma" nằm sát bi mục tiêu, ở phía đối diện với lỗ. Bi cái cần đi tới đúng vị trí quả bi ma đó. Góc cắt càng mỏng thì bi mục tiêu càng đi ít, nên với cú cắt mỏng hãy dùng lực mạnh hơn một chút. Đường chấm trong 3D Billiards Pro và Bi-a 2 người giúp bạn thấy điểm chạm, nên đây là chỗ tốt để làm quen với cách ngắm này.
 
 ## Thêm vài lựa chọn để chơi tiếp
 
@@ -208,11 +208,11 @@ Người đã đưa hết 7 bi trong nhóm của mình (bi trơn 1 đến 7, ho�
 
 ### Game bida 3D có chơi được trên điện thoại không?
 
-Được. 3D Billiards Pro, Pool 2pg và Billiards Trick Shot đều hỗ trợ chạm màn hình: kéo để ngắm, kéo thanh lực hoặc kéo lùi để chọn lực, nhấc tay để đánh. Màn hình ngang dễ chơi hơn vì bàn bida rộng theo chiều ngang.
+Được. 3D Billiards Pro, Bi-a 2 người và Billiards Trick Shot đều hỗ trợ chạm màn hình: kéo để ngắm, kéo thanh lực hoặc kéo lùi để chọn lực, nhấc tay để đánh. Màn hình ngang dễ chơi hơn vì bàn bida rộng theo chiều ngang.
 
 ### Có game bida 8 bi chơi hai người trên một máy không?
 
-Trong ba game này, chỉ Pool 2pg có chế độ 2 người chơi trên cùng một máy. Pool 2pg là game giải đố với số bi ít mỗi màn, không phải khung 15 bi. Chế độ Classic 8-Ball của 3D Billiards Pro là chơi một mình với giới hạn 18 cú.
+Trong ba game này, chỉ Bi-a 2 người có chế độ 2 người chơi trên cùng một máy. Bi-a 2 người là game giải đố với số bi ít mỗi màn, không phải khung 15 bi. Chế độ Classic 8-Ball của 3D Billiards Pro là chơi một mình với giới hạn 18 cú.
 
 ### Lọt bi cái trong bida 8 bi bị phạt thế nào?
 

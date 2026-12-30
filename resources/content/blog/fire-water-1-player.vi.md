@@ -10,7 +10,7 @@ categories: platformer, puzzle
 ---
 Game lửa và nước 1 người chơi trên Gamehot là [Fire & Water Duo](game:fire-water-duo): bạn một mình điều khiển cả hai nhân vật, Lửa và Nước, bấm Shift hoặc Q để đổi qua lại, rồi đưa từng người về đúng cửa của mình. Không cần người thứ hai ngồi cạnh, không cần chia bàn phím. Game miễn phí, chạy ngay trên trình duyệt, và có nút cảm ứng nên chơi được cả trên điện thoại.
 
-Luật gói gọn trong một câu: Lửa đi qua hồ lửa an toàn nhưng chạm nước là hỏng, Nước thì ngược lại, nên mỗi nhân vật phải nhảy qua hồ của người kia. Mình đã chơi thử và mở đủ 10 màn để đọc gợi ý đầu màn của từng màn. Bài này ghi lại phím bấm, các loại hồ, cần gạt và bàn đạp, cách đọc chữ trên giao diện tiếng Việt (có vài chữ bị dịch máy khá buồn cười), và mẹo cho từng màn.
+Luật gói gọn trong một câu: Lửa đi qua hồ lửa an toàn nhưng chạm nước là hỏng, Nước thì ngược lại, nên mỗi nhân vật phải nhảy qua hồ của người kia. Mình đã chơi thử và mở đủ 10 màn để đọc gợi ý đầu màn của từng màn. Bài này ghi lại phím bấm, các loại hồ, cần gạt và bàn đạp, chữ trên giao diện tiếng Việt, và mẹo cho từng màn.
 
 {{games:fire-water-duo,tiny-hero-quest,duke-duck-quest,color-jump-arcade,pudding-boy-hop}}
 
@@ -69,12 +69,12 @@ Bấm chơi lại thì màn bắt đầu lại từ đầu. Ngọc và điểm c
 | Việc | Phím | Chữ trên giao diện tiếng Việt |
 |---|---|---|
 | Đi trái, phải | Mũi tên trái, phải hoặc A, D | Di chuyển |
-| Nhảy | Space, W hoặc mũi tên lên | không gian Nhảy |
-| Đổi nhân vật | Shift hoặc Q | ca Chuyển đổi |
+| Nhảy | Space, W hoặc mũi tên lên | Space Nhảy |
+| Đổi nhân vật | Shift hoặc Q | Shift Chuyển đổi |
 | Tạm dừng | Esc hoặc nút Tạm dừng | Tạm dừng |
 | Bật, tắt âm thanh | Nút Âm thanh bật | Âm thanh bật |
 
-Dòng chú thích phím ở dưới màn chơi của bản tiếng Việt bị dịch máy theo nghĩa đen. "không gian" là phím Space (space nghĩa là không gian), còn "ca" là phím Shift (shift còn có nghĩa là ca làm việc). Lần đầu nhìn vào sẽ hơi ngơ.
+Dòng chú thích phím ở dưới màn chơi ghi Space là Nhảy và Shift là Chuyển đổi, khớp với bảng trên. Lần đầu vào màn, bạn liếc dòng đó một lượt rồi thử đổi nhân vật vài lần cho quen tay trước khi nhảy qua hồ.
 
 Bấm Esc giữa màn sẽ mở bảng Paused (tạm dừng) có nút RESUME để chơi tiếp và dòng Stage select để chọn màn khác.
 

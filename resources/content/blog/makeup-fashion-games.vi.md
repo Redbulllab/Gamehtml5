@@ -68,7 +68,7 @@ Mười màn, đầu chỉ một khách, sau xếp hai ba khách liền nhau. �
 
 Số lần nhầm có hạn, hiện bằng hàng chấm dưới yêu cầu. Mười kiểu trong sổ mẫu khó dần, thời gian ngắn lại và được nhầm ít hơn. Trên máy tính, phím 1 đến 5 áp dụng dụng cụ cho từng móng, Space bật đèn. Nhớ chừa vài giây cho bước cuối.
 
-Đây là chỗ dịch gây cười nhất: bước sơn Polish bị hiện thành tiếng Ba Lan, còn bước sấy đèn Cure thành Chữa bệnh. Thấy hai chữ đó đừng hoảng, cứ hiểu là sơn móng và làm khô. Phần còn lại, hình móng rõ và màu dễ phân biệt.
+Trên màn, bước sơn ghi là Sơn móng còn bước đèn ghi là Hơ gel, đọc phát hiểu ngay đang ở công đoạn nào. Hình móng rõ và màu cũng dễ phân biệt.
 
 ![Yêu cầu khách gồm năm móng hồng, mận, ngọc trai, bên phải là khay năm móng trơn chờ sơn](/images/blog/lam-dep-tiem-mong-chep-mau-nam-ngon.webp)
 
@@ -84,7 +84,7 @@ Xem trọn một vòng quay rồi mới bắn phát đầu, nhắm giữa khe th
 
 ## Lo lắng hay gặp khi cho chơi game làm đẹp
 
-Phụ huynh thường lo quảng cáo, người lớn chơi thì hay gặp giật hoặc chữ dịch khó hiểu, còn trẻ nhỏ dễ nản vì đồng hồ. Ba mục dưới đi qua từng chuyện, kèm cả phần ai không nên mất công với nhóm game này.
+Phụ huynh thường lo quảng cáo, người lớn chơi thì hay gặp giật hoặc nút quá bé, còn trẻ nhỏ dễ nản vì đồng hồ. Ba mục dưới đi qua từng chuyện, kèm cả phần ai không nên mất công với nhóm game này.
 
 ### Mê váy áo thì hợp, mê tô son vẽ mắt thì chưa
 

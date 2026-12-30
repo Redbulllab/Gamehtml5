@@ -54,8 +54,8 @@ Mười màn đi từ Last Light, Fast Lane, Dead Weight, Split Convoy, Aftersho
 
 Điều khiển:
 
-- Máy tính: W A S D hoặc phím mũi tên để đi, Space để lướt (Dash). Esc để tạm dừng.
-- Điện thoại: kéo cần điều khiển ảo để đi, chạm nút Dash để lướt. Bản tiếng Việt dịch nút này thành "dấu gạch ngang", hơi buồn cười nhưng đó chính là nút lướt.
+- Máy tính: W A S D hoặc phím mũi tên để đi, Space để lướt. Esc để tạm dừng.
+- Điện thoại: kéo cần điều khiển ảo để đi, chạm nút Lướt để bật nhanh ra khỏi chỗ bị vây.
 
 Mẹo:
 

@@ -14,9 +14,9 @@ Lỗi này gần như ai mới chơi golf trên web cũng dính, vì tay quen ng
 
 Trả lời ngắn cho câu hỏi chính: coi cú đầu là cú đo lực, nhớ độ dài đoạn kéo so với quãng bóng lăn, rồi chỉnh từng nấc nhỏ. Gần lỗ thì kéo ngắn hơn cảm giác của anh em một chút. Game có gió thì xem gió trước khi chọn gậy.
 
-![Sân golf đảo nhìn nghiêng với lỗ cờ vàng, bóng giữa sân, hai bãi cát và ô số gậy ghi 2 trên 5](/images/blog/golf-san-dao-lo-so-mot.webp)
+![Sân golf đảo nhìn nghiêng, bóng gần điểm phát bên trái, cờ vàng, hai bãi cát và ô số gậy ghi 1 trên 5](/images/blog/golf-san-dao-lo-so-mot.webp)
 
-*Đã dùng hai trên năm gậy mà bóng còn giữa sân, anh em thấy lỗ đầu cũng không cho đánh ẩu.*
+*Ô trên cùng ghi par 2 và đã dùng 1 trên 5 gậy, anh em liếc nó trước khi kéo cú kế.*
 
 ## Tóm tắt nhanh cách chơi golf trên web ít gậy
 
@@ -30,7 +30,7 @@ Golf không có gì phải che mắt trẻ con, mốc tuổi trong bảng mình 
 |---|---|---|---|---|---|
 | Golf 9 lỗ Palm Coast | Từ 6 | Gạt bóng thư thả | 5 đến 12 phút | Kéo ngược rồi thả | Nút loa và nút dừng |
 | Golf mini Vòng 10 lỗ | Từ 6 | Mini golf màn dọc | 5 đến 10 phút mỗi vòng | Kéo lùi như bắn ná | Nút loa và nút dừng góc dưới |
-| Coastal Nine Golf | Từ 8 | Canh nhịp, chọn gậy | 10 đến 20 phút | Phím hoặc chuột, nút Swing khi chạm | Nút âm thanh và Tạm dừng |
+| Coastal Nine Golf | Từ 8 | Canh nhịp, chọn gậy | 10 đến 20 phút | Phím hoặc chuột, nút VUNG khi chạm | Nút âm thanh và Tạm dừng |
 
 ## Canh lực đánh golf trên từng sân
 
@@ -42,7 +42,7 @@ Chạm vào bóng, kéo ngược hướng muốn đánh, thả ra. Kéo càng d�
 
 Ở [Golf 9 lỗ Palm Coast](game:golf), mỗi lỗ có par và trần số gậy. Các lỗ mang tên First Light, Coconut Bend, Golden Dunes, Buccaneer Bay, The Narrows, qua lỗ này mở lỗ sau, có menu chọn lỗ.
 
-Một chỗ phải dặn trước vì chữ tiếng Việt trên bảng dịch rất lạ: ô ghi đột quỵ là số gậy đã đánh, còn ô cải cách hành chính là par. Game dịch nhầm từ tiếng Anh, anh em đừng hoảng.
+Trên bảng góc phải, ô PAR là số gậy chuẩn của lỗ, ô SỐ GẬY cho biết đã đánh mấy gậy trên trần cho phép, còn ô ĐIỂM là điểm của anh em. Liếc hai ô đầu trước mỗi cú là biết còn được liều hay phải đánh chắc.
 
 Canh lực ở đây theo mình nên đi từ ngắn tới dài. Cú đầu kéo khoảng nửa thanh, xem bóng lăn tới đâu, cú sau cộng trừ từng chút. Đừng nhảy từ nửa thanh lên kịch thanh.
 
@@ -62,11 +62,11 @@ Khen: kéo thả rất dễ đoán, một ngón là đủ. Chê: sân đổi b�
 
 ### Coastal Nine Golf: chọn gậy, xem gió, nhả đúng vùng vàng
 
-Sân này không kéo thả lấy lực. Anh em ngắm hướng, chọn gậy, giữ Space cho thanh chạy rồi nhả khi qua điểm ngọt màu vàng. Túi gậy có Driver, Hybrid, 9 Iron, Wedge, Putter, kiểu đánh có Straight, Draw, Fade, Punch. Thiết bị cảm ứng bấm nút Swing.
+Sân này không kéo thả lấy lực. Anh em ngắm hướng, chọn gậy, giữ Space cho thanh chạy rồi nhả khi qua điểm ngọt màu vàng. Túi gậy có Driver, Hybrid, 9 Iron, Wedge, Putter, kiểu đánh có Straight, Draw, Fade, Punch. Thiết bị cảm ứng bấm nút VUNG.
 
 [Bãi biển Vice: Sân Golf Coastal Nine](game:vice-beach-golf-club) có chế độ Coastal Tour đấu ba đối thủ Maya, Rio, Jules, và Practice để tập. Lỗ một trong ảnh là Sunwash, par 4, dài 391 yard, gió 1 mph, có bãi cát giữa đường và nước bao quanh.
 
-Chữ trên màn cũng dịch ngộ: Người lái xe là gậy Driver, ĐU là nút Swing, đột quỵ là số gậy, ĐỂ PIN là khoảng cách tới cờ. Ở dòng chú phím dưới đáy, Hỏi/Đ là phím Q và E, còn SỰ CHUYỂN là phím Shift.
+Trên màn, ô giữa dưới đáy ghi gậy đang cầm, ví dụ Gậy Driver, nút VUNG để đánh, ô SỐ GẬY đếm số gậy và ĐỂ PIN là khoảng cách tới cờ. Dòng chú phím dưới cùng ghi Q / E để đổi gậy, SPACE để giữ rồi thả, SHIFT để xem trước, R để đặt lại.
 
 Theo mình nên bật xem trước bằng Shift trước cú quan trọng, đổi gậy bằng Q, E hoặc cuộn chuột. Nhả muộn thì bóng lệch hướng, nên thà nhả sát mép sớm của vùng vàng còn hơn để thanh chạy quá. Gió mạnh thì thử Punch giữ bóng thấp.
 
@@ -132,7 +132,7 @@ Người mới hay hỏi cách kéo lực, vì sao bóng cứ qua lỗ, par là 
 
 ### Chơi game golf trên web bấm thế nào?
 
-Ở Palm Coast và Golf mini, anh em nhấn hoặc chạm gần bóng, kéo ngược hướng muốn đánh rồi thả. Coastal Nine thì ngắm bằng chuột hay WASD, giữ Space lấy lực, nhả ở vùng vàng. Điện thoại và máy tính bảng dùng nút Swing hiện trên màn.
+Ở Palm Coast và Golf mini, anh em nhấn hoặc chạm gần bóng, kéo ngược hướng muốn đánh rồi thả. Coastal Nine thì ngắm bằng chuột hay WASD, giữ Space lấy lực, nhả ở vùng vàng. Điện thoại và máy tính bảng dùng nút VUNG hiện trên màn.
 
 ### Sao bóng cứ bay qua lỗ?
 
@@ -140,7 +140,7 @@ Do kéo quá dài so với quãng còn lại. Cỏ hãm bóng từ từ, nên b�
 
 ### Par và ít gậy hơn par nghĩa là gì?
 
-Par là số gậy chuẩn để xong một lỗ. Vào lỗ bằng đúng số đó là đạt par, ít hơn là tốt. Cú vào lỗ ngay gậy đầu gọi là hole in one. Trong vài game, chữ par bị dịch thành cải cách hành chính, anh em cứ hiểu là par.
+Par là số gậy chuẩn để xong một lỗ. Vào lỗ bằng đúng số đó là đạt par, ít hơn là tốt. Cú vào lỗ ngay gậy đầu gọi là hole in one. Trên bảng điểm nó nằm ở ô PAR, anh em so với ô SỐ GẬY là biết mình đang hơn hay kém.
 
 ### Nên chọn gậy nào ở Coastal Nine?
 

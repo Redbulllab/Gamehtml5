@@ -20,7 +20,7 @@ Câu hỏi là có game thẻ bài lật hình online nào chơi sạch như v�
 
 ## Game thẻ bài lật hình online không cá cược gồm những gì
 
-Bốn lựa chọn đáng thử là Hợp nhất thẻ cổ điển, Trận đấu hành trình ký ức, Thẻ nhớ 2 trang và Word & Pic Solitaire. Theo mô tả và màn hình game, cả bốn chỉ tính điểm, không có đặt cược. Mỗi game có mười màn, nên đủ cho nhiều buổi rảnh.
+Bốn lựa chọn đáng thử là Hợp nhất thẻ cổ điển, Trận đấu hành trình ký ức, Lật thẻ nhớ 2 người và Word & Pic Solitaire. Theo mô tả và màn hình game, cả bốn chỉ tính điểm, không có đặt cược. Mỗi game có mười màn, nên đủ cho nhiều buổi rảnh.
 
 "Lật hình" đúng nghĩa thì có hai game ghép đôi. Hai game còn lại vẫn dùng lá bài nhưng bắt anh em sắp xếp thay vì nhớ mặt úp. Mình để chung vì người thích món này thường thích luôn món kia, miễn là không dính tiền bạc.
 
@@ -60,9 +60,9 @@ Mình thích ở chỗ nó có lý do để đi tiếp: mỗi điểm đến là
 
 Chỗ hay sai là bật Timed quá sớm. Áp lực giờ khiến tay bấm nhanh hơn óc nhớ, lật lại đúng tấm vừa xem. Cứ chạy Relaxed cho thuộc kiểu bày, rồi hãy đổi chế độ. Muốn chơi lại màn thì có Restart stage, đổi nơi thì vào Destinations.
 
-### Thẻ nhớ 2 trang: chuyền tay đấu trí nhớ
+### Lật thẻ nhớ 2 người: chuyền tay đấu trí nhớ
 
-[Thẻ nhớ 2 trang](game:memory-cards-2pg) cho hai người chơi chung một màn hình, mỗi lượt lật hai lá, trúng cặp thì được đi tiếp, trượt thì sang lượt người kia. Cũng có chế độ Solo challenge đua đồng hồ. Mười màn, mở đầu năm cặp rồi nhiều dần, mỗi cặp 100 điểm.
+[Lật thẻ nhớ 2 người](game:memory-cards-2pg) cho hai người chơi chung một màn hình, mỗi lượt lật hai lá, trúng cặp thì được đi tiếp, trượt thì sang lượt người kia. Cũng có chế độ Solo challenge đua đồng hồ. Mười màn, mở đầu năm cặp rồi nhiều dần, mỗi cặp 100 điểm.
 
 Trước khi úp bài, game cho xem trước một lúc. Thời gian xem ngắn dần qua các màn, nên đến đoạn sau đừng mong nhớ hết. Mình khuyên chọn hai hoặc ba vị trí ở một góc, nhớ chắc chừng đó còn hơn nhìn lướt cả bàn rồi trắng đầu.
 
@@ -138,7 +138,7 @@ Theo phần mô tả và những gì thấy trên màn hình, cả bốn game ch
 
 ### Game thẻ bài nào chơi được hai người một máy
 
-Thẻ nhớ 2 trang là cái làm riêng cho việc đó, có chế độ Two players với điểm Player 1 và Player 2 cạnh nhau. Ghép trúng thì giữ lượt, trượt thì chuyền máy. Ba game còn lại chơi một mình, muốn thi thì thay phiên nhau so điểm.
+Lật thẻ nhớ 2 người là cái làm riêng cho việc đó, có chế độ Two players với điểm Player 1 và Player 2 cạnh nhau. Ghép trúng thì giữ lượt, trượt thì chuyền máy. Ba game còn lại chơi một mình, muốn thi thì thay phiên nhau so điểm.
 
 ### Trẻ mấy tuổi thì chơi lật thẻ ghi nhớ được
 

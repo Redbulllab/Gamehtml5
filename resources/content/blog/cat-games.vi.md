@@ -57,9 +57,9 @@ Khác nhau ở độ nương tay. Ghép mèo con chỉ cho hoàn tác nước v�
 
 ### Chạy mái nhà: con mèo lười bị ép vận động
 
-[Á hậu mèo lười](game:lazy-cat-runner) là trò chạy 3D ba làn trên mái nhà: vuốt ngang đổi làn, vuốt lên nhảy rào, vuốt xuống chui cổng, tiện thể đớp cá. Mèo có ba trái tim, mười tuyến đường và tốc độ tăng dần, mỗi con cá được 50 điểm, nhặt liên tiếp thì có combo.
+[Mèo lười chạy đua](game:lazy-cat-runner) là trò chạy 3D ba làn trên mái nhà: vuốt ngang đổi làn, vuốt lên nhảy rào, vuốt xuống chui cổng, tiện thể đớp cá. Mèo có ba trái tim, mười tuyến đường và tốc độ tăng dần, mỗi con cá được 50 điểm, nhặt liên tiếp thì có combo.
 
-Tên tiếng Việt nghe lạc quẻ, trong game lại ghi "Mèo lười Á quân", nhưng con mèo cam 3D mập ú thì đáng yêu thật. Đây là trò duy nhất trong danh sách đòi phản xạ liên tục, nên anh em đang muốn thư giãn đúng nghĩa thì để dành lúc khác. Máy tính dùng phím mũi tên hoặc Space để nhảy.
+Con mèo cam 3D mập ú trong này đáng yêu thật. Đây là trò duy nhất trong danh sách đòi phản xạ liên tục, nên anh em đang muốn thư giãn đúng nghĩa thì để dành lúc khác. Máy tính dùng phím mũi tên hoặc Space để nhảy.
 
 Những tuyến đầu chỉ có cá với vài hàng rào, rất dễ thở. Tuyến sau trộn rào, cổng trượt và làn bị chặn hẳn, lúc đó tham cá là mất tim. Sau mỗi lượt, game hiện kỷ lục cá nhân để anh em tự so với chính mình.
 
@@ -125,7 +125,7 @@ Không có trò nuôi mèo đúng nghĩa. Gần nhất là quán ăn vặt, nơi
 
 ### Game mèo chạy chơi trên máy tính bằng phím nào?
 
-Với á hậu mèo lười, mũi tên trái phải để đổi làn, mũi tên lên hoặc Space để nhảy, mũi tên xuống để trượt dưới cổng. Bấm P hoặc Esc để tạm dừng. Trên điện thoại thì vuốt ngang, vuốt lên, vuốt xuống theo đúng ba động tác đó.
+Với Mèo lười chạy đua, mũi tên trái phải để đổi làn, mũi tên lên hoặc Space để nhảy, mũi tên xuống để trượt dưới cổng. Bấm P hoặc Esc để tạm dừng. Trên điện thoại thì vuốt ngang, vuốt lên, vuốt xuống theo đúng ba động tác đó.
 
 ### Khay đầy trong game ghép mèo thì làm sao?
 

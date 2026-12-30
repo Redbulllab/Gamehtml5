@@ -19,7 +19,7 @@ Cú bật băng có một nguyên tắc hình học để bám vào, cộng hai 
 | [Billiards Trick Shot](game:billiards-trick-shot) | Bài riêng cho cú bật băng | Kéo để ngắm, kéo thanh lực, hoặc phím | [Chơi ngay](game:billiards-trick-shot) |
 | [3D Billiards Pro](game:billiards-3d-pro) | Xem đường bật bằng đường chấm | Kéo trên bàn, kéo thanh lực | [Chơi ngay](game:billiards-3d-pro) |
 | [Bi-a Phố Đêm](game:bi-a-pho-dem) | Chọn điểm chạm để tạo xoáy | Chạm, kéo, hoặc phím | [Chơi ngay](game:bi-a-pho-dem) |
-| [Pool 2pg](game:pool-2pg) | Thi bật băng với người ngồi cạnh | Kéo lùi rồi thả | [Chơi ngay](game:pool-2pg) |
+| [Bi-a 2 người](game:pool-2pg) | Thi bật băng với người ngồi cạnh | Kéo lùi rồi thả | [Chơi ngay](game:pool-2pg) |
 | [Ball Laser Bounce](game:ball-laser-bounce) | Quen mắt với đường nảy tường | Kéo để ngắm, thả để bắn | [Chơi ngay](game:ball-laser-bounce) |
 
 {{games:billiards-trick-shot,billiards-3d-pro,bi-a-pho-dem,pool-2pg}}
@@ -86,9 +86,9 @@ Kẹt một bài thì bấm Restart và chỉ đổi một thứ mỗi lần, ho
 
 Đây là game 8 bi có đường ngắm kèm vòng báo điểm va chạm. Chạm bi trắng nhỏ ở góc dưới để chọn điểm chọc, nhờ đó thử được xoáy băng. Bàn luyện tập không tốn xu nên cứ đánh một thế nhiều lần. Ván thi đấu thì mỗi lượt chỉ có 30 giây.
 
-### Pool 2pg
+### Bi-a 2 người
 
-![Ảnh game Pool 2pg, bi-a giải đố hai người](https://games.gamehot.cc/play/thumbs/pool-2pg.webp)
+![Ảnh game Bi-a 2 người, kiểu bi-a giải đố](https://games.gamehot.cc/play/thumbs/pool-2pg.webp)
 
 Chơi một mình hoặc hai người chung máy. Cú bật băng ở đây dùng để chạm bi nấp sau bi khác. Kéo lùi càng xa đánh càng mạnh, nên rất dễ thấy chuyện lực đổi góc.
 

@@ -1,16 +1,16 @@
 ---
 slug: meo-choi-game-dao-vang
 title: Mẹo chơi game đào vàng: cách qua màn, dùng bom và mua đồ đúng lúc
-description: Mẹo chơi game đào vàng Gold Miner Classic: gắp cục vàng nào trước, khi nào dùng bom, nên mua gì ở cửa hàng giữa các màn, kèm bảng dịch chữ Trung trên giao diện.
+description: Mẹo chơi game đào vàng Gold Miner Classic: gắp cục vàng nào trước, khi nào dùng bom, nên mua gì ở cửa hàng giữa các màn và mục tiêu tiền của từng màn.
 date: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-30
 cover: gold-miner
 games: gold-miner, dig-deeper, kitty-fishing-bay, barehand-fish-catch
 categories: casual
 ---
 Mẹo chơi game đào vàng quan trọng nhất là gắp cục vàng to khi còn nhiều thời gian, bỏ qua đá to trừ khi bạn có bom để phá, và giữ đủ tiền để vượt mục tiêu màn sau trước khi mua đồ. Trong [Gold Miner Classic](game:gold-miner) trên Gamehot, mỗi màn chỉ có 60 giây, vật càng nặng thì móc kéo lên càng chậm, nên mỗi lần thả móc là một lần đánh đổi giữa tiền và thời gian.
 
-Ba mẹo nữa đáng nhớ ngay từ đầu: bấm E (hoặc nút thuốc nổ góc dưới bên phải) khi lỡ móc trúng một tảng đá to, mua lọ thuốc sức mạnh khi màn sau có nhiều vật nặng, và đừng thả móc khi nó đang chỉ vào khoảng trống. Phần dưới đi chi tiết từng mẹo, kèm mục tiêu tiền của từng màn, giá đồ trong cửa hàng và bảng dịch chữ Trung trên giao diện, vì game này hiện toàn bộ chữ bằng tiếng Trung ở cả hai bản tiếng Việt và tiếng Anh.
+Ba mẹo nữa đáng nhớ ngay từ đầu: bấm E (hoặc nút thuốc nổ góc dưới bên phải) khi lỡ móc trúng một tảng đá to, mua nước tăng lực khi màn sau có nhiều vật nặng, và đừng thả móc khi nó đang chỉ vào khoảng trống. Phần dưới đi chi tiết từng mẹo, kèm mục tiêu tiền của từng màn, giá đồ trong cửa hàng và cách đọc nhanh các ô trên màn hình.
 
 {{games:gold-miner,dig-deeper,kitty-fishing-bay,barehand-fish-catch}}
 
@@ -22,37 +22,19 @@ Dưới đất có cục vàng to, vừa, nhỏ, kim cương, túi tiền, đá 
 
 Mỗi màn có một mục tiêu tiền. Bạn phải đạt mục tiêu trước khi hết giờ mới qua màn. Qua màn thì cửa hàng mở ra để bạn mua đồ hỗ trợ cho màn sau.
 
-![Màn hình đầu Gold Miner Classic chữ tiếng Trung: mục tiêu màn 1 là $650 và nút 开始挖矿 để bắt đầu](/storage/blog/gold-miner-tips/gold-miner-classic-man-hinh-dau-chu-trung.jpg)
+![Màn hình đầu Đào Vàng: mục tiêu màn 1 là $650, kỷ lục $0 và nút Bắt đầu đào](/images/blog/luu-tien-trinh-ky-luc-dao-vang.webp)
 
-### Bảng dịch chữ trên giao diện
+### Đọc nhanh màn hình
 
-Toàn bộ chữ trong game là tiếng Trung giản thể. Đây là những chữ bạn sẽ gặp:
-
-| Chữ trên màn hình | Nghĩa |
-|---|---|
-| 黄金矿工 | Thợ đào vàng (tên game) |
-| 开始挖矿 | Bắt đầu đào (nút vào game) |
-| 第1关目标 | Mục tiêu màn 1 |
-| 历史最高 | Kỷ lục cao nhất |
-| 资金 | Tiền đang có |
-| 目标 | Mục tiêu |
-| 关卡 | Màn |
-| 炸药 (1) [E] | Thuốc nổ, còn 1 quả, phím E |
-| 音效 | Âm thanh |
-| 第1关过关! | Qua màn 1! |
-| 当前资金 / 下一关目标 | Tiền hiện có / Mục tiêu màn sau |
-| 进入第2关 | Vào màn 2 |
-| 已购买 | Đã mua |
-
-Dòng hướng dẫn ở màn hình đầu dịch ra là: ngắm theo cái móc đang đung đưa, bấm vào màn hình hoặc phím cách để gắp vàng to và kim cương; khi móc trúng đá to thì bấm E hoặc nút thuốc nổ ở góc dưới bên phải để phá.
+Màn hình đầu nói gọn cách chơi: canh móc đang lắc, chạm màn hình hoặc nhấn Space để kéo vàng và kim cương, vướng đá to thì nhấn E hoặc nút thuốc nổ. Trong màn, góc trên bên trái ghi Tiền, Mục tiêu và Màn, góc trên bên phải là đồng hồ đếm giây.
 
 ## Điều khiển
 
 | Việc | Máy tính | Điện thoại |
 |---|---|---|
 | Thả móc | Bấm chuột, Space hoặc mũi tên xuống | Chạm vào màn hình |
-| Dùng thuốc nổ | Phím E hoặc bấm nút 炸药 | Chạm nút 炸药 |
-| Bật, tắt âm thanh | Nút 音效 góc dưới bên trái | Như máy tính |
+| Dùng thuốc nổ | Phím E hoặc bấm nút Thuốc nổ | Chạm nút Thuốc nổ |
+| Bật, tắt âm thanh | Nút Âm thanh góc dưới bên trái | Như máy tính |
 | Mua đồ | Bấm vào ô món đồ trong cửa hàng | Chạm vào ô món đồ |
 
 Chỉ có một nút chính nên game chơi bằng một tay cũng được. Trên máy tính, mình thấy phím Space dễ canh hơn bấm chuột, vì không phải để ý con trỏ đang nằm ở đâu.
@@ -69,18 +51,18 @@ Theo mô tả của game, mục tiêu tăng dần như sau, và tiếp tục tă
 | 4 | $3.700 |
 | 5 | $5.200 |
 
-Một điều mình thấy khi chơi: tiền không về 0 sau mỗi màn. Ở màn 1 mình gom được $1.974, mua một quả thuốc nổ $180, và vào màn 2 với $1.794 trên thanh 资金, trong khi mục tiêu màn 2 ghi $1.450. Tức là mục tiêu tính trên tổng số tiền bạn đang có, và tiền bạn tiêu ở cửa hàng bị trừ vào đó.
+Một điều mình thấy khi chơi: tiền không về 0 sau mỗi màn. Ở màn 1 mình gom được $1.974, mua một quả thuốc nổ $180, và vào màn 2 với $1.794 trên ô Tiền, trong khi mục tiêu màn 2 ghi $1.450. Tức là mục tiêu tính trên tổng số tiền bạn đang có, và tiền bạn tiêu ở cửa hàng bị trừ vào đó.
 
 Điều này dẫn tới mẹo quan trọng nhất về tiền: màn đầu càng gom được nhiều, các màn sau càng nhẹ. Nhưng mua đồ quá tay có thể kéo bạn xuống dưới mục tiêu màn sau.
 
 ## Giá trị các vật dưới đất
 
-![Mẹo chơi game đào vàng: móc kéo cục vàng lên được +$250, tiền đã vượt mục tiêu $650 của màn 1](/storage/blog/gold-miner-tips/gold-miner-classic-gap-vang-cong-250.jpg)
+![Mẹo chơi game đào vàng: móc kéo cục vàng lên được +$100 ở màn 1](/images/blog/gold-miner-gain-vi.webp)
 
 - Cục vàng to: đáng tiền nhất trong số vàng, nhưng nặng, kéo lâu. Trong lần chơi của mình, gắp cục vàng to hiện +$500.
 - Cục vàng vừa: kéo nhanh hơn, mình thấy hiện +$250.
 - Cục vàng nhỏ: nhẹ, kéo rất nhanh, ít tiền. Hợp để lấp mấy giây cuối.
-- Kim cương: viên nhỏ màu xanh, nhẹ, giá trị cao. Mua lọ đánh bóng kim cương thì màn sau mọi viên kim cương lên $900.
+- Kim cương: viên nhỏ màu xanh, nhẹ, giá trị cao. Mua nước bóng kim cương thì màn sau mọi viên kim cương lên $900.
 - Túi tiền: túi vải có ký hiệu $, bên trong là phần thưởng bất ngờ. Mua cỏ bốn lá thì túi chắc chắn cho tiền lớn hoặc thuốc nổ.
 - Đá to và đá nhỏ: nặng, rẻ. Đá to là thứ tốn thời gian nhất trong game.
 
@@ -124,17 +106,17 @@ Vì tiền được giữ sang màn sau, đạt mục tiêu rồi thì vẫn nê
 
 ## Cách dùng bom trong game đào vàng
 
-Trong game, "bom" chính là thuốc nổ (炸药). Bạn bắt đầu màn 1 với 1 quả, con số trong ngoặc trên nút cho biết còn bao nhiêu.
+Trong game, "bom" chính là thuốc nổ. Bạn bắt đầu màn 1 với 1 quả, con số trong ngoặc trên nút cho biết còn bao nhiêu.
 
-![Móc trúng đá to, nút thuốc nổ 炸药 góc dưới bên phải sáng đỏ](/storage/blog/gold-miner-tips/gold-miner-classic-moc-trung-da-to.jpg)
+![Móc trúng đá to, nút thuốc nổ góc dưới bên phải sáng đỏ](/images/blog/gold-miner-rock-vi.webp)
 
 Cách dùng:
 
 1. Thả móc như bình thường.
-2. Khi thấy móc gắp trúng đá to và bắt đầu kéo lên chậm chạp, bấm E hoặc bấm nút 炸药 ở góc dưới bên phải.
+2. Khi thấy móc gắp trúng đá to và bắt đầu kéo lên chậm chạp, bấm E hoặc bấm nút Thuốc nổ ở góc dưới bên phải.
 3. Tảng đá nổ tung ngay trên móc, móc rút về trống và bạn thả lần tiếp theo được ngay.
 
-![Cách dùng bom trong game đào vàng: bấm E làm tảng đá nổ tung ngay trên móc](/storage/blog/gold-miner-tips/gold-miner-classic-no-tung-tang-da.jpg)
+![Cách dùng bom trong game đào vàng: bấm E làm tảng đá nổ tung ngay trên móc](/images/blog/gold-miner-blast-vi.webp)
 
 Nút thuốc nổ sáng màu đỏ khi móc đang ở dưới đất. Lúc móc đung đưa trên mặt đất, nút tối lại. Mình để ý thấy nút cũng sáng khi móc đang kéo vàng, nên đừng bấm E theo phản xạ mỗi lần móc đi ra.
 
@@ -151,28 +133,28 @@ Khi nào không nên:
 
 ## Cửa hàng giữa các màn: nên mua gì?
 
-Sau mỗi màn, bảng 第1关过关! hiện ra với bốn món đồ:
+Sau mỗi màn, bảng Qua màn 1! hiện ra với bốn món đồ:
 
 | Món | Tác dụng (dịch từ mô tả trong game) | Giá lúc mình chơi |
 |---|---|---|
-| 炸药 +1 (Thuốc nổ +1) | Thêm 1 quả, móc trúng đá thì phá bằng một phím để tiết kiệm thời gian | $180 |
-| 大力药水 (Thuốc sức mạnh) | Màn sau kéo vật nặng nhanh gấp đôi | $240 |
-| 幸运草 (Cỏ bốn lá) | Túi tiền bí ẩn chắc chắn ra tiền lớn hoặc thuốc nổ | $150 |
-| 钻石抛光剂 (Đánh bóng kim cương) | Màn sau mọi viên kim cương lên $900 | $320 |
+| Thuốc nổ +1 | Thêm 1 quả, móc trúng đá thì phá bằng một phím để tiết kiệm thời gian | $180 |
+| Nước tăng lực | Màn sau kéo vật nặng nhanh gấp đôi | $240 |
+| Cỏ bốn lá | Túi bí ẩn chắc chắn ra tiền lớn hoặc thuốc nổ | $150 |
+| Nước bóng kim cương | Màn sau mọi viên kim cương lên $900 | $320 |
 
-![Cửa hàng sau màn 1: thuốc nổ $180, thuốc sức mạnh $240, cỏ bốn lá $150, đánh bóng kim cương $320](/storage/blog/gold-miner-tips/gold-miner-classic-cua-hang-sau-man-1.jpg)
+![Cửa hàng sau màn 1: thuốc nổ $180, nước tăng lực $240, cỏ bốn lá $150, nước bóng kim cương $320](/images/blog/gold-miner-shop-vi.webp)
 
-Bấm vào một ô để mua, ô đó chuyển sang chữ 已购买 (đã mua) và tiền bị trừ ngay. Khi xong, bấm nút 进入第2关 để vào màn tiếp.
+Bấm vào một ô để mua, ô đó chuyển sang chữ Đã mua và tiền bị trừ ngay. Khi xong, bấm nút Sang màn 2 để vào màn tiếp.
 
 Gợi ý mua theo tình huống:
 
-- Thuốc sức mạnh: mô tả của game khuyên mua khi màn tiếp theo có nhiều vật nặng. Nếu bạn đã chơi màn đó một lần và nhớ nó đầy vàng to, đá to, thì đây là món nên mua.
+- Nước tăng lực: mô tả của game khuyên mua khi màn tiếp theo có nhiều vật nặng. Nếu bạn đã chơi màn đó một lần và nhớ nó đầy vàng to, đá to, thì đây là món nên mua.
 - Thuốc nổ: mua khi bạn đã dùng hết hoặc chỉ còn 1 quả. Rẻ và cứu được nhiều giây.
 - Cỏ bốn lá: đáng mua từ khi túi tiền bắt đầu xuất hiện (mình thấy túi tiền từ màn 2).
-- Đánh bóng kim cương: đắt nhất. Chỉ đáng tiền khi màn có nhiều kim cương dễ gắp.
+- Nước bóng kim cương: đắt nhất. Chỉ đáng tiền khi màn có nhiều kim cương dễ gắp.
 - Luôn so tiền hiện có với mục tiêu màn sau, hai con số này nằm ngay dưới tiêu đề bảng. Đừng mua tới mức tiền rơi xuống quá thấp so với mục tiêu.
 
-![Màn 2 Gold Miner Classic có túi tiền và kim cương, mục tiêu $1450](/storage/blog/gold-miner-tips/gold-miner-classic-man-2-tui-tien-kim-cuong.jpg)
+![Màn 2 Gold Miner Classic có túi tiền và kim cương, mục tiêu $1450](/images/blog/gold-miner-level2-vi.webp)
 
 Mô tả game còn nhắc tới bốn kiểu giao diện: bản gốc, kẹo, biển và vũ trụ. Trong hai màn mình chơi, cả hai đều là giao diện gốc với máy xúc trên đồng cỏ và nền đất nâu.
 
@@ -199,15 +181,15 @@ Cả bốn game trong bài đều nằm trong mục [game giải trí](category:
 
 ### Cách dùng bom trong game đào vàng?
 
-Khi móc đang kéo một tảng đá to lên, bấm phím E hoặc nút 炸药 ở góc dưới bên phải. Tảng đá nổ và móc rút về trống. Bạn có 1 quả lúc đầu và mua thêm ở cửa hàng với giá $180.
+Khi móc đang kéo một tảng đá to lên, bấm phím E hoặc nút Thuốc nổ ở góc dưới bên phải. Tảng đá nổ và móc rút về trống. Bạn có 1 quả lúc đầu và mua thêm ở cửa hàng với giá $180.
 
 ### Game đào vàng có chơi trên máy tính được không?
 
 Được. Gold Miner Classic chạy trên trình duyệt máy tính, thả móc bằng chuột, Space hoặc mũi tên xuống. Trên điện thoại thì chạm vào màn hình.
 
-### Tại sao game đào vàng toàn chữ Trung?
+### Hết giờ mà chưa đủ tiền thì sao?
 
-Giao diện của Gold Miner Classic hiện bằng tiếng Trung ở cả bản tiếng Việt và tiếng Anh. Bảng dịch ở đầu bài có đủ các chữ cần biết. Cách chơi chỉ có một nút nên không đọc được chữ vẫn chơi được.
+Bảng Hết giờ! hiện ra, ghi mục tiêu của màn đó và điểm lượt này, kèm nút Chơi lại để làm lượt mới.
 
 ### Mỗi màn trong game đào vàng có bao lâu?
 
@@ -215,7 +197,7 @@ Giao diện của Gold Miner Classic hiện bằng tiếng Trung ở cả bản 
 
 ### Nên mua gì đầu tiên trong cửa hàng?
 
-Nếu màn sau có nhiều đá to, mua thuốc nổ ($180) hoặc thuốc sức mạnh ($240). Từ khi có túi tiền, cỏ bốn lá ($150) đáng mua. Luôn giữ tiền trên mức mục tiêu màn sau.
+Nếu màn sau có nhiều đá to, mua thuốc nổ ($180) hoặc nước tăng lực ($240). Từ khi có túi tiền, cỏ bốn lá ($150) đáng mua. Luôn giữ tiền trên mức mục tiêu màn sau.
 
 ### Có cần tài khoản để chơi không?
 

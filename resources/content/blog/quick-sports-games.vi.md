@@ -21,7 +21,7 @@ Mình gom sẵn những game thể thao ván ngắn chạy trên web: bóng đá
 | [Billiards Trick Shot](game:billiards-trick-shot) | Luyện cơ từng bài | Kéo ngắm, kéo thanh lực | [Chơi ngay](game:billiards-trick-shot) |
 | [Golf](game:golf) | Sân 9 lỗ gạt bóng | Kéo ngược từ bóng rồi thả | [Chơi ngay](game:golf) |
 | [Golfing](game:golfing) | Golf mini màn hình dọc | Kéo như ná thun | [Chơi ngay](game:golfing) |
-| [Ping Pong 2pg](game:ping-pong-2pg) | Hai người một máy | W S, mũi tên hoặc kéo tay | [Chơi ngay](game:ping-pong-2pg) |
+| [Bóng bàn 2 người](game:ping-pong-2pg) | Hai người một máy | W S, mũi tên hoặc kéo tay | [Chơi ngay](game:ping-pong-2pg) |
 | [Air Hockey](game:air-hockey-2pg) | Đấu máy, nhịp nhanh | Chuột hoặc kéo ngón tay | [Chơi ngay](game:air-hockey-2pg) |
 
 {{games:soccer-blitz-2d,billiards-trick-shot,golf,ping-pong-2pg}}
@@ -70,9 +70,9 @@ Golf mini cầm dọc điện thoại, mỗi vòng 10 lỗ, par từ 2 đến 6.
 
 ## Game bàn: chơi một mình hay rủ người ngồi cạnh
 
-### Ping Pong 2pg
+### Bóng bàn 2 người
 
-![Ping Pong 2pg, bàn bóng bàn xanh nhìn từ trên với hai vợt](https://games.gamehot.cc/play/thumbs/ping-pong-2pg.webp)
+![Bóng bàn 2 người, bàn bóng bàn xanh nhìn từ trên với hai vợt](https://games.gamehot.cc/play/thumbs/ping-pong-2pg.webp)
 
 Đánh với máy hoặc hai người chung bàn phím. Thang đấu đơn có 10 bàn, bắt đầu chạm 3 điểm, cuối thang là 7, bóng nhanh dần và vợt nhỏ lại. Đỡ bằng mép vợt để đổi góc, đánh xong lùi về giữa. Bàn Side Spin bóng bị cong, nên di chuyển sớm. Thêm lựa chọn cho hai người ở [game 2 người](post:two-player-games).
 
@@ -84,7 +84,7 @@ Golf mini cầm dọc điện thoại, mỗi vòng 10 lỗ, par từ 2 đến 6.
 
 ## Chọn game theo lúc rảnh
 
-Rảnh một hai phút thì đá Soccer Blitz 2D. Muốn yên tĩnh, không bị giục giờ thì mở Golf hoặc Billiards Trick Shot, hai game này tính bằng số gậy, số cơ. Ngồi cạnh đồng nghiệp thì bật chế độ hai người của Ping Pong 2pg. Cần thêm game ván ngắn, có bài [game chơi 5 phút](post:five-minute-games).
+Rảnh một hai phút thì đá Soccer Blitz 2D. Muốn yên tĩnh, không bị giục giờ thì mở Golf hoặc Billiards Trick Shot, hai game này tính bằng số gậy, số cơ. Ngồi cạnh đồng nghiệp thì bật chế độ hai người của Bóng bàn 2 người. Cần thêm game ván ngắn, có bài [game chơi 5 phút](post:five-minute-games).
 
 ## Thua hoài thì sửa gì trước
 
@@ -116,7 +116,7 @@ Không. Trang web duy trì bằng quảng cáo.
 
 ### Hai người chơi chung một máy được không?
 
-Ping Pong 2pg có chế độ Local 2P, người thứ hai dùng phím mũi tên trên cùng bàn phím. Các game còn lại trong bài được mô tả là đấu máy hoặc chơi một mình.
+Bóng bàn 2 người có chế độ Local 2P, người thứ hai dùng phím mũi tên trên cùng bàn phím. Các game còn lại trong bài được mô tả là đấu máy hoặc chơi một mình.
 
 ### Không đăng nhập có chơi được không?
 

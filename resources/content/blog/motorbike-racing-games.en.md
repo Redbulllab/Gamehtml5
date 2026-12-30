@@ -33,7 +33,7 @@ Four wheels more your thing? The [racing category](category:racing) has drifting
 
 ## Moto Trap: canyon rows full of hazards
 
-![Moto Trap side view motorbike riding a canyon at dusk past rows of obstacles](https://games.gamehot.cc/play/thumbs/moto-trap.webp)
+![Moto Trap rear view of a motorbike riding a canyon at dusk past rows of obstacles](https://games.gamehot.cc/play/thumbs/moto-trap.webp)
 
 [Moto Trap](game:moto-trap) sends your bike through desert and mesas at sunset. Each row mixes hazards with energy cells. Barriers have to be steered around, spikes can be hopped, and timed gates open in a rhythm. Three cells charge a boost. The bike has three points of integrity with a short grace window after a hit. Ten stages, from Sunset Run to Red Horizon, get faster, denser and curvier.
 

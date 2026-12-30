@@ -239,7 +239,7 @@ This version has ten stages with a target number of lines to clear, from First B
 
 [Gold Miner Classic](game:gold-miner) has a claw swinging at the top of the screen and you pick the moment to drop it. Heavy things reel in slowly and eat your timer. Each level has a money goal: 650, then 1,450, 2,450, 3,700, 5,200 and higher after that. Underground there are large, medium and small gold nuggets, diamonds, mystery money sacks and big and small stones. Stones are heavy and nearly worthless, but you can press E to blow one up with dynamite while it's on the hook.
 
-A shop opens between levels with extra dynamite, a strength potion that speeds up your next reel-in, a lucky clover for the mystery sacks and diamond polish that raises the value of diamonds. There are four looks: original, candy, sea and space. Tips: grab the big nuggets first while time is plentiful, skip big stones unless you have dynamite, and buy a strength potion when the next level looks full of heavy items.
+A shop opens between levels with extra dynamite, a strength drink that speeds up your next reel-in, a lucky clover for the mystery sacks and diamond polish that raises the value of diamonds. There are four looks: original, candy, sea and space. Tips: grab the big nuggets first while time is plentiful, skip big stones unless you have dynamite, and buy a strength drink when the next level looks full of heavy items.
 
 ### Story games
 

@@ -50,9 +50,9 @@ Chỗ khác với ký ức là có mục tiêu số hàng theo màn, không ph�
 
 [Đào vàng](game:gold-miner) cho cái móc lắc qua lại, anh em chọn lúc thả. Vàng to, vàng nhỏ, kim cương, túi tiền, đá lớn đá bé đều nằm dưới đất. Màn một đòi 650, rồi 1.450, 2.450, 3.700, 5.200 và tăng tiếp. Hết giờ chưa đủ tiền là dừng.
 
-Máy tính nhấp chuột, bấm Space hoặc mũi tên xuống để thả; đang kéo đá nặng thì bấm E cho nổ bằng thuốc nổ. Giữa các màn có cửa hàng bán thuốc nổ, thuốc tăng lực, cỏ bốn lá và đánh bóng kim cương. Có bốn giao diện: gốc, kẹo, biển, vũ trụ.
+Máy tính nhấp chuột, bấm Space hoặc mũi tên xuống để thả; đang kéo đá nặng thì bấm E cho nổ bằng thuốc nổ. Giữa các màn có cửa hàng bán thuốc nổ, nước tăng lực, cỏ bốn lá và nước bóng kim cương. Có bốn giao diện: gốc, kẹo, biển, vũ trụ.
 
-Một chỗ dễ giật mình: màn mở đầu có thể hiện chữ tiếng Trung. Nút màu vàng ở giữa là nút vào đào, mục tiêu màn một ghi 650 ngay trên đó. Điểm này mình chê, giao diện đáng ra nên đồng bộ.
+Màn mở đầu có tên Đào Vàng, dòng hướng dẫn cách kéo vàng, mục tiêu màn một 650 và ô kỷ lục. Đọc xong thì bấm nút Bắt đầu đào ở giữa. Vướng đá to mà đang tiếc giờ thì nút thuốc nổ ở góc phải cũng làm được việc của phím E.
 
 ### Xếp gạch: bóng mờ chỉ chỗ rơi, giữ mặt cho phẳng
 

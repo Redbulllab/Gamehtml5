@@ -50,7 +50,7 @@ Mốc để bắt đầu là khoảng hai phần ba thanh lực, chính game g�
 
 Có ba món hỗ trợ. Tất gió dùng cho một cú ném để chống gió, nên để dành cho màn gió mạnh. Cá Thiếc tăng cường cú ném, còn Nghỉ sữa hồi máu một lần.
 
-Chỗ hơi buồn cười: nút ném bản tiếng Việt ghi là "Giữ để nói". Đó là lỗi dịch, cứ giữ nút đó để ném.
+Nút ném ghi là Giữ để ném: nhấn giữ cho lực tăng rồi thả ra. Nhìn nhãn gió trước khi nhấn, vì lúc đang đè thì mắt anh em còn bận canh thanh lực.
 
 ### Canh chỗ đứng trong hầm ngục
 

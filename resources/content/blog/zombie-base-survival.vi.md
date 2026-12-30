@@ -56,9 +56,9 @@ Tiền rơi ra từ xác zombie, bước lên bệ để mua: hai vị trí thá
 
 Sau tháp đầu, theo mình nên nhìn loại địch. Walker đi đều thì tháp lo được, Runner nhanh nhưng yếu nên anh em tự đón, Brute chậm mà trâu thì lướt tránh cho tháp gặm dần. Nhặt tiền giữa các đợt, đừng cúi nhặt lúc đang bị dồn.
 
-Chỗ mình chê là chữ tiếng Việt tự dịch, nút Dash ghi thành dấu gạch ngang, người mới dễ không hiểu nút đó làm gì. Cứ nhớ nút góc dưới phải là nút lướt, còn hồi chiêu xong mới bấm lại được.
+Nút Lướt nằm ở góc dưới bên phải, bấm xong phải chờ hồi chiêu mới dùng lại được. Anh em đừng tiêu nó lúc đường còn thoáng, để dành cho lúc bị Brute áp sát hay cả đám dồn tới.
 
-![Cơn sốt Zombie đợt 1 trên Highway 07, có 60 đô tiền mặt và bệ tháp hai bên](/images/blog/giu-can-cu-highway-07-be-thap.webp)
+![Cơn sốt Zombie đợt 1 trên Highway 07, có 60 đô, bệ tháp hai bên và nút Lướt góc phải](/images/blog/giu-can-cu-highway-07-be-thap.webp)
 
 *Hai bệ tháp nằm sát mép, mình khuyên anh em mua cái rẻ trước rồi mới tính tới súng.*
 

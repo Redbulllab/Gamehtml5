@@ -68,7 +68,7 @@ Mười màn từ Sunset Run đến Highway Zero nhanh dần và dồn nhiều v
 
 ### Drive Mad và Battle Cars: chậm mà chắc, hoặc đâm cho đã
 
-[Lái xe vượt dốc](game:drive-mad) nhìn ngang, không đua với ai ngoài trọng lực. Mũi tên phải, lên hoặc Space để ga, mũi tên xuống để phanh, lên xuống nghiêng xe khi đang bay. Mười màn, hỏng cú đáp thì chạy lại. Cách giữ xe khỏi lật mình viết riêng ở bài [mẹo Drive Mad](post:game-drive-mad-tips).
+[Lái xe vượt dốc](game:drive-mad) nhìn ngang, không đua với ai ngoài trọng lực. Mũi tên phải, lên hoặc Space để ga, mũi tên trái để phanh (xe chạm đất thì mũi tên xuống cũng phanh), lên xuống để nghiêng khi bay. Mười màn, hỏng cú đáp thì chạy lại. Cách chống lật mình viết ở bài [mẹo Drive Mad](post:game-drive-mad-tips).
 
 [Đấu trường xe chiến đấu](game:battle-cars-arena) không có đường đua. Anh em kéo chuột hoặc dùng WASD, mũi tên để lái, tháp pháo tự bắn, Space kích Nitro, E hoặc F phóng rocket. Hạ hết một đợt xe thì tới đợt sau, giữa chừng đổi phế liệu lấy giáp, súng đôi, cản cưa. Có thêm chế độ Mayhem khó hơn.
 

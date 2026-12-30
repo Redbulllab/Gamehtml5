@@ -41,7 +41,7 @@ Khác nhau ở cách lớn và cách chết: cá thì ăn con nhỏ và né con 
 
 Ở màn đầu, thanh tiến hóa ghi 5 trên 35 điểm kinh nghiệm, ba chấm máu, đàn mồi li ti khắp nơi, một vật phẩm hình tia chớp và nút lướt ở góc dưới phải. Nhìn thoáng là biết nên đi đâu, rất ít chữ phải đọc.
 
-Vài màn kết bằng trùm như Amber Maw hay The Leviathan. Đây là trò mình thấy giống tinh thần cá lớn nuốt cá bé nhất: cấp mới làm anh em đổi cách nhìn cả bàn chơi. Điểm trừ là tên màn và gợi ý nửa Việt nửa Anh, tiêu đề tiếng Việt còn bị cắt chữ ở khung đầu.
+Vài màn kết bằng trùm như Amber Maw hay The Leviathan. Đây là trò mình thấy giống tinh thần cá lớn nuốt cá bé nhất: cấp mới làm anh em đổi cách nhìn cả bàn chơi. Điểm trừ là tên màn và gợi ý nửa Việt nửa Anh, ai không đọc được tiếng Anh sẽ lướt qua mất vài mẹo.
 
 ### Rắn neon: càng dài càng khó xoay
 

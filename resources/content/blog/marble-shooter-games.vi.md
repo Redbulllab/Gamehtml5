@@ -137,7 +137,7 @@ Mỗi màn đặt một mục tiêu số bong bóng phải nổ, ví dụ màn F
 
 Điều khiển: kéo để ngắm, thả để bắn, nút Đổi để hoán đổi bong bóng. Bàn phím: mũi tên để ngắm, Space để bắn, X để đổi.
 
-Mẹo: luôn bắn cụm thấp nhất trước, vì nó gần thoát nhất, và đừng chỉ dọn những cụm dễ.
+Mẹo: luôn bắn cụm cao nhất trước, vì nó gần thoát nhất, và đừng chỉ dọn những cụm dễ.
 
 ## Mẹo chung cho mọi game bắn bi màu
 

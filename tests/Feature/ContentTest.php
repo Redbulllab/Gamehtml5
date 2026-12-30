@@ -184,6 +184,18 @@ class ContentTest extends TestCase
         $this->assertStringContainsString('<loc>'.url('/vi/blog/chi-tieng-viet').'</loc>', $this->get('/sitemap.xml')->assertOk()->getContent());
     }
 
+    public function test_name_fix_migration_renames_only_the_wrong_name(): void
+    {
+        $wrong = $this->game(['slug' => 'pool-2pg', 'name' => ['vi' => 'Bể bơi 2pg', 'en' => 'Pool 2pg']]);
+        $edited = $this->game(['slug' => 'sky-runner', 'name' => ['vi' => 'Tên admin đã đặt', 'en' => 'Sky Runner']]);
+
+        (require database_path('migrations/2026_12_30_000003_fix_wrong_game_descriptions.php'))->up();
+
+        $this->assertSame('Bi-a 2 người', $wrong->fresh()->getTranslation('name', 'vi'));
+        $this->assertStringContainsString('Bi-a 2 người', $wrong->fresh()->search_text);
+        $this->assertSame('Tên admin đã đặt', $edited->fresh()->getTranslation('name', 'vi'));
+    }
+
     public function test_game_page_links_related_posts(): void
     {
         $game = $this->game(['slug' => 'co-vua']);

@@ -176,7 +176,7 @@ Mẹo: đếm nhịp thành tiếng trước lệnh đầu tiên, để hai tay 
 - Chơi trên điện thoại cầm dọc: Stick Soccer Duel.
 - Không muốn đối đầu ai, chỉ muốn luyện phản xạ theo nhịp: Pro Soccer Striker.
 
-Lưu ý: cả năm game đều đá với máy hoặc chơi một mình, không có chế độ hai người cùng máy. Nếu bạn muốn đấu với người ngồi cạnh, bài [7 game 2 người chơi trên máy tính](post:two-player-games) có những game như Ping Pong 2pg cho hai người chung bàn phím. Còn muốn thử các thể loại khác, xem bài [20 game online chơi trên trình duyệt không cần tải](post:free-browser-games), hoặc vào mục [game thể thao](category:sports) để xem đủ các game thể thao trên site.
+Lưu ý: cả năm game đều đá với máy hoặc chơi một mình, không có chế độ hai người cùng máy. Nếu bạn muốn đấu với người ngồi cạnh, bài [7 game 2 người chơi trên máy tính](post:two-player-games) có những game như Bóng bàn 2 người cho hai người chung bàn phím. Còn muốn thử các thể loại khác, xem bài [20 game online chơi trên trình duyệt không cần tải](post:free-browser-games), hoặc vào mục [game thể thao](category:sports) để xem đủ các game thể thao trên site.
 
 ## Câu hỏi thường gặp
 

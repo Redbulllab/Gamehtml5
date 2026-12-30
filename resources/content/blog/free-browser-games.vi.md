@@ -239,7 +239,7 @@ Bản này có 10 màn với mục tiêu số hàng cần xóa, từ First Bloom
 
 [Gold Miner Classic](game:gold-miner) là trò đào vàng quen thuộc. Chiếc móc đung đưa trên màn hình, bạn chọn lúc thả. Vật nặng kéo lên lâu, ăn vào thời gian đếm ngược. Mỗi màn có mức tiền phải đạt: 650, rồi 1.450, 2.450, 3.700, 5.200 và tiếp tục tăng. Dưới đất có vàng to, vừa, nhỏ, kim cương, túi tiền bí ẩn và đá to, đá nhỏ. Đá nặng mà rẻ, nhưng khi đang kéo đá lên thì bấm E để dùng thuốc nổ phá nó.
 
-Giữa các màn có cửa hàng bán thêm thuốc nổ, thuốc tăng lực giúp kéo nhanh hơn ở màn sau, cỏ bốn lá tăng may mắn cho túi bí ẩn và nước đánh bóng làm kim cương đắt hơn. Game có bốn giao diện: nguyên bản, kẹo, biển và vũ trụ. Mẹo: lấy vàng to trước khi còn nhiều thời gian, đừng phí giờ vào đá to nếu không có thuốc nổ, và mua thuốc tăng lực khi màn sau nhìn thấy toàn đồ nặng.
+Giữa các màn có cửa hàng bán thêm thuốc nổ, nước tăng lực giúp kéo nhanh hơn ở màn sau, cỏ bốn lá tăng may mắn cho túi bí ẩn và nước đánh bóng làm kim cương đắt hơn. Game có bốn giao diện: nguyên bản, kẹo, biển và vũ trụ. Mẹo: lấy vàng to trước khi còn nhiều thời gian, đừng phí giờ vào đá to nếu không có thuốc nổ, và mua nước tăng lực khi màn sau nhìn thấy toàn đồ nặng.
 
 ### Game cốt truyện
 

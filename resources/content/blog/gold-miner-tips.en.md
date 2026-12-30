@@ -1,16 +1,16 @@
 ---
 slug: gold-miner-game-tips
 title: Gold miner game tips: clear every level, use dynamite and shop smart
-description: Gold miner game tips for Gold Miner Classic: which nuggets to grab first, when to use dynamite, what to buy in the shop, and a translation of the Chinese on-screen text.
+description: Gold miner game tips for Gold Miner Classic: which nuggets to grab first, when to use dynamite, what to buy in the shop, and the money goal you need for each level.
 date: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-30
 cover: gold-miner
 games: gold-miner, dig-deeper, kitty-fishing-bay, barehand-fish-catch
 categories: casual
 ---
 The gold miner game tips that matter most are simple: grab the big nuggets while you still have plenty of time, leave big rocks alone unless you have dynamite to blow them up, and keep enough money to clear the next level's goal before you spend anything in the shop. In [Gold Miner Classic](game:gold-miner) on Gamehot each level lasts 60 seconds and heavy items reel in slowly, so every throw of the claw is a trade between money and time.
 
-Three more are worth knowing from the start. Press E (or the dynamite button in the bottom right) when you hook a big rock by mistake. Buy the strength potion when the next level is full of heavy items. And don't fire the claw when it's pointing at empty ground. Below I go through each tip in detail, with the money goal for each level, the shop prices and a translation table, because the whole interface is in Chinese in both the English and Vietnamese versions of the site.
+Three more are worth knowing from the start. Press E (or the dynamite button in the bottom right) when you hook a big rock by mistake. Buy the strength drink when the next level is full of heavy items. And don't fire the claw when it's pointing at empty ground. Below I go through each tip in detail, with the money goal for each level, the shop prices and a quick read of what is on screen.
 
 {{games:gold-miner,dig-deeper,kitty-fishing-bay,barehand-fish-catch}}
 
@@ -22,37 +22,19 @@ Underground you'll find big, medium and small gold nuggets, diamonds, money sack
 
 Each level has a money goal, and you have to reach it before time runs out to move on. After a level, a shop opens where you can buy help for the next one.
 
-![Gold Miner Classic start panel in Chinese: a level 1 goal of $650 and the start mining button](/storage/blog/gold-miner-tips/gold-miner-classic-chinese-start-panel.jpg)
+![Gold Miner start panel: level 1 goal of $650, best score of $0 and the Start mining button](/images/blog/gold-miner-start-en.webp)
 
-### What the Chinese text means
+### Reading the screen
 
-Everything in the game is written in simplified Chinese. These are the words you'll run into:
-
-| On screen | Meaning |
-|---|---|
-| 黄金矿工 | Gold Miner (the title) |
-| 开始挖矿 | Start mining (the start button) |
-| 第1关目标 | Level 1 goal |
-| 历史最高 | Best ever |
-| 资金 | Money |
-| 目标 | Goal |
-| 关卡 | Level |
-| 炸药 (1) [E] | Dynamite, 1 left, key E |
-| 音效 | Sound |
-| 第1关过关! | Level 1 cleared! |
-| 当前资金 / 下一关目标 | Current money / Next level's goal |
-| 进入第2关 | Go to level 2 |
-| 已购买 | Bought |
-
-The line of instructions on the start panel says, roughly: aim the swinging claw and click the screen or press Space to grab big gold and diamonds; when you catch a big rock, press E or the dynamite button in the bottom right corner to blow it up.
+The start panel sums up the game: time the swinging claw, tap or press Space to haul up gold and diamonds, and press E or the dynamite button if you get stuck on a big rock. During a level the top left shows Money, Goal and Level, and the clock sits in the top right.
 
 ## Controls
 
 | Action | Computer | Phone |
 |---|---|---|
 | Fire the claw | Click, Space or Down arrow | Tap the screen |
-| Use dynamite | E, or click the 炸药 button | Tap the 炸药 button |
-| Sound on or off | 音效 button, bottom left | Same |
+| Use dynamite | E, or click the Dynamite button | Tap the Dynamite button |
+| Sound on or off | Sound button, bottom left | Same |
 | Buy an item | Click its tile in the shop | Tap its tile |
 
 There's really only one button, so it plays fine one-handed. On a computer I found Space easier to time than a mouse click, since you don't have to think about where the pointer is.
@@ -69,7 +51,7 @@ According to the game's description, the goals climb like this and keep rising a
 | 4 | $3,700 |
 | 5 | $5,200 |
 
-One thing I noticed while playing: your money doesn't reset between levels. I finished level 1 with $1,974, bought one stick of dynamite for $180, and started level 2 with $1,794 in the 资金 box against a goal of $1,450. So the goal is measured against the total you're holding, and whatever you spend in the shop comes off that total.
+One thing I noticed while playing: your money doesn't reset between levels. I finished level 1 with $1,974, bought one stick of dynamite for $180, and started level 2 with $1,794 in the Money box against a goal of $1,450. So the goal is measured against the total you're holding, and whatever you spend in the shop comes off that total.
 
 That leads to the most important money tip: the more you bank early, the easier the later levels get. Overspend in the shop, though, and you can drop yourself below the next goal.
 
@@ -85,7 +67,7 @@ The gap between $1,149 and $2,586 came down to picking big nuggets and not hooki
 
 ## What everything is worth
 
-![Gold miner game tips: a nugget reeled in for +$500 early in level 1 with 57 seconds left](/storage/blog/gold-miner-tips/gold-miner-classic-nugget-plus-500.jpg)
+![Gold miner game tips: a small nugget reeled in for +$100 in level 1](/images/blog/gold-miner-gain-en.webp)
 
 - Big gold nugget: the best of the gold, but heavy and slow. Grabbing one flashed +$500 in my game.
 - Medium nugget: faster to reel. I saw +$250.
@@ -126,15 +108,15 @@ Since money carries over, keep grabbing until the clock runs out even after you 
 
 You start level 1 with one stick of dynamite, and the number in brackets on the button shows how many you have left.
 
-![The claw hooks a big rock while the red dynamite button lights up in the bottom right](/storage/blog/gold-miner-tips/gold-miner-classic-claw-hooks-big-rock.jpg)
+![The claw hooks a big rock while the red dynamite button lights up in the bottom right](/images/blog/gold-miner-rock-en.webp)
 
 How to use it:
 
 1. Fire the claw as normal.
-2. When it hooks a big rock and starts that slow crawl back up, press E or click 炸药 in the bottom right.
+2. When it hooks a big rock and starts that slow crawl back up, press E or click Dynamite in the bottom right.
 3. The rock blows apart on the claw, the claw comes back empty, and you can fire again straight away.
 
-![Pressing E blows up the hooked rock in Gold Miner Classic](/storage/blog/gold-miner-tips/gold-miner-classic-dynamite-blast.jpg)
+![Pressing E blows up the hooked rock in Gold Miner Classic](/images/blog/gold-miner-blast-en.webp)
 
 The dynamite button lights up red while the claw is underground and goes dim while it swings at the surface. It also lights up while you're reeling in gold, so don't hit E out of habit every time the claw goes out.
 
@@ -151,28 +133,28 @@ Times to hold off:
 
 ## The shop between levels
 
-After each level, the 第1关过关! panel offers four items:
+After each level, the Level 1 cleared! panel offers four items:
 
 | Item | What it does (translated from the game) | Price in my game |
 |---|---|---|
-| 炸药 +1 (Dynamite +1) | One more stick to blow up a hooked rock with a single key and save time | $180 |
-| 大力药水 (Strength potion) | Heavy items reel in twice as fast on the next level | $240 |
-| 幸运草 (Lucky clover) | Mystery sacks always give big money or dynamite | $150 |
-| 钻石抛光剂 (Diamond polish) | All diamonds on the next level are worth $900 | $320 |
+| Dynamite +1 | One more stick to blow up a hooked rock with a single key and save time | $180 |
+| Strength drink | Heavy items reel in twice as fast on the next level | $240 |
+| Lucky clover | Mystery bags always give big money or dynamite | $150 |
+| Diamond polish | All diamonds on the next level are worth $900 | $320 |
 
-![The shop after level 1: dynamite $180, strength potion $240, lucky clover $150 and diamond polish $320](/storage/blog/gold-miner-tips/gold-miner-classic-shop-after-level-1.jpg)
+![The shop after level 1: dynamite $180, strength drink $240, lucky clover $150 and diamond polish $320](/images/blog/gold-miner-shop-en.webp)
 
-Click a tile to buy it. The tile switches to 已购买 (bought) and the price comes off your money straight away. Then press 进入第2关 to start the next level.
+Click a tile to buy it. The tile switches to Bought and the price comes off your money straight away. Then press Level 2 to start the next level.
 
 What to buy when:
 
-- Strength potion: the game's own advice is to buy it when the next level is crowded with heavy items. If you've played that level before and remember it full of big gold and rocks, get it.
+- Strength drink: the game's own advice is to buy it when the next level is crowded with heavy items. If you've played that level before and remember it full of big gold and rocks, get it.
 - Dynamite: buy it when you're out or down to one. It's cheap and saves a lot of seconds.
 - Lucky clover: worth it once money sacks start showing up, which for me was level 2.
 - Diamond polish: the most expensive item, and only worth it when the level has several easy diamonds.
 - Always compare current money with the next goal, which are shown right under the panel title. Don't buy so much that you fall well short of the goal.
 
-![Level 2 of Gold Miner Classic with money sacks and a diamond, goal $1,450](/storage/blog/gold-miner-tips/gold-miner-classic-level-2-sacks-diamond.jpg)
+![Level 2 of Gold Miner Classic with money sacks and a diamond, goal $1,450](/images/blog/gold-miner-level2-en.webp)
 
 The game's description also mentions four looks: original, candy, sea and space. Both levels I played used the original look, with the backhoe on grass above brown earth.
 
@@ -199,15 +181,15 @@ All four games here are in the [casual games](category:casual) section. For othe
 
 ### How do you use dynamite in Gold Miner?
 
-While the claw is reeling in a big rock, press E or the 炸药 button in the bottom right. The rock explodes and the claw returns empty. You start with one stick and can buy more in the shop for $180.
+While the claw is reeling in a big rock, press E or the Dynamite button in the bottom right. The rock explodes and the claw returns empty. You start with one stick and can buy more in the shop for $180.
 
 ### Can I play Gold Miner on a computer?
 
 Yes. Gold Miner Classic runs in a desktop browser. Fire the claw with a click, Space or the Down arrow. On a phone, tap the screen.
 
-### Why is Gold Miner Classic in Chinese?
+### What happens if time runs out?
 
-Its interface is in Chinese on both the English and Vietnamese versions of the site. The translation table near the top of this guide covers every word you need, and since there's only one main button you can play without reading anything.
+A "Time is up!" panel shows the goal you needed and your run score, with a Play again button to start a new run.
 
 ### How long is each level?
 
@@ -215,7 +197,7 @@ Its interface is in Chinese on both the English and Vietnamese versions of the s
 
 ### What should I buy first in the shop?
 
-If the next level has lots of big rocks, get dynamite ($180) or the strength potion ($240). Once money sacks appear, the lucky clover ($150) is worth it. Always stay above the next level's goal.
+If the next level has lots of big rocks, get dynamite ($180) or the strength drink ($240). Once money sacks appear, the lucky clover ($150) is worth it. Always stay above the next level's goal.
 
 ### Do I need an account?
 

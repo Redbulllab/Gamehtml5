@@ -113,7 +113,7 @@ Mẹo:
 
 [Three Kingdoms Commander](game:three-kingdoms-cmd) là game chiến thuật thời gian thực theo làn. Hai cổng thành đối diện nhau qua ba làn đường. Bạn thắng khi phá được cổng địch trước khi cổng mình đổ.
 
-Mỗi lần đưa quân, bạn chọn làn rồi chọn thẻ quân. Bản tiếng Việt dịch ba nút làn là Trái, Trung tâm và "Đúng" (thật ra là Right, tức làn phải). Việc đưa quân tốn lệnh, hiện bằng bộ đếm trên 10 (bản tiếng Việt dịch nhầm thành "Đơn đặt hàng"), nên không thể thả quân vô tội vạ.
+Mỗi lần đưa quân, bạn chọn làn rồi chọn thẻ quân. Trên bản tiếng Việt, ba nút làn ghi là Trái, Trung tâm và Phải. Việc đưa quân tốn lệnh, hiện bằng bộ đếm trên 10 (bản tiếng Việt dịch nhầm thành "Đơn đặt hàng"), nên không thể thả quân vô tội vạ.
 
 Ba thẻ quân khắc nhau theo vòng tròn, và thẻ ghi luôn quân nào khắc quân nào:
 

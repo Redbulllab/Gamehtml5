@@ -46,7 +46,7 @@ Luật điểm của [trò ném rổ canh lực này](game:hoop-dunk-master) đ�
 
 Cái khó nằm ở chỗ rổ đổi độ cao và khoảng cách, vị trí mục tiêu cũng đổi giữa các lượt. Nhịp tay học ở màn trước không dùng y nguyên được. Lượt đầu của mỗi màn theo mình nên coi như lượt nghe nhịp: nhìn thanh chạy hết một vòng rồi mới thả.
 
-Trên trang, game mang tên Bậc thầy nhảy cầu, dịch lạc hẳn sang bơi lội. Vào trong thì vẫn là bóng rổ, anh em đừng tưởng bấm nhầm. Phần khen là một phím làm hết, phần chê là chơi lâu dễ thấy đều đều.
+Trên trang, game mang tên Bậc thầy úp rổ, anh em tìm tên đó là ra. Phần khen là một phím làm hết, phần chê là chơi lâu dễ thấy đều đều.
 
 ### Ném dao điên cuồng: chờ khoảng trống tới đáy
 

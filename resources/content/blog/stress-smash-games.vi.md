@@ -200,7 +200,7 @@ Có 10 màn, từ First Dip, Soap Suds tới Lemon Splash, Mint Foam, Lilac Tide
 
 Mẹo:
 
-- Bắn cụm thấp nhất trước, vì nó gần thoát nhất.
+- Bắn cụm cao nhất trước, vì nó gần thoát nhất.
 - Dùng Swap khi quả kế tiếp hợp với một cụm khác hơn.
 
 Trong nhóm 2, đây là game duy nhất có chút áp lực, vì sóng bong bóng cứ trôi lên.

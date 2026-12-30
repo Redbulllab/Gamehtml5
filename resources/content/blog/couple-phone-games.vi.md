@@ -42,7 +42,7 @@ Cách chia lượt quyết định buổi chơi có vui không. Lật thẻ cho 
 
 ### Lật thẻ nhớ: nhường hay không nhường
 
-[Thẻ nhớ hai người](game:memory-cards-2pg) là lựa chọn mở màn an toàn nhất. Vào màn đầu chọn chế độ Hai người chơi. Mỗi lượt lật hai lá, trùng nhau thì giữ lượt, trật thì úp lại và tới người kia. Điểm hai bên hiện cạnh nhau phía trên, khỏi cãi ai đang dẫn.
+[Lật thẻ nhớ 2 người](game:memory-cards-2pg) là lựa chọn mở màn an toàn nhất. Vào màn đầu chọn chế độ Hai người chơi. Mỗi lượt lật hai lá, trùng nhau thì giữ lượt, trật thì úp lại và tới người kia. Điểm hai bên hiện cạnh nhau phía trên, khỏi cãi ai đang dẫn.
 
 Màn First Light có năm cặp. Đi tiếp sẽ qua Glass Garden, Tidal Vault, Rose Quarry cho tới Crown Chamber với bàn lớn hơn hẳn, tổng cộng mười màn. Đầu màn các lá lộ ra một lúc rồi mới úp, càng về sau thời gian xem càng ngắn.
 
@@ -64,7 +64,7 @@ Chơi bằng cách chạm hoặc vuốt. Sau mỗi phát game nhắc chuyền m�
 
 ### Bi-a và cá ngựa: chậm mà dễ nói chuyện
 
-[Bi-a hai người](game:pool-2pg) mang cái tên dịch rất buồn cười là Bể bơi, nhưng vào trong là bàn sáu lỗ đàng hoàng. Chọn 2 người chơi, thay nhau đánh trên một máy. Trên điện thoại, chạm rồi kéo lùi để ngắm và lấy lực, nhấc tay là đánh.
+[Bi-a 2 người](game:pool-2pg) đánh trên bàn sáu lỗ, mỗi người một lượt nên có thời gian vừa đánh vừa tán chuyện. Chọn 2 người chơi, thay nhau đánh trên một máy. Trên điện thoại, chạm rồi kéo lùi để ngắm và lấy lực, nhấc tay là đánh.
 
 Màn mở đầu chỉ ba bi nên người chưa từng cầm cơ cũng theo được. Mỗi màn giới hạn số cú đánh, từ tám lên mười bốn ở các bàn đông hơn. Bàn nằm ngang, anh em xoay máy cho rộng.
 
@@ -78,7 +78,7 @@ Chế độ Cổ điển đưa đủ bốn quân về tâm. Chế độ Nhanh ch
 
 ### Bóng bàn: hai tay cùng lúc, nên thử trước
 
-[Ping Pong 2pg](game:ping-pong-2pg) có hai vợt ở hai đầu bàn, đưa bóng qua mặt đối phương là ghi điểm. Chế độ cần chọn là 2P cục bộ. Giới thiệu game nói rõ kiểu này là chung một bàn phím: một người W và S, người kia phím mũi tên.
+[Bóng bàn 2 người](game:ping-pong-2pg) có hai vợt ở hai đầu bàn, đưa bóng qua mặt đối phương là ghi điểm. Chế độ cần chọn là 2P cục bộ. Giới thiệu game nói rõ kiểu này là chung một bàn phím: một người W và S, người kia phím mũi tên.
 
 Trên cảm ứng, hướng dẫn chỉ bảo kéo ngón tay cạnh vợt để di chuyển. Mình không dám hứa hai ngón của hai người được nhận mượt cùng lúc trên mọi điện thoại. Anh em thử một ván trước khi hào hứng rủ, hoặc mở trên máy tính xách tay cho chắc.
 

@@ -59,9 +59,9 @@ Mình khen trò này vì mỗi màn là một chuyện trọn vẹn, xong màn t
 
 [Đào vàng cổ điển](game:gold-miner) chỉ cần một cú bấm, phím Space hoặc mũi tên xuống để thả móc đang đung đưa. Mỗi màn có mục tiêu tiền phải đạt trước khi hết giờ: 650, rồi 1.450, 2.450, 3.700, 5.200 và tiếp tục tăng. Đang kéo đá nặng thì bấm E để nổ.
 
-Giữa các màn có cửa hàng mua thêm thuốc nổ, nước tăng lực kéo nhanh, cỏ may mắn cho túi bí ẩn và đồ đánh bóng kim cương. Tiền này là tiền kiếm trong game. Vàng to kéo chậm, đá to kéo còn chậm hơn mà chẳng đáng bao nhiêu.
+Giữa các màn có cửa hàng mua thêm thuốc nổ, nước tăng lực kéo nhanh, cỏ may mắn cho túi bí ẩn và nước bóng kim cương. Tiền này là tiền kiếm trong game. Vàng to kéo chậm, đá to kéo còn chậm hơn mà chẳng đáng bao nhiêu.
 
-Một chỗ dễ làm anh em khựng: hộp mở đầu có thể hiện chữ Trung, gồm tên game, mục tiêu 650 và một nút vàng ở giữa. Cứ bấm nút vàng đó là vào. Cách chơi không cần đọc nhiều chữ, nhưng ai thích giao diện tiếng Việt sẽ thấy đây là điểm trừ.
+Hộp mở đầu ghi tên Đào Vàng, cách chơi, mục tiêu màn một 650 và ô kỷ lục. Bấm nút Bắt đầu đào là vào. Phím Space kéo móc, phím E cho nổ, nên trên Chromebook anh em để hai tay sẵn trên bàn phím là đủ, khỏi cần rê chuột.
 
 ### Rắn neon: lái bằng chuột, né rắn khác
 

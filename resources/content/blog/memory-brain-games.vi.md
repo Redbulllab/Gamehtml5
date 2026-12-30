@@ -17,7 +17,7 @@ Dưới đây là 8 game chia theo việc phải làm: nhớ vị trí, suy lu�
 | Game | Hợp với ai | Điều khiển | Chơi |
 |---|---|---|---|
 | [Memory Journey Match](game:memory-journey-card) | Lật cặp bưu thiếp thong thả | Chạm hai lá | [Chơi ngay](game:memory-journey-card) |
-| [Memory Cards 2pg](game:memory-cards-2pg) | Thi trí nhớ hai người | Chạm hai lá, thay lượt | [Chơi ngay](game:memory-cards-2pg) |
+| [Lật thẻ nhớ 2 người](game:memory-cards-2pg) | Thi trí nhớ hai người | Chạm hai lá, thay lượt | [Chơi ngay](game:memory-cards-2pg) |
 | [Hide Ball Brain Teaser](game:hide-ball-brain-teaser) | Dõi theo vật đang xáo | Chạm hoặc phím 1 đến 5 | [Chơi ngay](game:hide-ball-brain-teaser) |
 | [Classic Sudoku Pro](game:classic-sudoku-pro) | Suy luận thuần | Chạm ô rồi chọn số | [Chơi ngay](game:classic-sudoku-pro) |
 | [Vita Mahjong Pairs](game:vita-mahjong-pairs) | Gỡ quân theo tầng | Chạm hai quân giống nhau | [Chơi ngay](game:vita-mahjong-pairs) |
@@ -37,9 +37,9 @@ Lật hai bưu thiếp mỗi lượt, giống nhau thì giữ lại. Sai thì ha
 
 Mẹo là nhìn mọi lá được lật, kể cả lá không liên quan. Nhớ bốn góc trước, rồi đến mép. Đừng đoán bừa để giữ chuỗi.
 
-### Memory Cards 2pg
+### Lật thẻ nhớ 2 người
 
-![Memory Cards 2pg, bảng thẻ úp với điểm của hai người chơi](https://games.gamehot.cc/play/thumbs/memory-cards-2pg.webp)
+![Lật thẻ nhớ 2 người, bảng thẻ úp với điểm của hai người chơi](https://games.gamehot.cc/play/thumbs/memory-cards-2pg.webp)
 
 Hai người chung một màn hình thay nhau lật, đúng cặp thì đi tiếp. Cũng có chế độ một mình chạy đua với đếm ngược. Mười màn, bắt đầu 5 cặp rồi rộng ra, thời gian xem trước ngắn dần. Lúc xem trước chỉ cần nhớ vài vị trí, đừng tham cả bàn. Bài người kia lật cũng là thông tin miễn phí.
 
@@ -95,7 +95,7 @@ Rảnh chừng vài phút thì chọn Hide Ball Brain Teaser hoặc một màn �
 
 Có cả buổi tối thì Classic Sudoku Pro và Vita Mahjong Pairs hợp hơn. Một đề sudoku khó đòi ngồi yên mà nghĩ, còn bàn mạt chược xếp tầng cần nhìn trước xem gỡ quân nào sẽ mở ra quân nào. Cả hai đều có nút Pause nên đang dở vẫn tạm dừng được.
 
-Muốn chơi có người thì bày Memory Cards 2pg ra giữa bàn. Luật đơn giản đến mức người không rành game cũng vào được ngay.
+Muốn chơi có người thì bày Lật thẻ nhớ 2 người ra giữa bàn. Luật đơn giản đến mức người không rành game cũng vào được ngay.
 
 ## Gỡ mấy chỗ hay kẹt
 
@@ -115,7 +115,7 @@ Cả kho nằm ở [chuyên mục giải đố](category:puzzle). Bài liên qua
 
 ### Mấy game này có tính giờ không?
 
-Tùy game. Memory Journey Match và Onet Fish cho chọn chế độ thong thả. Circle Word và chế độ Solo challenge của Memory Cards 2pg có đếm ngược.
+Tùy game. Memory Journey Match và Onet Fish cho chọn chế độ thong thả. Circle Word và chế độ Solo challenge của Lật thẻ nhớ 2 người có đếm ngược.
 
 ### Chơi trên điện thoại được không?
 
@@ -135,4 +135,4 @@ Cả hai đều có Hint. Sudoku có Undo và Notes, mạt chược có thêm Sh
 
 ### Game nào chơi được hai người?
 
-Memory Cards 2pg, hai người thay lượt trên cùng một màn hình.
+Lật thẻ nhớ 2 người, hai người thay lượt trên cùng một màn hình.

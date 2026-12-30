@@ -78,7 +78,7 @@ Máy tính ngắm bằng chuột hoặc hai phím trái phải, bắn bằng nh�
 
 [Bubble Bath Pop](game:bubble-bath-pop) không có trần bóng. Từng cụm bong bóng xà phòng nổi lên từ bồn tắm, mình phải bắn nổ trước khi chúng vượt vạch. Mỗi màn đặt chỉ tiêu số bóng, đợt sau dồn nhanh hơn đợt trước. Nói thật, đây không phải kiểu cổ điển.
 
-![Các cụm bong bóng xanh và hồng đang nổi lên trong màn First Dip](/images/blog/ban-bong-bon-tam-first-dip.webp)
+![Cụm bong bóng hồng nổi cao hơn cụm xanh trong màn First Dip, thanh Cần nổ ghi 0 trên 18](/images/blog/ban-bong-bon-tam-first-dip.webp)
 
 *Cụm nào lên cao nhất là cụm sắp thoát, anh em đừng mải bắn cụm dễ ở ngay cạnh nòng.*
 
@@ -104,7 +104,7 @@ Tắt tiếng bằng nút loa hoặc nút âm thanh trên màn chơi, riêng Pan
 
 ### Hay thua, mất tiến trình và quảng cáo
 
-Thua ở cùng một màn mấy lần thì đổi cách mở màn. Thay vì bắn cụm thấp nhất, thử đánh chỗ nối phía trên để cả mảng rơi. Hex Bubble Dragon và Bubble Bath Pop có chọn màn và chơi lại, nên thử cách mới không tốn gì.
+Thua ở cùng một màn mấy lần thì đổi cách mở màn. Ở trò bóng treo, thử đánh chỗ nối phía trên để cả mảng rơi; Bubble Bath Pop thì dọn cụm cao nhất trước. Hex Bubble Dragon và Bubble Bath Pop có chọn màn và chơi lại, nên thử cách mới không tốn gì.
 
 Bốn trò chơi được khi chưa đăng nhập, còn ai muốn XP với huy hiệu cộng dồn qua nhiều hôm thì đăng ký, không mất phí. Quảng cáo trên trang bật lên thì đóng đúng nút, chờ tắt hẳn rồi mới chạm vào bàn, kẻo cú chạm đó thành một phát bắn đi lạc.
 

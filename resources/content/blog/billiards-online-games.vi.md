@@ -12,7 +12,7 @@ Cả đám ngồi quán nước, một đứa bảo làm ván bida cho đỡ bu�
 
 Câu hỏi hay gặp nhất là nên chọn 2D hay 3D. Theo mình, chữ 3D trên tên không quyết định việc ngắm dễ hay khó. Thứ quyết định là góc nhìn trên màn hình, đường ngắm vẽ tới đâu và cách kéo lực. Bàn nhìn thẳng từ trên xuống cho anh em đọc góc rất rõ. Bàn nghiêng cho cảm giác đứng cạnh bàn thật hơn, đổi lại góc bị méo theo phối cảnh.
 
-Trả lời ngắn: mới chơi hoặc chơi hai người thì lấy bàn nhìn từ trên như Pool 2pg, thích có chuỗi màn thì Bida 3D chuyên nghiệp, thích không khí ván tám bi ăn xu thì Bi-a Phố Đêm.
+Trả lời ngắn: mới chơi hoặc chơi hai người thì lấy bàn nhìn từ trên như Bi-a 2 người, thích có chuỗi màn thì Bida 3D chuyên nghiệp, thích không khí ván tám bi ăn xu thì Bi-a Phố Đêm.
 
 ![Bàn Bida 3D chuyên nghiệp màn Opening Shot, bi vàng số 1, bi cái, cơ và đường chấm ngắm](/images/blog/bida-ban-3d-man-mo-dau.webp)
 
@@ -20,16 +20,16 @@ Trả lời ngắn: mới chơi hoặc chơi hai người thì lấy bàn nhìn 
 
 ## Tóm tắt nhanh bốn game bida không cần tải
 
-Bốn game đều mở trên trình duyệt, không cài gì. Bida 3D chuyên nghiệp có mười màn Tour và một chế độ 8 bi chơi một mình. Pool 2pg cho hai người chung màn hình. Bi-a Phố Đêm là ván 8 bi góp xu có bàn luyện tập. Cú đánh bi-a gồm mười bài tập cú khó.
+Bốn game đều mở trên trình duyệt, không cài gì. Bida 3D chuyên nghiệp có mười màn Tour và một chế độ 8 bi chơi một mình. Bi-a 2 người cho hai người chung màn hình. Bi-a Phố Đêm là ván 8 bi góp xu có bàn luyện tập. Cú đánh bi-a gồm mười bài tập cú khó.
 
-Một chỗ anh em dễ hụt: trang đang hiển thị Pool 2pg bằng cái tên tiếng Việt Bể bơi 2pg. Đó là dịch nhầm chữ pool, vào trong là bàn bida sáu lỗ hẳn hoi, không có hồ bơi nào cả.
+Một chỗ anh em đừng nhầm: Bi-a 2 người là bàn sáu lỗ với ít bi mỗi màn, không phải khung 15 bi. Muốn đánh đúng kiểu 8 bi thì chọn chế độ 8 bi của Bida 3D chuyên nghiệp hoặc vào Bi-a Phố Đêm.
 
 Riêng Bi-a Phố Đêm mình đẩy lên 12 tuổi vì có góp xu ăn quỹ, ba bàn còn lại hiền hơn. Mấy con số tuổi là mình tự cân, số phút chỉ ước chừng. Anh em hứng thể thao nói chung thì lướt thêm [game thể thao trên trình duyệt](category:sports).
 
 | Game | Tuổi gợi ý | Hợp gu | Mỗi ván (ước chừng) | Thiết bị và cách bấm | Tắt tiếng, tạm dừng |
 |---|---|---|---|---|---|
 | Bida 3D chuyên nghiệp | Từ 8 | Qua màn, cú bật cạnh | 2 đến 8 phút | Chuột hoặc chạm, kéo thanh lực | Nút loa, nút dừng góc trên |
-| Pool 2pg | Từ 8 | Hai người một máy | 3 đến 8 phút | Kéo lùi rồi thả; phím mũi tên | Nút loa, P hoặc Esc |
+| Bi-a 2 người | Từ 8 | Hai người một máy | 3 đến 8 phút | Kéo lùi rồi thả; phím mũi tên | Nút loa, P hoặc Esc |
 | Bi-a Phố Đêm | Từ 12, phụ huynh xem trước | Ván 8 bi ăn xu | 5 đến 10 phút | Chạm xoay cơ; phím trên máy tính | Bánh răng ở menu, Esc dừng |
 | Cú đánh bi-a | Từ 8 | Luyện cú khó | 1 đến 4 phút mỗi bài | Kéo ngắm, thanh lực, có phím | Nhãn âm thanh, Esc dừng |
 
@@ -47,17 +47,17 @@ Khen: điểm, số cú và bi trên bàn đều hiện rõ, không phải đoá
 
 Chê: ai chờ góc máy sà xuống ngang đầu cơ thì sẽ hụt, vì hình mình xem là nhìn từ trên. Số cú ít cũng làm người mới ức nếu bắn hú họa.
 
-### Pool 2pg: bida 2 người trên một màn hình
+### Bi-a 2 người: chung một màn hình
 
 Đây là lựa chọn bida 2 người gọn nhất trong nhóm. Màn đầu chọn 2 players hoặc Solo, hai người thay lượt trên cùng một máy, điểm mỗi người hiện phía trên. Mỗi màn có giới hạn cú đánh từ tám tới mười bốn, rơi bi cái xuống lỗ là lỗi phải tránh.
 
-Mười màn của [Pool 2pg](game:pool-2pg) bắt đầu từ Opening Rack ba bi rồi tăng bi và thế chật dần: Cross Table, The Split, Corner Office, Traffic Jam, House Final. Màu nỉ đổi theo màn, có menu chọn màn để nhảy thẳng.
+Mười màn của [Bi-a 2 người](game:pool-2pg) bắt đầu từ Opening Rack ba bi rồi tăng bi và thế chật dần: Cross Table, The Split, Corner Office, Traffic Jam, House Final. Màu nỉ đổi theo màn, có menu chọn màn để nhảy thẳng.
 
 Bàn trong ảnh là bàn phẳng nhìn từ trên, sáu lỗ tròn, đường ngắm đứt nét kèm vòng báo điểm chạm và vạch chỉ hướng bi mục tiêu. Theo mình đây là kiểu dễ học góc nhất vì mắt không phải bù phối cảnh.
 
 Máy tính di chuột ngắm, kéo lùi lấy lực. Điện thoại chạm kéo lùi rồi nhấc tay, kéo càng xa đánh càng mạnh.
 
-![Pool 2pg màn Opening Rack nhìn từ trên, ba bi số 1, 2, 3, đường ngắm đứt nét và điểm hai người](/images/blog/bida-ban-hai-nguoi-nhin-tu-tren.webp)
+![Bi-a 2 người màn Opening Rack nhìn từ trên, ba bi số 1, 2, 3, đường ngắm đứt nét và điểm hai người](/images/blog/bida-ban-hai-nguoi-nhin-tu-tren.webp)
 
 *Lượt đang của người chơi 2, anh em nhìn vạch sau bi số 1 để biết nó sẽ chạy hướng nào.*
 
@@ -99,7 +99,7 @@ Ai quen bàn thật sẽ thấy vật lý game gọn hơn ngoài đời. Theo m�
 
 ### Bàn bé trên điện thoại và máy cũ bị giật
 
-Bàn nhìn từ trên theo mình thường nhẹ cho máy hơn cảnh dựng sâu, nên máy cũ cứ thử Pool 2pg trước. Mạng chậm thì đợi tải trọn rồi mới bấm. Chơi một tay được vì chỉ kéo và thả, nhưng kéo lực chính xác thì đặt máy lên bàn vẫn hơn.
+Bàn nhìn từ trên theo mình thường nhẹ cho máy hơn cảnh dựng sâu, nên máy cũ cứ thử Bi-a 2 người trước. Mạng chậm thì đợi tải trọn rồi mới bấm. Chơi một tay được vì chỉ kéo và thả, nhưng kéo lực chính xác thì đặt máy lên bàn vẫn hơn.
 
 Màn hình dọc làm bàn ngang bị thu nhỏ, bi bé như hạt đậu. Anh em xoay ngang điện thoại rồi phóng toàn màn hình nếu game cho. Ngón tay che bi thì kéo từ xa bi cái, ở những game cho kéo trên mặt bàn.
 
@@ -139,7 +139,7 @@ Lỗi dễ mắc là thấy bi nào dễ thì đánh trước, để lại bi kh
 
 ## Câu hỏi thường gặp về game bida online miễn phí
 
-Anh em hay hỏi chuyện 2D khác 3D ra sao, chơi hai người được không, xu có phải tiền thật không và có cần tải app. Gọn lại: khác chủ yếu ở góc nhìn, Pool 2pg chơi hai người chung máy, xu là xu trong game, và cứ mở trình duyệt là chơi.
+Anh em hay hỏi chuyện 2D khác 3D ra sao, chơi hai người được không, xu có phải tiền thật không và có cần tải app. Gọn lại: khác chủ yếu ở góc nhìn, Bi-a 2 người chơi hai người chung máy, xu là xu trong game, và cứ mở trình duyệt là chơi.
 
 ### Bida 2D hay 3D dễ chơi hơn?
 
@@ -147,7 +147,7 @@ Theo mình bàn nhìn thẳng từ trên dễ hơn cho người mới, vì góc 
 
 ### Có game bida 2 người chơi chung điện thoại không?
 
-Có, Pool 2pg cho chọn 2 players ngay màn mở đầu, hai người thay phiên trên cùng thiết bị và điểm mỗi người hiện phía trên. Máy nhỏ thì đặt ngang giữa bàn cho cả hai cùng nhìn. Ai cũng kéo lùi rồi thả để đánh như nhau.
+Có, Bi-a 2 người cho chọn 2 players ngay màn mở đầu, hai người thay phiên trên cùng thiết bị và điểm mỗi người hiện phía trên. Máy nhỏ thì đặt ngang giữa bàn cho cả hai cùng nhìn. Ai cũng kéo lùi rồi thả để đánh như nhau.
 
 ### Xu trong Bi-a Phố Đêm có phải tiền thật không?
 

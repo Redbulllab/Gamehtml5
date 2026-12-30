@@ -28,8 +28,8 @@ Cái hay của kiểu chơi này nằm ở chỗ ngồi cạnh nhau. Bạn nghe 
 
 Trong 7 game dưới đây có hai kiểu đấu:
 
-- Đấu cùng lúc: cả hai bấm phím cùng lúc, ai nhanh tay và chính xác hơn thì thắng. Gồm 2-Player Party Arcade, Spin Wars và Ping Pong 2pg.
-- Đấu theo lượt: mỗi người đi một lượt rồi chuyền máy hoặc nhường chuột cho người kia. Gồm Knife Hit, Pool 2pg, Memory Cards 2pg và Chess Game.
+- Đấu cùng lúc: cả hai bấm phím cùng lúc, ai nhanh tay và chính xác hơn thì thắng. Gồm 2-Player Party Arcade, Spin Wars và Bóng bàn 2 người.
+- Đấu theo lượt: mỗi người đi một lượt rồi chuyền máy hoặc nhường chuột cho người kia. Gồm Knife Hit, Bi-a 2 người, Lật thẻ nhớ 2 người và Chess Game.
 
 Game đấu cùng lúc cần chia bàn phím cho khéo. Game theo lượt thì chỉ cần một con chuột, hoặc một điện thoại chuyền qua chuyền lại.
 
@@ -39,13 +39,13 @@ Game đấu cùng lúc cần chia bàn phím cho khéo. Game theo lượt thì c
 |---|---|---|---|---|---|
 | 2-Player Party Arcade | Cùng lúc | A hoặc mũi tên trái | L hoặc mũi tên phải | Chạm nửa trái / nửa phải | 15 đến 18 giây mỗi trò |
 | Spin Wars | Cùng lúc | W A S D, Space để lao | Phím mũi tên, Enter để lao | Kéo trên nửa màn hình của mình | Dưới 1 phút |
-| Ping Pong 2pg | Cùng lúc | W và S | Phím mũi tên | Kéo cạnh vợt của mình | Vài phút |
+| Bóng bàn 2 người | Cùng lúc | W và S | Phím mũi tên | Kéo cạnh vợt của mình | Vài phút |
 | Knife Hit | Theo lượt | Space, chuột hoặc chạm | Như người 1 | Chạm hoặc vuốt | Vài phút |
-| Pool 2pg | Theo lượt | Chuột: kéo lùi rồi thả | Như người 1 | Chạm, kéo lùi rồi nhấc tay | Vài phút |
-| Memory Cards 2pg | Theo lượt | Bấm chuột lật thẻ | Như người 1 | Chạm lật thẻ | Vài phút |
+| Bi-a 2 người | Theo lượt | Chuột: kéo lùi rồi thả | Như người 1 | Chạm, kéo lùi rồi nhấc tay | Vài phút |
+| Lật thẻ nhớ 2 người | Theo lượt | Bấm chuột lật thẻ | Như người 1 | Chạm lật thẻ | Vài phút |
 | Chess Game | Theo lượt | Bấm quân rồi bấm ô | Như người 1 | Chạm quân rồi chạm ô | Tùy hai người |
 
-Nếu chỉ có vài phút và muốn cười nhiều, chọn 2-Player Party Arcade hoặc Spin Wars. Muốn đấu kiểu thể thao, chọn Ping Pong 2pg hoặc Pool 2pg. Chơi với trẻ nhỏ thì Memory Cards 2pg hợp nhất vì không cần phản xạ nhanh. Còn hai người thích ngồi suy nghĩ thì có Chess Game.
+Nếu chỉ có vài phút và muốn cười nhiều, chọn 2-Player Party Arcade hoặc Spin Wars. Muốn đấu kiểu thể thao, chọn Bóng bàn 2 người hoặc Bi-a 2 người. Chơi với trẻ nhỏ thì Lật thẻ nhớ 2 người hợp nhất vì không cần phản xạ nhanh. Còn hai người thích ngồi suy nghĩ thì có Chess Game.
 
 ## Chia bàn phím cho hai người trên laptop
 
@@ -116,11 +116,11 @@ Mẹo:
 
 Spin Wars là game ồn ào nhất trong danh sách. Một ván thường xong trong chưa tới một phút, đúng kiểu "đấu thêm ván nữa" cho tới khi ai đó chịu thua.
 
-### Ping Pong 2pg: bóng bàn nhìn từ trên xuống
+### Bóng bàn 2 người: bóng bàn nhìn từ trên xuống
 
-![Ping Pong 2pg chế độ 2P cục bộ: người chơi 1 dẫn 2-0 trong trận chạm 3](/storage/blog/two-player-games/ping-pong-2pg-che-do-2p-cuc-bo.jpg)
+![Bóng bàn 2 người chế độ 2P cục bộ: người chơi 1 dẫn 2-0 trong trận chạm 3](/storage/blog/two-player-games/ping-pong-2pg-che-do-2p-cuc-bo.jpg)
 
-[Ping Pong 2pg](game:ping-pong-2pg) là game bóng bàn kiểu arcade, bàn xanh nhìn từ trên xuống, hai vợt đứng ở hai đầu. Bạn ghi điểm khi đưa được bóng qua vợt đối thủ. Ai chạm mốc điểm của trận trước thì thắng, và chọn đấu lại là vào ván mới ngay.
+[Bóng bàn 2 người](game:ping-pong-2pg) là game bóng bàn kiểu arcade, bàn xanh nhìn từ trên xuống, hai vợt đứng ở hai đầu. Bạn ghi điểm khi đưa được bóng qua vợt đối thủ. Ai chạm mốc điểm của trận trước thì thắng, và chọn đấu lại là vào ván mới ngay.
 
 Game có hai chế độ: Một mình (đấu với máy) và 2P cục bộ (bản tiếng Anh ghi Local 2P), tức là hai người cùng một bàn phím. Chế độ một mình có thang 10 bàn tăng dần độ khó, từ First Serve, Baseline, Crosscourt đến Club Final. Ở thang này, trận đấu bắt đầu ở 3 điểm và tăng lên 7 điểm ở những bàn cuối, bóng nhanh hơn, vợt ngắn lại và máy đánh chính xác hơn. Vài bàn có luật riêng: Side Spin làm bóng cong, Bank Shot có một thanh chắn di chuyển, Quick Hands cho máy phản xạ nhanh hơn.
 
@@ -166,11 +166,11 @@ Mẹo:
 
 Vì là game theo lượt nên Knife Hit chơi trên một điện thoại chuyền tay rất tiện. Đây cũng là game dễ rủ người không hay chơi game, vì luật chỉ có một: đừng chạm dao.
 
-### Pool 2pg: bi-a sáu lỗ, chơi hai người hoặc một mình
+### Bi-a 2 người: bi-a sáu lỗ, chơi hai người hoặc một mình
 
-![Pool 2pg: bàn bi-a sáu lỗ ở màn Opening Rack, hai người đánh luân phiên](/storage/blog/two-player-games/pool-2pg-ban-bi-a-6-lo-hai-nguoi.jpg)
+![Bi-a 2 người: bàn bi-a sáu lỗ ở màn Opening Rack, hai người đánh luân phiên](/storage/blog/two-player-games/pool-2pg-ban-bi-a-6-lo-hai-nguoi.jpg)
 
-[Pool 2pg](game:pool-2pg) là game bi-a dạng giải đố trên bàn sáu lỗ, đặt trong một phòng nghỉ ấm cúng. Bạn đánh bi cái vào một nhóm bi màu nhỏ và cố đưa chúng xuống lỗ trong giới hạn số cú đánh của màn. Ở màn hình đầu có hai lựa chọn: 2 người chơi và Một mình. Khi chơi hai người, hai bạn dùng chung một máy và đánh luân phiên, điểm của mỗi người hiện ở trên cùng.
+[Bi-a 2 người](game:pool-2pg) là game bi-a dạng giải đố trên bàn sáu lỗ, đặt trong một phòng nghỉ ấm cúng. Bạn đánh bi cái vào một nhóm bi màu nhỏ và cố đưa chúng xuống lỗ trong giới hạn số cú đánh của màn. Ở màn hình đầu có hai lựa chọn: 2 người chơi và Một mình. Khi chơi hai người, hai bạn dùng chung một máy và đánh luân phiên, điểm của mỗi người hiện ở trên cùng.
 
 Mười màn bắt đầu với Opening Rack và Side Pocket chỉ có ba bi, rồi tăng dần số bi và độ khó của thế bi qua Cross Table, Rail Runner, The Split, Corner Office, Traffic Jam, Long Game, After Hours và House Final. Giới hạn cú đánh tăng từ 8 lên 14, và màu nỉ trên bàn đổi theo từng màn. Bi cái rơi xuống lỗ là lỗi, bạn bị phạt, nên cẩn thận với những cú quá mạnh.
 
@@ -182,13 +182,13 @@ Mẹo:
 - Đánh nhẹ thì dễ kiểm soát. Chỉ dùng hết lực cho những cú dài và thẳng.
 - Tính trước chỗ bi cái sẽ dừng lại sau mỗi cú đánh. Khi chơi hai người, chỗ bi cái dừng lại cũng là thế bi bạn để lại cho đối thủ.
 
-Pool 2pg hợp với những buổi chơi chậm rãi, vừa đánh vừa nói chuyện. Mỗi lượt chỉ là một cú đánh, người chờ có thời gian bình luận và "chỉ đạo".
+Bi-a 2 người hợp với những buổi chơi chậm rãi, vừa đánh vừa nói chuyện. Mỗi lượt chỉ là một cú đánh, người chờ có thời gian bình luận và "chỉ đạo".
 
-### Memory Cards 2pg: lật thẻ tìm cặp, ai nhớ giỏi hơn
+### Lật thẻ nhớ 2 người: lật thẻ tìm cặp, ai nhớ giỏi hơn
 
-![Memory Cards 2pg chế độ hai người: 5 cặp thẻ ở màn First Light, bảng điểm Người chơi 1 và 2](/storage/blog/two-player-games/memory-cards-2pg-lat-the-hai-nguoi.jpg)
+![Lật thẻ nhớ 2 người chế độ hai người: 5 cặp thẻ ở màn First Light, bảng điểm Người chơi 1 và 2](/storage/blog/two-player-games/memory-cards-2pg-lat-the-hai-nguoi.jpg)
 
-[Memory Cards 2pg](game:memory-cards-2pg) là game lật thẻ tìm cặp quen thuộc, có chế độ Hai người chơi trên cùng một màn hình. Mỗi lượt bạn lật hai thẻ. Nếu hai thẻ giống nhau, bạn giữ cặp đó và được đi tiếp. Nếu khác nhau, thẻ úp lại và tới lượt người kia. Bảng điểm hiện Người chơi 1 và Người chơi 2 cạnh nhau.
+[Lật thẻ nhớ 2 người](game:memory-cards-2pg) là game lật thẻ tìm cặp quen thuộc, có chế độ Hai người chơi trên cùng một màn hình. Mỗi lượt bạn lật hai thẻ. Nếu hai thẻ giống nhau, bạn giữ cặp đó và được đi tiếp. Nếu khác nhau, thẻ úp lại và tới lượt người kia. Bảng điểm hiện Người chơi 1 và Người chơi 2 cạnh nhau.
 
 Mỗi cặp đúng được 100 điểm, lật trúng liên tiếp còn có thêm điểm thưởng combo. Mười màn tăng dần số thẻ: màn đầu First Light chỉ có 5 cặp, sau đó bàn rộng dần qua Glass Garden, Tidal Vault, Rose Quarry, Jade Circuit, Gilded Haze, Violet Reef, Ruby Meridian, Afterglow và Crown Chamber với nhiều cặp hơn hẳn. Đầu mỗi màn, game cho xem trước toàn bộ thẻ trong chốc lát rồi mới úp xuống, và thời gian xem trước ngắn dần qua các màn.
 
@@ -226,10 +226,10 @@ Mẹo khi đấu với người ngồi cạnh:
 
 Cùng là hai người, nhưng chơi với em nhỏ khác chơi với bạn thân. Gợi ý theo từng trường hợp:
 
-- Chơi với trẻ nhỏ: Memory Cards 2pg ở màn First Light, rồi tới Knife Hit ở khúc gỗ Ember Grove quay đều. Cả hai đều theo lượt, không cần phản xạ nhanh.
+- Chơi với trẻ nhỏ: Lật thẻ nhớ 2 người ở màn First Light, rồi tới Knife Hit ở khúc gỗ Ember Grove quay đều. Cả hai đều theo lượt, không cần phản xạ nhanh.
 - Anh chị em hoặc bạn thân thích hơn thua: Spin Wars và 2-Player Party Arcade. Ván ngắn, kết quả rõ ràng, thua là đòi đấu lại ngay.
-- Cặp đôi: Pool 2pg và Memory Cards 2pg. Nhịp chậm, vừa chơi vừa nói chuyện được.
-- Giờ nghỉ trưa ở văn phòng: Ping Pong 2pg chế độ 2P cục bộ, đấu tới 3 điểm là vừa đủ thời gian.
+- Cặp đôi: Bi-a 2 người và Lật thẻ nhớ 2 người. Nhịp chậm, vừa chơi vừa nói chuyện được.
+- Giờ nghỉ trưa ở văn phòng: Bóng bàn 2 người chế độ 2P cục bộ, đấu tới 3 điểm là vừa đủ thời gian.
 - Hai người thích suy nghĩ: Chess Game chế độ 2P cục bộ, hoặc thay phiên nhau giải thế cờ trong phần Thử thách.
 
 Một buổi chơi dễ vào nhịp nhất là mở bằng 2-Player Party Arcade, chuyển sang Spin Wars khi hai người đã khởi động tay, và kết thúc bằng một ván Pool hoặc cờ vua cho nhẹ nhàng.
@@ -264,7 +264,7 @@ Cần mạng lúc mở game để trình duyệt tải dữ liệu về. Khi gam
 
 ### Hai người chơi trên một bàn phím laptop có bị kẹt phím không?
 
-Có thể. Nhiều bàn phím laptop không nhận được quá nhiều phím bấm cùng lúc, nên khi cả hai cùng giữ nhiều phím, thỉnh thoảng một phím không ăn. Nếu gặp, hãy cắm thêm bàn phím rời hoặc chọn game theo lượt như Pool 2pg, Knife Hit, Memory Cards 2pg, Chess Game.
+Có thể. Nhiều bàn phím laptop không nhận được quá nhiều phím bấm cùng lúc, nên khi cả hai cùng giữ nhiều phím, thỉnh thoảng một phím không ăn. Nếu gặp, hãy cắm thêm bàn phím rời hoặc chọn game theo lượt như Bi-a 2 người, Knife Hit, Lật thẻ nhớ 2 người, Chess Game.
 
 ### Chơi game 2 người trên điện thoại được không?
 
@@ -272,11 +272,11 @@ Có thể. Nhiều bàn phím laptop không nhận được quá nhiều phím b
 
 ### Có game 2 người nào chơi được với máy khi không có bạn không?
 
-Có. 2-Player Party Arcade có chế độ VS BOT, Ping Pong 2pg có chế độ Một mình, Chess Game có chế độ đấu với máy, còn Pool 2pg và Memory Cards 2pg có chế độ chơi một mình. Riêng Spin Wars chỉ chơi được khi có đủ hai người.
+Có. 2-Player Party Arcade có chế độ VS BOT, Bóng bàn 2 người có chế độ Một mình, Chess Game có chế độ đấu với máy, còn Bi-a 2 người và Lật thẻ nhớ 2 người có chế độ chơi một mình. Riêng Spin Wars chỉ chơi được khi có đủ hai người.
 
 ### Game 2 người nào hợp với trẻ em?
 
-Memory Cards 2pg và Knife Hit ở các màn đầu. Cả hai đều theo lượt, luật đơn giản, không có nội dung bạo lực. Chess Game cũng hợp với trẻ đang học cờ vì game tự đánh dấu nước đi hợp lệ.
+Lật thẻ nhớ 2 người và Knife Hit ở các màn đầu. Cả hai đều theo lượt, luật đơn giản, không có nội dung bạo lực. Chess Game cũng hợp với trẻ đang học cờ vì game tự đánh dấu nước đi hợp lệ.
 
 ### Có phải tạo tài khoản để chơi 2 người không?
 

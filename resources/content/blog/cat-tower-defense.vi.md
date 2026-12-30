@@ -56,7 +56,7 @@ Trong [Cuộc vây hãm mèo vs chó](game:cats-vs-dogs-td), trúng hay trượt
 
 ![Sân Daisy Lane: mèo cam và chó nâu hai bên hàng rào gỗ, gió xuôi 12, ba vật phẩm](/images/blog/thu-thanh-meo-vs-cho-daisy-lane.webp)
 
-*Mèo cam đối chó nâu qua rào gỗ, nút vàng ghi GIỮ ĐỂ NÓI nhưng theo hướng dẫn thì anh em giữ để nạp lực ném.*
+*Mèo cam đối chó nâu qua rào gỗ, anh em đè nút vàng GIỮ ĐỂ NÉM cho đủ lực rồi mới thả.*
 
 Nhấn giữ để tăng lực, thả ra để ném. Game gợi ý lấy khoảng hai phần ba lực làm mốc, rồi tăng giảm theo gió. Ném yếu quá thì đồ đập vào hàng rào. Mỗi lần gió đổi, anh em coi lại nhãn gió chứ đừng ném theo quán tính.
 

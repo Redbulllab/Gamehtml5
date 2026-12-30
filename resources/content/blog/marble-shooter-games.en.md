@@ -135,7 +135,7 @@ Each stage sets a pop target; First Dip asks for 18. Waves of clusters arrive at
 
 Controls: drag to aim, release to shoot and click Swap to exchange bubbles. On a keyboard, the arrows aim, Space shoots and X swaps.
 
-Tip: always shoot the lowest cluster first. It's the one closest to escaping.
+Tip: always shoot the highest cluster first. It's the one closest to escaping.
 
 ## Tips for every marble shooter
 

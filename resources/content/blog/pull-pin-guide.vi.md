@@ -80,7 +80,7 @@ Dung nham chạm vàng là hết lượt, chạm màn để bắt đầu lại. 
 
 Chỗ hay mà cũng dễ lú là khi một khoang có nhiều cửa ra đang mở, nước chọn cửa đầu tiên không bị chặn. Vậy nên cùng mấy cái chốt đó, rút khác trình tự là nước rẽ khác hướng. Trước khi rút, lấy mắt vẽ sẵn đường đi của giọt nước.
 
-Chọn chương rồi chọn chuyến lặn từ menu, mỗi màn có một dòng gợi ý. Sai thì bấm Restart dive. Thanh trên đếm số nước đã tới, số bẫy và điểm, nhìn vào đó biết ngay còn thiếu gì.
+Game có 20 chuyến lặn chia thành 10 chương. Chọn chương rồi chọn chuyến lặn từ menu, mỗi màn có một dòng gợi ý. Sai thì bấm Restart dive. Thanh trên đếm số nước đã tới, số bẫy và điểm, nhìn vào đó biết ngay còn thiếu gì.
 
 ## Sao cứ thua, có hợp mình không và máy móc thế nào
 

@@ -182,7 +182,7 @@ Controls: drag to aim and release to shoot, and click Swap to switch bubbles. On
 
 Tips:
 
-- Shoot the lowest cluster first. It is the closest to escaping.
+- Shoot the highest cluster first. It is the closest to escaping.
 - Swap when the next bubble fits a different cluster better.
 
 It is the only calm game here with some pressure, since the waves keep rising.

@@ -20,9 +20,9 @@ Vậy chọn cái nào để vào là chạy, không phải học? Mình chọn 
 
 ## Game chạy vô tận online nào hợp cho ván ngắn
 
-Muốn một nút thì chọn Bóng lăn vô tận hoặc Đèn lồng nhảy. Muốn né ba làn thì Corgi Dash Run và Á hậu bầu trời. Muốn nhảy và trượt đo quãng đường thì Anh hùng Parkour có chế độ Endless Trail. Cả năm chạy trên trình duyệt, không bắt tạo tài khoản.
+Muốn một nút thì chọn Bóng lăn vô tận hoặc Đèn lồng nhảy. Muốn né ba làn thì Corgi Dash Run và Chạy trên trời. Muốn nhảy và trượt đo quãng đường thì Anh hùng Parkour có chế độ Endless Trail. Cả năm chạy trên trình duyệt, không bắt tạo tài khoản.
 
-Nói cho đúng, không phải cái nào cũng chạy mãi từ đầu tới cuối. Đèn lồng nhảy không có vạch đích. Corgi và Parkour có đường đua chia màn kèm chế độ vô tận. Á hậu bầu trời thì màn hình có đồng hồ đếm giây, là kiểu ván ngắn săn điểm.
+Nói cho đúng, không phải cái nào cũng chạy mãi từ đầu tới cuối. Đèn lồng nhảy không có vạch đích. Corgi và Parkour có đường đua chia màn kèm chế độ vô tận. Chạy trên trời thì màn hình có đồng hồ đếm giây, là kiểu ván ngắn săn điểm.
 
 | Hồ sơ người chơi | Gợi ý |
 |---|---|
@@ -64,15 +64,15 @@ Máy tính bấm Space, mũi tên lên, W hoặc nhấp chuột, P hoặc Esc t�
 
 *Màn mở đầu của Đèn lồng nhảy, con cáo với cái khăn xanh là nhân vật anh em sẽ dắt qua mái.*
 
-### Corgi Dash Run và Á hậu bầu trời: chọn làn
+### Corgi Dash Run và Chạy trên trời: chọn làn
 
-[Corgi Dash Run](game:corgi-dash-run) cho chú corgi chạy đường ba làn: nhảy qua vũng nước, rào chắn, đổi làn để né bụi cây, nhặt xương mỗi khúc 100 điểm. Ba mạng, mười đường chạy, xong thì có Endless Dash. [Á hậu bầu trời](game:sky-runner) cũng ba làn, kéo trái phải trên đường neon.
+[Corgi Dash Run](game:corgi-dash-run) cho chú corgi chạy đường ba làn: nhảy qua vũng nước, rào chắn, đổi làn để né bụi cây, nhặt xương mỗi khúc 100 điểm. Ba mạng, mười đường chạy, xong thì có Endless Dash. [Chạy trên trời](game:sky-runner) cũng ba làn, kéo trái phải trên đường neon.
 
 Bụi cây là thứ đánh lừa nhiều người. Nó chiếm cả làn, nhảy không qua, nên thấy là phải dạt ngang ngay. Theo mình nên chuyển làn sớm rồi mới tính chuyện nhảy, đừng làm hai việc cùng một nhịp khi chưa quen.
 
-Á hậu bầu trời thì điểm cộng từ quãng đường và mười điểm mỗi xu, chịu được ba cú va. Mấy giây đầu chỉ có xu, coi như khởi động. Thỉnh thoảng có vật phẩm tăng tốc, nhặt lúc làn trước mặt trống thì sướng, lúc đông thì dễ toi.
+Chạy trên trời thì điểm cộng từ quãng đường và mười điểm mỗi xu, chịu được ba cú va. Mấy giây đầu chỉ có xu, coi như khởi động. Thỉnh thoảng có vật phẩm tăng tốc, nhặt lúc làn trước mặt trống thì sướng, lúc đông thì dễ toi.
 
-Corgi trên máy tính dùng Space và mũi tên, điện thoại chạm để nhảy, vuốt để đổi làn. Á hậu bầu trời chỉ cần giữ và kéo ngón tay hay chuột. Muốn cho người nhỏ trong nhà chơi thì mình chọn corgi, hình dễ thương và nhịp hiền hơn.
+Corgi trên máy tính dùng Space và mũi tên, điện thoại chạm để nhảy, vuốt để đổi làn. Chạy trên trời chỉ cần giữ và kéo ngón tay hay chuột. Muốn cho người nhỏ trong nhà chơi thì mình chọn corgi, hình dễ thương và nhịp hiền hơn.
 
 ![Người chạy trên đường neon ba làn nhặt xu, phía trên hiện tim và đồng hồ](/images/blog/chay-vo-tan-duong-neon-ba-lan.webp)
 
@@ -106,7 +106,7 @@ Loại này hợp anh em có vài phút rảnh, thích thấy mình tiến bộ 
 
 Game chạy sợ nhất là khựng hình, nên đợi tải xong, đóng tab thừa trước khi bấm chơi. Một tay thì chọn bóng lăn hoặc cáo đèn lồng, chỉ cần một ngón. Nơi đông người bấm nút âm thanh ở góc màn hình, chơi câm vẫn canh được bằng mắt.
 
-Bóng lăn, corgi, Á hậu bầu trời và parkour bố cục dọc, cáo đèn lồng trải ngang. Á hậu bầu trời có nút ghi SND để chỉnh âm. Máy nóng và chậm dần thì nghỉ một lát, cố chơi chỉ rước thêm bực.
+Bóng lăn, corgi, Chạy trên trời và parkour bố cục dọc, cáo đèn lồng trải ngang. Chạy trên trời có nút ghi SND để chỉnh âm. Máy nóng và chậm dần thì nghỉ một lát, cố chơi chỉ rước thêm bực.
 
 ### Thua sớm, mất kỷ lục và quảng cáo
 

@@ -29,11 +29,11 @@ Game chính của bài là [Drive Mad lái xe vượt dốc](game:drive-mad). An
 | Độ tuổi gợi ý | Cỡ 6 tuổi bấm được, mình ước thế vì chỉ có ga, phanh, nghiêng và không có cảnh dữ |
 | Hợp gu | Thích thử đi thử lại một đoạn khó, chịu được cảnh ngã rồi cười |
 | Mỗi ván | Ước chừng từ vài giây khi ngã sớm đến 1 hoặc 2 phút khi về đích |
-| Máy tính | Mũi tên phải, mũi tên lên hoặc Space để ga; mũi tên xuống để phanh; lên, xuống để nghiêng trên không |
+| Máy tính | Mũi tên phải, mũi tên lên hoặc Space để ga; mũi tên trái để phanh (mũi tên xuống cũng phanh khi chạm đất); lên, xuống để nghiêng trên không |
 | Điện thoại | Nút Lái xe và Phanh trên màn hình, vuốt lên hoặc xuống để nghiêng |
 | Tắt tiếng, tạm dừng | Nút âm thanh và nút tạm dừng ở góc dưới bên phải |
 
-Một chi tiết mình thấy trên ảnh: nút Phanh có vẽ mũi tên trái, trong khi hướng dẫn của game ghi mũi tên xuống. Anh em cứ thử cả hai ở đoạn phẳng đầu tiên, tay quen phím nào dùng phím đó.
+Phím mũi tên xuống làm hai việc: xe đang chạm đất thì nó phanh, đang bay thì nó chỉnh nghiêng. Muốn phanh cho rạch ròi thì anh em dùng mũi tên trái, đúng với hình vẽ trên nút Phanh.
 
 ## Từng bước giữ bốn bánh ở dưới
 

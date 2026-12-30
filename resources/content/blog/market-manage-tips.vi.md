@@ -44,7 +44,7 @@ Mình xếp theo thứ tự nên thử. Anh em mới quen thể loại cứ vào
 
 Trong [Ông trùm siêu thị](game:supermarket-tycoon), việc cần làm trước là giữ quầy Checkout thông suốt, sau đó mới tới kệ. Mỗi ca có mục tiêu doanh thu và đồng hồ đếm ngược, ca đầu trên màn hình đặt mốc 84 đô. Tính tiền liên tiếp nhanh còn tạo combo tăng thêm tiền.
 
-Thanh dưới màn hình có bốn nút là bổ sung hàng, tính tiền, thu tiền và thuê người. Mỗi nút kèm một dòng nhỏ cho biết đang cần làm gì, ví dụ còn mấy người chờ. Theo mình anh em nên liếc dòng đó thay vì dò khắp gian hàng. Nút tính tiền trên bản tiếng Việt ghi là Đổ chuông, nghe lạ tai nhưng đúng là nó.
+Thanh dưới màn hình có bốn nút là bổ sung hàng, tính tiền, thu tiền và thuê người. Mỗi nút kèm một dòng nhỏ cho biết đang cần làm gì, ví dụ còn mấy người chờ. Theo mình anh em nên liếc dòng đó thay vì dò khắp gian hàng. Khi có người đứng chờ ở quầy thì bấm nút Tính tiền trước, mấy nút kia đợi được.
 
 Cửa hàng mở đầu với quầy Produce. Bakery, Dairy và Pantry mở dần, trên ảnh ca đầu ghi giá lần lượt 45, 85 và 130 đô. Quầy sau bán hàng giá cao hơn, nhưng cũng thêm một kệ phải trông. Mình khuyên chỉ mở khi tiền thuê người vẫn còn trong tầm với, vì ôm hai ba kệ một mình là lúc hàng chờ dài ra.
 

@@ -74,7 +74,7 @@ Trên màn tiếng Việt, bốn nút ghi là đình công, than hồng, sương
 
 *Chương đầu đấu Ash Vanguard, mình thấy dòng gợi ý dưới cùng đáng đọc: đỡ ngay trước khi đòn tới, đừng giơ sớm.*
 
-Còn [Sát thủ quỷ vương](game:monster-boss-rpg) đơn giản hơn: chạm hoặc giữ để chém, đòn thứ năm trong chuỗi luôn chí mạng, Moonbreak là đòn nặng có hồi chiêu. Vàng dùng cho Might, Vitality và Forge. Mười màn dẫn tới Quỷ Vương, có hai chế độ Story và Veteran. Bản tiếng Việt ghi Might là có thể, Vitality là Sức sống và Moonbreak là Trăng sáng.
+Còn [Sát thủ quỷ vương](game:monster-boss-rpg) đơn giản hơn: chạm hoặc giữ để chém, đòn thứ năm trong chuỗi luôn chí mạng, Moonbreak là đòn nặng có hồi chiêu. Vàng dùng cho ba nút Sức mạnh, Sức sống và lò rèn. Mười màn dẫn tới Quỷ Vương, có hai chế độ Story và Veteran. Trên màn chơi, đòn Moonbreak nằm ở nút Trăng sáng, cạnh nút Chém.
 
 ## Vấn đề hay gặp với game tu luyện đánh ải
 
@@ -94,13 +94,13 @@ Cả ba có nút loa hoặc dòng tắt tiếng trên màn hình, và có nút t
 
 ### Thua hoài, mất tiến trình và quảng cáo
 
-Thua hoài ở game tu tiên thì quay về ải cũ lấy thêm Qi, rèn một nấc rồi thử lại. Ở đấu trường, game khuyên dồn điểm vào máu khi hay thua ở các chương sau. Với Quỷ Vương, Vitality giúp đoạn đầu còn Might giúp lúc gặp trùm.
+Thua hoài ở game tu tiên thì quay về ải cũ lấy thêm Qi, rèn một nấc rồi thử lại. Ở đấu trường, game khuyên dồn điểm vào máu khi hay thua ở các chương sau. Với Quỷ Vương, Sức sống giúp đoạn đầu còn Sức mạnh giúp lúc gặp trùm.
 
 Hướng dẫn không nói rõ tiến trình lưu ở đâu khi chưa đăng nhập, nên anh em đừng xóa dữ liệu trình duyệt nếu đang tu dở. Có tài khoản thì yên tâm hơn. Quảng cáo trên trang là có thật, lúc nó hiện thì chờ một nhịp rồi mới bấm.
 
-![Floor 01 The Hollow Gate: kiếm sĩ đấu Veil Wraith, 26 vàng, nút Might, Vitality và Forge](/images/blog/game-kiem-si-quy-vuong-hollow-gate.webp)
+![Floor 01 The Hollow Gate: kiếm sĩ đấu Veil Wraith, 26 vàng, nút Sức mạnh, Sức sống và lò rèn](/images/blog/game-kiem-si-quy-vuong-hollow-gate.webp)
 
-*Màn đầu của Quỷ Vương, 26 vàng đủ mua Might hoặc Vitality, anh em để ý chữ Incoming strike báo con quái sắp đánh.*
+*Màn đầu của Quỷ Vương, 26 vàng đủ mua Sức mạnh hoặc Sức sống, còn lò rèn giá 32 thì chưa tới.*
 
 ## Mẹo thực chiến để đột phá không bị hụt
 

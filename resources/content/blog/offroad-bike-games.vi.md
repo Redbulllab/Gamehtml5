@@ -42,7 +42,7 @@ Cách đi chắc khác nhau theo loại xe. Ô tô và xe đạp cần quản đ
 
 [Lái xe điên](game:drive-mad) chỉ cho anh em ba thứ để điều khiển: ga, phanh và độ nghiêng khi xe đang bay. Màn đầu Warmup Ridge ghi luôn gợi ý tích tốc độ ở đoạn phẳng và thả bớt khi qua đỉnh. Mười màn đi từ đó qua The Sawmill, Knife Edge tới Last Light.
 
-Trên máy tính, ga là mũi tên phải, mũi tên lên hoặc Space, còn lên xuống để nghiêng xe trên không. Hướng dẫn ghi phanh bằng mũi tên xuống, trong khi nút PHANH trên màn chơi lại gắn hình mũi tên trái, anh em thử cả hai ở đoạn phẳng đầu màn. Điện thoại thì có nút PHANH và LÁI XE.
+Trên máy tính, ga là mũi tên phải, mũi tên lên hoặc Space, còn lên xuống để nghiêng xe trên không. Phanh là mũi tên trái, đúng hình vẽ trên nút PHANH; mũi tên xuống cũng phanh khi xe đang chạm đất. Điện thoại thì có nút PHANH và LÁI XE.
 
 Cách đi chắc theo mình là chia đường thành từng khúc giữa các cổng đánh dấu. Lên dốc giữ ga đều, gần đỉnh nhả ra, thấy mũi xe ngóc quá thì chỉnh nghiêng cho hai bánh xuống cùng lúc. Trước bậc xuống ngắn thì phanh sớm. Hỏng lượt bấm Retry là làm lại.
 

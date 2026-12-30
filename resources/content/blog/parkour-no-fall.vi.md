@@ -36,7 +36,7 @@ Bóng Ninja Dash có lính canh và phi tiêu, nên phụ huynh chơi thử trư
 
 ## Canh nhịp nhảy xa qua bốn game parkour trên web
 
-Mỗi game dạy một kỹ năng: Parkour Dreadhead tập canh mép, Anh hùng Parkour tập dùng nhảy đôi và thuộc đường, Á hậu Parkour tập đọc hình chướng ngại, còn Bóng Ninja Dash bắt anh em xử lý thêm làn chạy. Chơi theo thứ tự đó, độ khó tăng khá êm.
+Mỗi game dạy một kỹ năng: Parkour Dreadhead tập canh mép, Anh hùng Parkour tập dùng nhảy đôi và thuộc đường, Chạy Parkour tập đọc hình chướng ngại, còn Bóng Ninja Dash bắt anh em xử lý thêm làn chạy. Chơi theo thứ tự đó, độ khó tăng khá êm.
 
 Phím và cử chỉ mỗi game lệch nhau đôi chút, nên đổi game thì mất vài lượt đầu làm quen là bình thường. Đừng vội kết luận mình kém khi vừa chuyển sang cái mới.
 
@@ -64,9 +64,9 @@ Máy tính bấm Space, W hoặc mũi tên lên để nhảy, S hoặc mũi tên
 
 *Khúc gỗ để nhảy, cổng có mũi tên để trượt, nhìn từ màn hình mở đầu là anh em đã biết mình sẽ làm gì.*
 
-### Á hậu Parkour: nhìn hình dạng để chọn động tác
+### Chạy Parkour: nhìn hình dạng để chọn động tác
 
-[Á hậu Parkour](game:parkour-runner) có ba loại chướng ngại rõ ràng: rào thấp phải nhảy, cổng thấp phải trượt, tường cao phải nhảy đôi. Mỗi lần lên không anh em có đúng hai cú nhảy, chạm đất là hồi lại. Mười một đường chạy dài và nhanh dần, thêm chế độ Endless Run.
+[Chạy Parkour](game:parkour-runner) có ba loại chướng ngại rõ ràng: rào thấp phải nhảy, cổng thấp phải trượt, tường cao phải nhảy đôi. Mỗi lần lên không anh em có đúng hai cú nhảy, chạm đất là hồi lại. Mười một đường chạy dài và nhanh dần, thêm chế độ Endless Run.
 
 Game này dạy anh em phản ứng theo hình chứ không theo khoảng cách. Thấy thanh treo cao là cúi, thấy khối dưới đất là bật, thấy tường là chuẩn bị hai nhịp. Nhận hình sớm thì đến lúc bấm chỉ còn là việc của ngón tay.
 
@@ -142,7 +142,7 @@ Bấm nhảy một lần, khi nhân vật còn trên không thì bấm thêm l�
 
 ### Game parkour nào dễ nhất cho người mới
 
-Theo mình là Parkour Dreadhead, vì chỉ có nhảy và trượt, ngã còn được chỉ ra động tác đúng. Á hậu Parkour cũng ổn nhờ ba loại chướng ngại dễ phân biệt. Bóng Ninja để sau cùng, khi anh em đã quen nhịp rồi mới thêm đổi làn.
+Theo mình là Parkour Dreadhead, vì chỉ có nhảy và trượt, ngã còn được chỉ ra động tác đúng. Chạy Parkour cũng ổn nhờ ba loại chướng ngại dễ phân biệt. Bóng Ninja để sau cùng, khi anh em đã quen nhịp rồi mới thêm đổi làn.
 
 ### Điện thoại chơi parkour có bị khó hơn máy tính không
 
@@ -150,6 +150,6 @@ Không hẳn. Vuốt và chạm làm được đủ động tác, chỉ là ngó
 
 ### Có chế độ chạy vô tận để luyện không
 
-Có. Anh hùng Parkour có Endless Trail, Á hậu Parkour có Endless Run bỏ vạch đích. Đây là chỗ đo xem nhịp của anh em giữ được bao lâu. Theo mình nên qua vài đường thường trước, kẻo vào chế độ vô tận đã rối tay.
+Có. Anh hùng Parkour có Endless Trail, Chạy Parkour có Endless Run bỏ vạch đích. Đây là chỗ đo xem nhịp của anh em giữ được bao lâu. Theo mình nên qua vài đường thường trước, kẻo vào chế độ vô tận đã rối tay.
 
 Rơi là một phần của món này, chẳng ai qua khoảng trống dài ngay từ lần đầu cũng chẳng cần phải thế. Cái mình thấy đáng là khoảnh khắc đoạn hôm trước còn chết hoài, nay chân tự bật đúng chỗ mà đầu chưa kịp lo. Anh em cứ chọn một đường ngắn, sửa từng lỗi một. Bực quá thì tắt máy đi uống nước, cái mái nhà ảo đó vẫn nằm yên chờ.
