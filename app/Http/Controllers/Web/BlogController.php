@@ -63,6 +63,7 @@ class BlogController extends Controller
         return view('pages.blog.show', [
             'post' => $post,
             'body' => $this->content->expand($post->html),
+            'faq' => array_map(fn ($f) => ['q' => $f['q'], 'a' => $this->content->expand($f['a'])], $post->faq),
             'cover' => $this->content->covers([$post])[$post->key] ?? null,
             'games' => $games->take(self::GAMES),
             'gamesTitle' => $inArticle ? __('Game trong bài viết') : __('Game liên quan'),

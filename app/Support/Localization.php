@@ -100,6 +100,8 @@ class Localization
     /** Trang có URL khác nhau theo ngôn ngữ (vd bài blog có slug dịch) tự khai báo; ngôn ngữ thiếu => trang chủ ngôn ngữ đó */
     public static function setAlternates(array $urls): void
     {
+        // Chỉ ngôn ngữ có bản dịch thật mới được khai hreflang (link trang chủ chỉ để nút đổi ngôn ngữ chạy)
+        request()->attributes->set('wg.translated', array_keys($urls));
         foreach (self::locales() as $locale) {
             $urls[$locale] ??= self::route('home', [], $locale);
         }

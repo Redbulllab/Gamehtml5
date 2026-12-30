@@ -175,6 +175,15 @@ class ContentTest extends TestCase
         $this->get('https://example.test/new?sort=new')->assertOk()->assertSee('noindex, follow', false);
     }
 
+    public function test_single_language_post_shows_faq_and_is_in_sitemap(): void
+    {
+        File::put("{$this->root}/blog/only-vi.vi.md", "---\nslug: chi-tieng-viet\ntitle: Chỉ tiếng Việt\ndescription: Mô tả.\ndate: 2026-01-03\n---\nNội dung.\n\n<!-- faq -->\n### Có miễn phí không?\nCó.\n");
+
+        $html = $this->get('/vi/blog/chi-tieng-viet')->assertOk()->assertSee('Có miễn phí không?')->assertSee('"@type":"FAQPage"', false)->getContent();
+        $this->assertStringNotContainsString('rel="alternate" hreflang="en"', $html);
+        $this->assertStringContainsString('<loc>'.url('/vi/blog/chi-tieng-viet').'</loc>', $this->get('/sitemap.xml')->assertOk()->getContent());
+    }
+
     public function test_game_page_links_related_posts(): void
     {
         $game = $this->game(['slug' => 'co-vua']);

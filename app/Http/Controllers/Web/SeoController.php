@@ -63,7 +63,8 @@ class SeoController extends Controller
 
             // Giới thiệu + blog (bài có slug khác nhau theo ngôn ngữ => tự ghép URL từng bản dịch)
             $content = app(ContentRepository::class);
-            $posts = $content->posts(Localization::default());
+            // Gồm cả bài chỉ có một ngôn ngữ
+            $posts = collect(Localization::locales())->flatMap(fn ($l) => $content->posts($l))->unique('key')->values()->all();
             $add('about', [], null, '0.4', 'monthly');
             $add('blog.index', [], collect($posts)->map(fn ($p) => $p->updated())->filter()->max(), '0.6', 'weekly');
             $covers = $content->covers($posts);

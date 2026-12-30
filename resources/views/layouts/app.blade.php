@@ -64,10 +64,11 @@
     @unless ($pageNoindex)
         <link rel="canonical" href="{{ $canonical }}">
         @if (Localization::isLocalizedRoute())
-            @foreach ($alternates as $code => $url)
+            @php $hreflang = array_intersect_key($alternates, array_flip(request()->attributes->get('wg.translated', array_keys($alternates)))); @endphp
+            @foreach ($hreflang as $code => $url)
                 <link rel="alternate" hreflang="{{ $code }}" href="{{ $url }}">
             @endforeach
-            <link rel="alternate" hreflang="x-default" href="{{ $alternates[Localization::default()] }}">
+            <link rel="alternate" hreflang="x-default" href="{{ $hreflang[Localization::default()] ?? $canonical }}">
         @endif
     @endunless
     <meta name="theme-color" content="#0a0a0a">

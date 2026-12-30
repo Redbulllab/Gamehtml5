@@ -68,6 +68,22 @@
 
         <div class="wg-prose mt-6">{!! $body !!}</div>
 
+        @if ($faq)
+            <div class="wg-prose mt-10">
+                <h2>{{ __('Câu hỏi thường gặp') }}</h2>
+                @foreach ($faq as $item)
+                    <h3>{{ $item['q'] }}</h3>
+                    {!! $item['a'] !!}
+                @endforeach
+            </div>
+            @push('jsonld')
+                {!! jsonld([
+                    '@type' => 'FAQPage',
+                    'mainEntity' => array_map(fn ($f) => ['@type' => 'Question', 'name' => $f['q'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => strip_tags($f['a'], '<a><strong><em><br>')]], $faq),
+                ]) !!}
+            @endpush
+        @endif
+
         <x-ad-slot name="game_below" class="mt-8" :min-height="90" />
     </article>
 
