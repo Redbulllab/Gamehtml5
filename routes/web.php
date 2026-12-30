@@ -197,6 +197,22 @@ Route::prefix('admin')->name('admin.')->middleware(['auth', 'admin'])->group(fun
     Route::put('tags/{tag:id}', [Admin\CatalogController::class, 'updateTag'])->name('tags.update');
     Route::delete('tags/{tag:id}', [Admin\CatalogController::class, 'destroyTag'])->name('tags.destroy');
 
+    Route::prefix('blog')->name('blog.')->controller(Admin\BlogController::class)->group(function () {
+        Route::get('/', 'index')->name('index');
+        Route::get('create', 'edit')->name('create');
+        Route::post('/', 'save')->name('store');
+        Route::prefix('{key}/{locale}')->where(['key' => '[a-z0-9-]+', 'locale' => 'vi|en'])->group(function () {
+            Route::get('edit', 'edit')->name('edit');
+            Route::put('/', 'save')->name('update');
+            Route::delete('/', 'destroy')->name('destroy');
+            Route::patch('restore', 'restore')->name('restore');
+        });
+    });
+
+    Route::get('navigation', [Admin\NavigationController::class, 'index'])->name('navigation.index');
+    Route::post('navigation', [Admin\NavigationController::class, 'save'])->name('navigation.save');
+    Route::delete('navigation/{item}', [Admin\NavigationController::class, 'destroy'])->name('navigation.destroy');
+
     // Trang nội dung (chân trang)
     Route::get('pages', [Admin\PageController::class, 'index'])->name('pages.index');
     Route::get('pages/{page:key}/edit', [Admin\PageController::class, 'edit'])->name('pages.edit');

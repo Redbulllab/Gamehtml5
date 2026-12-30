@@ -10,7 +10,7 @@ use App\Support\Localization;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\View\View;
 
-/** Blog: hướng dẫn, mẹo, tổng hợp game (nội dung Markdown trong resources/content/blog) */
+/** Blog: hướng dẫn, mẹo, tổng hợp game */
 class BlogController extends Controller
 {
     private const GAMES = 8;
@@ -34,6 +34,11 @@ class BlogController extends Controller
     {
         $post = $this->content->post($slug);
         if (! $post) {
+            foreach ($this->content->posts() as $candidate) {
+                if (in_array($slug, $candidate->list('aliases'), true)) {
+                    return redirect($candidate->url(), 301);
+                }
+            }
             // Slug của ngôn ngữ khác (người dùng đổi ngôn ngữ / link cũ) => chuyển sang đúng slug
             foreach (Localization::locales() as $locale) {
                 if ($other = $this->content->post($slug, $locale)) {

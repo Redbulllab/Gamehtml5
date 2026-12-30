@@ -30,6 +30,32 @@ class AdminTest extends TestCase
         $this->admin = User::factory()->admin()->create();
     }
 
+    public function test_website_navigation_uses_localized_links_and_preserves_settings(): void
+    {
+        $this->actingAs(User::factory()->create());
+        $this->post('/admin/navigation')->assertForbidden();
+        $this->get('/admin/blog')->assertForbidden();
+        $this->post('/admin/blog')->assertForbidden();
+        $this->actingAs($this->admin);
+        $this->post('/admin/settings', ['title_vi' => 'Trang game'])->assertSessionHasNoErrors();
+        $data = ['section' => 'main', 'visible' => 1, 'label_vi' => 'Góc đọc', 'label_en' => 'Read more', 'sort_order' => 1];
+        $this->post('/admin/navigation', $data + ['item' => 'blog-index'])->assertSessionHasNoErrors();
+        \Illuminate\Support\Once::flush();
+        $this->get('/vi')->assertOk()->assertSee('Trang game')->assertSee('Góc đọc')->assertSee('/vi/blog');
+        $this->get('/')->assertOk()->assertSee('Read more');
+        $this->post('/admin/navigation', ['visible' => 0, 'item' => 'blog-index'] + $data)->assertSessionHasNoErrors();
+        $this->delete('/admin/navigation/blog-index', ['section' => 'main'])->assertForbidden();
+        $custom = ['section' => 'footer', 'path_vi' => '/vi/game-moi', 'path_en' => '/new'] + $data;
+        $this->post('/admin/navigation', ['path_vi' => '//example.org'] + $custom)->assertSessionHasErrors('path_vi');
+        $this->post('/admin/navigation', $custom)->assertSessionHasNoErrors();
+        \Illuminate\Support\Once::flush();
+        $this->get('/vi')->assertOk()->assertSee('href="/vi/game-moi"', false)->assertSee('Góc đọc');
+        $id = array_key_first(\App\Support\SiteSettings::current()['navigation']['footer']);
+        $this->delete('/admin/navigation/'.$id, ['section' => 'footer'])->assertSessionHasNoErrors();
+        \Illuminate\Support\Once::flush();
+        $this->get('/vi')->assertDontSee('Góc đọc')->assertSee('Trang game');
+    }
+
     public function test_admin_can_toggle_indexing_for_both_languages(): void
     {
         $this->actingAs($this->admin);
@@ -59,7 +85,7 @@ class AdminTest extends TestCase
         $game = $this->playable();
         $pages = ['admin.dashboard', 'admin.stats', 'admin.games.index', 'admin.games.create', 'admin.catalog.index',
             'admin.scores.index', 'admin.users.index', 'admin.comments.index', 'admin.reports.index', 'admin.messages.index',
-            'admin.pages.index', 'admin.settings.edit'];
+            'admin.pages.index', 'admin.settings.edit', 'admin.navigation.index', 'admin.blog.index', 'admin.blog.create'];
 
         foreach ($pages as $name) {
             $this->actingAs($this->admin)->get(route($name))->assertOk();

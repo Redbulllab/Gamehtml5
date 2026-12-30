@@ -12,8 +12,10 @@
         ['admin.stats', 'Thống kê', null, 'admin.stats'],
         ['admin.games.index', 'Game', null, 'admin.games.*|admin.versions.*'],
         ['admin.catalog.index', 'Danh mục & tag', null, 'admin.catalog.*'],
-        ['admin.pages.index', 'Trang nội dung', null, 'admin.pages.*'],
         ['admin.scores.index', 'Điểm số', $todo['scores'], 'admin.scores.*'],
+        ['admin.blog.index', 'Bài viết blog', null, 'admin.blog.*'],
+        ['admin.navigation.index', 'Danh mục website', null, 'admin.navigation.*'],
+        ['admin.pages.index', 'Trang nội dung', null, 'admin.pages.*'],
         ['admin.users.index', 'Người dùng', null, 'admin.users.*'],
         ['admin.comments.index', 'Bình luận', $todo['comments'], 'admin.comments.*'],
         ['admin.reports.index', 'Báo lỗi', $todo['reports'], 'admin.reports.*'],
@@ -50,8 +52,8 @@
             <ul class="space-y-1 text-sm">
                 @foreach ($nav as [$route, $label, $badge, $pattern])
                     @php $active = request()->routeIs(...explode('|', $pattern)); @endphp
-                    @if (in_array($route, ['admin.dashboard', 'admin.games.index', 'admin.users.index']))
-                        <li class="px-3 pt-4 pb-2 text-xs font-bold tracking-wide text-slate-500">{{ ['admin.dashboard'=>'Điều hành', 'admin.games.index'=>'Nội dung game', 'admin.users.index'=>'Cộng đồng'][$route] }}</li>
+                    @if (in_array($route, ['admin.dashboard', 'admin.games.index', 'admin.blog.index', 'admin.users.index']))
+                        <li class="px-3 pt-4 pb-2 text-xs font-bold tracking-wide text-slate-500">{{ ['admin.dashboard'=>'Điều hành', 'admin.games.index'=>'Nội dung game', 'admin.blog.index'=>'Nội dung website', 'admin.users.index'=>'Cộng đồng'][$route] }}</li>
                     @endif
                     <li>
                         <a href="{{ route($route) }}" @if ($active) aria-current="page" @endif class="flex items-center gap-3 rounded-lg px-3 py-2.5 {{ $active ? 'bg-white/10 font-semibold text-white' : 'text-slate-300 hover:bg-ink-900' }}">

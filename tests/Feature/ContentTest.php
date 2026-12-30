@@ -6,6 +6,7 @@ use App\Models\Category;
 use App\Models\Game;
 use App\Models\GameVersion;
 use App\Models\Page;
+use App\Models\User;
 use App\Services\Content\ContentRepository;
 use Database\Seeders\ContentSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -50,6 +51,58 @@ class ContentTest extends TestCase
     {
         File::deleteDirectory($this->root);
         parent::tearDown();
+    }
+
+    public function test_admin_can_change_one_file_translation_and_trash_it_without_reviving_the_file(): void
+    {
+        $this->actingAs(User::factory()->admin()->create());
+        $this->get('/admin/blog?status=scheduled')->assertOk()->assertSee('Future')->assertDontSee('How to Play Chess');
+        $this->get('/admin/blog/chess/en/edit')->assertOk()->assertSee('How to Play Chess')->assertSee('game:co-vua');
+        $this->get('/sitemap.xml')->assertOk()->assertSee('how-to-play-chess');
+        $url = '/admin/blog/chess/en';
+        $data = [
+            'revision' => 0, 'title' => 'Chess for beginners', 'slug' => 'chess-for-beginners',
+            'body' => '## Start here', 'faq' => "### Where?\nOnline.", 'categories' => ['board'], 'status' => 'published',
+        ];
+        $this->put($url, ['slug' => 'gomoku-rules'] + $data)->assertSessionHasErrors('slug');
+        $this->put($url, $data)->assertSessionHasNoErrors()->assertRedirect($url.'/edit');
+        $this->put($url, $data)->assertSessionHasErrors('revision');
+        $this->get('/blog/how-to-play-chess')->assertStatus(301)->assertRedirect('/blog/chess-for-beginners');
+        $this->get('/blog/chess-for-beginners')->assertOk()->assertSee('Chess for beginners')->assertSee('Where?')->assertSee('cach-choi-co-vua');
+        $this->get('/sitemap.xml')->assertSee('chess-for-beginners')->assertDontSee('how-to-play-chess');
+        $this->delete($url, ['revision' => 1])->assertSessionHasNoErrors();
+        $this->app->instance(ContentRepository::class, new ContentRepository($this->root));
+        $this->get('/blog/how-to-play-chess')->assertNotFound();
+        $this->get('/blog/chess-for-beginners')->assertNotFound();
+        $this->get('/vi/blog/cach-choi-co-vua')->assertOk();
+        $this->get('/admin/blog?status=trash')->assertSee('Chess for beginners');
+        $this->patch($url.'/restore', ['revision' => 2])->assertSessionHasNoErrors();
+        $this->get('/admin/blog?status=draft')->assertSee('Chess for beginners');
+        $this->get('/blog/chess-for-beginners')->assertNotFound();
+        $this->delete('/admin/blog/future/en', ['revision' => 0])->assertSessionHasNoErrors();
+        $this->get('/admin/blog?status=trash')->assertSee('Future');
+    }
+
+    public function test_admin_can_create_a_draft_and_schedule_a_translation_in_vietnam_time(): void
+    {
+        $this->travelTo(now()->setDate(2027, 1, 10)->setTime(6, 0));
+        $this->actingAs(User::factory()->admin()->create());
+        $this->get('/admin/blog/create')->assertOk();
+        $this->post('/admin/blog', [
+            'locale' => 'vi', 'title' => 'Cờ hay', 'status' => 'draft', 'revision' => 0,
+        ])->assertSessionHasNoErrors()->assertRedirect('/admin/blog/co-hay/vi/edit');
+        $this->get('/vi/blog/co-hay')->assertNotFound();
+        $this->get('/admin/blog/co-hay/en/edit')->assertOk()->assertSee('Thêm bản dịch');
+        $url = '/admin/blog/co-hay/en';
+        $data = [
+            'title' => 'New chess', 'body' => 'Hello **chess**', 'status' => 'scheduled', 'revision' => 0,
+        ];
+        $this->put($url, $data + ['published_at' => '2027-01-10T12:59'])->assertSessionHasErrors('published_at');
+        $this->put($url, $data + ['published_at' => '2027-01-10T13:01'])->assertSessionHasNoErrors();
+        $this->get('/blog/new-chess')->assertNotFound();
+        $this->travel(1)->minute();
+        $this->get('/blog/new-chess')->assertOk()->assertSee('<strong>chess</strong>', false)->assertDontSee('rel="alternate" hreflang="vi"', false);
+        $this->get('/vi/blog/co-hay')->assertNotFound();
     }
 
     public function test_blog_index_lists_published_posts_only(): void

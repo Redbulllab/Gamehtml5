@@ -1,5 +1,6 @@
 @php
     use App\Support\Localization;
+    use App\Support\SiteNavigation;
     $pageNoindex = trim($__env->yieldContent('noindex')) !== '';
     $locale = app()->getLocale();
     $settings = \App\Support\SiteSettings::current();
@@ -185,14 +186,12 @@
             $navActive = 'bg-brand-500/15 text-white';
         @endphp
         <ul class="space-y-0.5">
-            @foreach ([
-                ['home', '🏠', __('Trang chủ')],
-                ['games.new', '✨', __('Game mới')],
-                ['games.popular', '🔥', __('Chơi nhiều')],
-                ['leaderboards.index', '🏆', __('Bảng xếp hạng')],
-                ['blog.index', '📰', 'Blog'],
-            ] as [$route, $icon, $label])
-                <li><a href="{{ lroute($route) }}" @class([$navLink, $navActive => request()->routeIs($route, '*.'.$route)])><span class="w-5 text-center" aria-hidden="true">{{ $icon }}</span>{{ $label }}</a></li>
+            @foreach (SiteNavigation::links('main', $settings, $locale) as $link)
+                <li>
+                    <a href="{{ $link['url'] }}" @class([$navLink, $navActive => url()->current() === url($link['url'])])>
+                        <span class="w-5 text-center" aria-hidden="true">{{ $link['icon'] }}</span>{{ $link['label'] }}
+                    </a>
+                </li>
             @endforeach
         </ul>
         @if ($navCategories->isNotEmpty())
@@ -226,11 +225,9 @@
         <div class="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-6 md:flex-row md:items-center md:justify-between">
             <p>© {{ date('Y') }} {{ config('app.name') }} · {{ __('Game HTML5 tự phát triển, chơi miễn phí ngay trên trình duyệt.') }}</p>
             <ul class="flex flex-wrap gap-x-4 gap-y-1">
-                <li><a href="{{ lroute('about') }}" class="hover:text-white">{{ __('Giới thiệu') }}</a></li>
-                <li><a href="{{ lroute('contact') }}" class="hover:text-white">{{ __('Liên hệ') }}</a></li>
-                <li><a href="{{ lroute('privacy') }}" class="hover:text-white">{{ __('Chính sách bảo mật') }}</a></li>
-                <li><a href="{{ lroute('terms') }}" class="hover:text-white">{{ __('Điều khoản sử dụng') }}</a></li>
-                <li><a href="{{ lroute('sitemap.page') }}" class="hover:text-white">{{ __('Sơ đồ trang web') }}</a></li>
+                @foreach (SiteNavigation::links('footer', $settings, $locale) as $link)
+                    <li><a href="{{ $link['url'] }}" class="hover:text-white">{{ $link['label'] }}</a></li>
+                @endforeach
                 <li><button type="button" x-data x-on:click="$dispatch('wg:cookie-settings')" class="hover:text-white">{{ __('Cài đặt cookie') }}</button></li>
             </ul>
         </div>

@@ -7,8 +7,8 @@
     $article = fn (string $attr, string $locale) => $value($attr.'_'.$locale, $category?->article?->getTranslation($attr, $locale, false));
 @endphp
 
-<details @if ($failed) open @endif
-         class="group rounded-xl border bg-ink-800 shadow-sm {{ $failed ? 'border-rose-500/50' : ($category ? 'border-white/10' : 'border-dashed border-white/20') }}">
+<details id="{{ $form }}" @if ($failed || request('category') === $form) open @endif
+         class="group scroll-mt-20 rounded-xl border bg-ink-800 shadow-sm {{ $failed ? 'border-rose-500/50' : ($category ? 'border-white/10' : 'border-dashed border-white/20') }}">
     <summary class="flex cursor-pointer list-none items-center gap-4 rounded-xl px-4 py-3 hover:bg-white/[0.03] [&::-webkit-details-marker]:hidden">
         @if ($category)
             <span class="grid size-11 shrink-0 place-items-center rounded-lg bg-ink-900 text-2xl ring-1 ring-white/10" aria-hidden="true"><x-category-icon :category="$category" /></span>

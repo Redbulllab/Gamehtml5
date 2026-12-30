@@ -2,15 +2,18 @@
 
 namespace App\Services\Content;
 
+use App\Models\BlogPost;
 use App\Models\Category;
 use App\Models\Game;
+use App\Support\CatalogCache;
 use App\Support\Localization;
+use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Str;
 
 /**
  * Nội dung Markdown:
- *   resources/content/blog/<key>.<locale>.md  bài blog (front matter: slug, title, description, date, cover, games, categories)
+ *   Bài gốc trong resources/content/blog/<key>.<locale>.md, bản chỉnh sửa theo ngôn ngữ lưu trong blog_posts.
  *   bài giới thiệu + FAQ danh mục, trang tĩnh: nhập ở quản trị (lưu DB), hiển thị qua markdown()
  *
  * Liên kết nội bộ viết dạng [chữ](game:slug) [chữ](category:slug) [chữ](post:key) [chữ](page:about)
@@ -21,14 +24,14 @@ use Illuminate\Support\Str;
  */
 class ContentRepository
 {
-    private const TYPES = ['blog'];
+    private const BLOG_VERSION = 'content:blog:version';
 
     private const PAGE_ROUTES = [
         'about' => 'about', 'blog' => 'blog.index', 'new' => 'games.new', 'popular' => 'games.popular',
         'leaderboard' => 'leaderboards.index', 'contact' => 'contact', 'home' => 'home',
     ];
 
-    /** @var array<string, array<string, array<string, ContentDoc>>>|null type => key => locale => doc */
+    /** @var array<string, array<string, ContentDoc>>|null key => locale => doc */
     private ?array $docs = null;
 
     /** @var array{game: array<string,int>, category: array<string,int>}|null slug đang hiển thị (1 lần truy vấn/request) */
@@ -46,7 +49,7 @@ class ContentRepository
     {
         $locale ??= app()->getLocale();
         $posts = array_values(array_filter(
-            array_map(fn (array $byLocale) => $byLocale[$locale] ?? null, $this->load()['blog'] ?? []),
+            array_map(fn (array $byLocale) => $byLocale[$locale] ?? null, $this->load()),
             fn (?ContentDoc $d) => $d && $d->isPublished(),
         ));
         usort($posts, fn (ContentDoc $a, ContentDoc $b) => [$b->date()?->timestamp, $a->key] <=> [$a->date()?->timestamp, $b->key]);
@@ -68,7 +71,7 @@ class ContentRepository
     /** Các bản ngôn ngữ của 1 bài @return array<string, ContentDoc> */
     public function translations(string $key): array
     {
-        return array_filter($this->load()['blog'][$key] ?? [], fn (ContentDoc $d) => $d->isPublished());
+        return array_filter($this->load()[$key] ?? [], fn (ContentDoc $d) => $d->isPublished());
     }
 
     /** Bài viết có nhắc tới game @return list<ContentDoc> */
@@ -175,58 +178,85 @@ class ContentRepository
 
     // ---------------------------------------------------------- đọc & phân tích
 
-    /** @return array<string, array<string, array<string, ContentDoc>>> */
+    /**
+     * Đọc cả bản nháp và thùng rác để bài đã gỡ không xuất hiện lại từ file sau khi deploy.
+     * @return Collection<string, BlogPost>
+     */
+    public function blogSources(): Collection
+    {
+        $posts = BlogPost::withTrashed()->get()->keyBy(fn (BlogPost $post) => $post->post_key.'.'.$post->locale);
+        foreach ($this->blogFiles() as $file) {
+            $id = basename($file, '.md');
+            if ($posts->has($id) || ! preg_match('/^(.+)\.([a-z]{2})$/', $id, $matches)
+                || ! in_array($matches[2], Localization::locales(), true)) {
+                continue;
+            }
+            [, $key, $locale] = $matches;
+            [$meta, $text] = self::splitFrontMatter((string) file_get_contents($file));
+            [$body, $faq] = array_pad(preg_split('/^<!--\s*faq\s*-->\s*$/mi', $text, 2), 2, '');
+            $slug = $meta['slug'] ?? $key;
+            unset($meta['slug']);
+            $posts->put($id, new BlogPost([
+                'post_key' => $key, 'locale' => $locale, 'slug' => $slug, 'meta' => $meta,
+                'body' => trim($body), 'faq' => trim($faq), 'is_draft' => false,
+            ]));
+        }
+
+        return $posts;
+    }
+
+    private function blogFiles(): array
+    {
+        return glob("{$this->root}/blog/*.md") ?: [];
+    }
+
+    public function refreshBlog(): void
+    {
+        $this->docs = null;
+        Cache::forever(self::BLOG_VERSION, (string) Str::uuid());
+        CatalogCache::flush();
+    }
+
+    /** @return array<string, array<string, ContentDoc>> */
     private function load(): array
     {
         if ($this->docs !== null) {
             return $this->docs;
         }
 
-        $files = [];
-        foreach (self::TYPES as $type) {
-            foreach (glob("{$this->root}/{$type}/*.md") ?: [] as $file) {
-                $files[] = [$type, $file];
-            }
-        }
-        $signature = md5(implode('|', array_map(fn ($f) => $f[1].':'.filemtime($f[1]).':'.filesize($f[1]), $files)).'|');
+        $files = array_map(fn ($file) => $file.':'.filemtime($file).':'.filesize($file), $this->blogFiles());
+        $signature = md5(implode('|', $files).'|'.Cache::get(self::BLOG_VERSION));
 
-        return $this->docs = Cache::rememberForever("content:v1:{$signature}", fn () => $this->parseAll($files));
-    }
-
-    /** @param list<array{0:string,1:string}> $files */
-    private function parseAll(array $files): array
-    {
-        // Lượt 1: front matter (cần slug từng bài để đổi link post:key)
-        $raw = [];
-        foreach ($files as [$type, $file]) {
-            if (! preg_match('/^(.+)\.([a-z]{2})\.md$/', basename($file), $n) || ! in_array($n[2], Localization::locales(), true)) {
-                continue;
-            }
-            [$meta, $body] = self::splitFrontMatter((string) file_get_contents($file));
-            $raw[] = [$type, $n[1], $n[2], $meta, $body];
-        }
-        $postSlugs = [];
-        foreach ($raw as [$type, $key, $locale, $meta]) {
-            if ($type === 'blog') {
-                $postSlugs[$locale][$key] = $meta['slug'] ?? $key;
-            }
+        // Mỗi kho chỉ cần một bản HTML trong cache, kể cả khi bài được sửa nhiều lần.
+        $cacheKey = 'content:blog:'.md5($this->root);
+        $cached = Cache::get($cacheKey);
+        if (($cached['signature'] ?? null) === $signature) {
+            return $this->docs = $cached['docs'];
         }
 
-        // Lượt 2: Markdown -> HTML
+        $posts = $this->blogSources()->reject(fn (BlogPost $post) => $post->trashed() || $post->is_draft);
+        // Lấy đủ slug trước khi chuyển liên kết post:key trong cả hai ngôn ngữ.
+        $slugs = [];
+        foreach ($posts as $post) {
+            $slugs[$post->locale][$post->post_key] = $post->slug;
+        }
         $docs = [];
-        foreach ($raw as [$type, $key, $locale, $meta, $body]) {
-            [$main, $faq] = array_pad(preg_split('/^<!--\s*faq\s*-->\s*$/mi', $body, 2), 2, '');
-            $docs[$type][$key][$locale] = $this->parse($type, $key, $locale, $meta, $main, $faq, $postSlugs);
+        foreach ($posts as $post) {
+            $docs[$post->post_key][$post->locale] = $this->parse(
+                'blog', $post->post_key, $post->locale, ['slug' => $post->slug] + $post->meta,
+                $post->body, (string) $post->faq, $slugs,
+            );
         }
+        Cache::put($cacheKey, compact('signature', 'docs'), now()->addDay());
 
-        return $docs;
+        return $this->docs = $docs;
     }
 
     /** slug bài blog để đổi link post:key @return array<string, array<string,string>> locale => key => slug */
     private function postSlugs(): array
     {
         $slugs = [];
-        foreach ($this->load()['blog'] ?? [] as $key => $byLocale) {
+        foreach ($this->load() as $key => $byLocale) {
             foreach ($byLocale as $locale => $doc) {
                 $slugs[$locale][$key] = $doc->slug();
             }
@@ -238,7 +268,7 @@ class ContentRepository
     /** @param array<string, array<string,string>> $postSlugs */
     private function parse(string $type, string $key, string $locale, array $meta, string $main, string $faqMd, array $postSlugs): ContentDoc
     {
-        $html = $this->render($main, $locale, $postSlugs);
+        $html = $this->render($main, $locale, $postSlugs, $type);
         [$html, $toc] = $this->headingIds($html);
         $faq = [];
         foreach (preg_split('/^###\s+/m', trim(str_replace("\r\n", "\n", $faqMd))) as $chunk) {
@@ -246,7 +276,7 @@ class ContentRepository
                 continue;
             }
             [$q, $a] = array_pad(explode("\n", $chunk, 2), 2, '');
-            $faq[] = ['q' => trim($q), 'a' => $this->render(trim($a), $locale, $postSlugs)];
+            $faq[] = ['q' => trim($q), 'a' => $this->render(trim($a), $locale, $postSlugs, $type)];
         }
         $words = str_word_count(strip_tags($html.implode(' ', array_column($faq, 'a'))), 0, 'àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđÀÁẠẢÃÂẦẤẬẨẪĂẰẮẶẲẴÈÉẸẺẼÊỀẾỆỂỄÌÍỊỈĨÒÓỌỎÕÔỒỐỘỔỖƠỜỚỢỞỠÙÚỤỦŨƯỪỨỰỬỮỲÝỴỶỸĐ0123456789');
 
@@ -271,7 +301,7 @@ class ContentRepository
     }
 
     /** @param array<string, array<string,string>> $postSlugs */
-    private function render(string $md, string $locale, array $postSlugs): string
+    private function render(string $md, string $locale, array $postSlugs, string $type): string
     {
         // Liên kết nội bộ -> URL đúng ngôn ngữ
         $md = preg_replace_callback('/\]\((game|category|post|page):([a-z0-9-]+)\)/', function ($m) use ($locale, $postSlugs) {
@@ -285,7 +315,7 @@ class ContentRepository
             return ']('.$url.')';
         }, $md);
 
-        $html = Str::markdown($md, ['html_input' => 'allow', 'allow_unsafe_links' => false]);
+        $html = Str::markdown($md, ['html_input' => $type === 'blog' ? 'strip' : 'allow', 'allow_unsafe_links' => false]);
 
         // {{games:a,b}} -> chỗ đặt hàng thẻ game
         $html = preg_replace_callback('/<p>\{\{\s*games:\s*([a-z0-9,\s-]+)\}\}<\/p>/', fn ($m) => '<!--wg-games:'.preg_replace('/\s+/', '', $m[1]).'-->', $html);

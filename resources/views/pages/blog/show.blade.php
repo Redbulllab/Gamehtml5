@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', $post->title())
-@section('description', $post->get('description'))
+@if ($description = $post->get('description')) @section('description', $description) @endif
 @section('og_type', 'article')
 @if ($cover) @section('og_image', $cover) @endif
 
